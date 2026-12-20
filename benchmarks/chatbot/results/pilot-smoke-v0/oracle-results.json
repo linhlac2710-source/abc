@@ -1,0 +1,68 @@
+[
+  {
+    "questionId": "PILOT-001",
+    "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+    "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 2\nCHƯƠNG 1: TỔNG QUAN VỀ MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường\n\nPage 3\n3 Nội dung chính chương 1 Khái niệm marketing 1 Vai trò của marketing 2 Các quan điểm quản trị marketing 3\n\nPage 4\n4 Điều 1: Khách hàng luôn luôn đúng Điều 2: Nếu khách hàng sai hãy xem lại điều 1\n\nPage 5\n1. Tổng quan về marketing 5 a, Sự ra đời và phát triển của marketing  Marketing gắn liền với trao đổi hàng hoá  Cạnh tranh (bán, mua) càng gay gắt thì marketing càng hoàn thiện và phát triển  Khoa học marketing hình thành vào đầu thế kỷ XX  Ứng dụng marketing  Marketing kinh doanh: sản phẩm và dịch vụ  Marketing phi kinh doanh: chính phủ và tổ chức phi chính phủ, từ thiện  Marketing công nghệ số: Internet Marketing, Mobile Marketing\n\nPage 6\n1. Tổng quan về marketing 6 b, Khái niệm marketing Theo nghĩa rộng: Marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người\n\nPage 7\n1. Tổng quan về marketing 7 b, Khái niệm marketing (với chủ thể là người bán) “Marketing là quá trình làm việc với thị trường để thực hiện các cuộc trao đổi nhằm thỏa mãn những nhu cầu và mong muốn của con người”.",
+    "contextChunkIds": [
+      "83956b40-7a95-4792-a6f9-cef628555651"
+    ],
+    "answer": "Theo nghĩa rộng, marketing được định nghĩa là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người.",
+    "latencyMs": 870,
+    "usage": {
+      "inputTokens": 677,
+      "outputTokens": 40
+    },
+    "abstained": true,
+    "faithfulness": {
+      "supported": 1,
+      "contradicted": 0,
+      "insufficientEvidence": 0,
+      "unsupportedRate": 0
+    },
+    "reviewStatus": "PENDING_HUMAN_REVIEW"
+  },
+  {
+    "questionId": "PILOT-016",
+    "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+    "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 26\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Marketing trực tiếp  Ưu điểm :  Chọn lọc đối tượng cao cho phép nhắm vào các khách hàng đặc biệt.  Linh động trong truyền thông ít phụ thuộc vào các phương tiện.  Cá nhân hóa cuộc giao dịch, làm KH quan tâm.  Dễ định lượng và đánh giá hiệu quả  Nhược điểm :  Tính chính xác của cơ sở dữ liệu: danh sách khách hàng có thể thay đổi, không chính xác và điều đó làm tăng chi phí.  Thường bị phê phán là quấy nhiễu quyền tự do thư tín của khách hàng.  Thiếu sự hỗ trợ kỹ thuật, mỹ thuật so với quảng cáo, có thể ít tạo ấn tượng.\n\nPage 27\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách Quảng cáo Khuyến mại Quan hệ công chúng Bán hàng cá nhân Marketing trực tiếp Bản chất Ưu điểm : Nhược điểm : Bản chất, ưu, nhược điểm các nhóm công cụ xúc tiễn hỗn hợp (Làm bài tập ở nhà)\n\nPage 28\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp  Kiểu loại hàng hóa/thị trường  Chiến lược kéo hay đẩy  Các trạng thái sẵn sàng mua của KH  Các giai đoạn chu kỳ sống sản phẩm\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+    "contextChunkIds": [
+      "fc8f54ac-1152-4b3a-a073-846d783ab708",
+      "01b87760-1a1a-4a82-86d1-165e9c2e9d89",
+      "88132c11-f530-4c66-8960-532ee4f6adbc"
+    ],
+    "answer": "Dựa trên các tài liệu được cung cấp, ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, các đặc điểm, mục tiêu marketing và ảnh hưởng đến quyết định truyền thông hỗn hợp được thể hiện như sau:\n\nVề các đặc điểm:\n- Mức tiêu thụ: Bắt đầu tăng mạnh.\n- Cạnh tranh: Trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới.\n- Lợi nhuận: Lợi nhuận tăng.\n\nVề mục tiêu chiến lược marketing:\n- Phát triển thị trường.\n\nVề ảnh hưởng đến quyết định truyền thông hỗn hợp:\n- Các giai đoạn của chu kỳ sống sản phẩm là một trong các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp (xác lập hỗn hợp xúc tiến).",
+    "latencyMs": 9079,
+    "usage": {
+      "inputTokens": 1530,
+      "outputTokens": 162
+    },
+    "abstained": true,
+    "faithfulness": {
+      "supported": 9,
+      "contradicted": 0,
+      "insufficientEvidence": 0,
+      "unsupportedRate": 0
+    },
+    "reviewStatus": "PENDING_HUMAN_REVIEW"
+  },
+  {
+    "questionId": "PILOT-020",
+    "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+    "context": "",
+    "contextChunkIds": [],
+    "answer": "Tài liệu hiện tại chưa cung cấp thông tin phù hợp để trả lời câu hỏi này.",
+    "latencyMs": 632,
+    "usage": {
+      "inputTokens": 328,
+      "outputTokens": 19
+    },
+    "abstained": true,
+    "faithfulness": {
+      "supported": 0,
+      "contradicted": 0,
+      "insufficientEvidence": 1,
+      "unsupportedRate": 1
+    },
+    "reviewStatus": "PENDING_HUMAN_REVIEW"
+  }
+]

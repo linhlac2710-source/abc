@@ -73,13 +73,6 @@ export const StudentAnalytics: React.FC<StudentAnalyticsProps> = ({
 
   return (
     <div className="space-y-7">
-      {/* Top Header */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
-        <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
-          Diagnostic breakdown of your attendance reliability, assignment deliverables, exam performance, and learning mastery.
-        </p>
-      </div>
-
       {/* Core metrics cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   FileText,
   Calendar,
@@ -6,13 +6,10 @@ import {
   Upload,
   CheckCircle2,
   AlertCircle,
-  Filter,
   FileCheck,
   ChevronRight,
-  Search,
   Download,
   MessageSquare,
-  Sparkles,
   ExternalLink,
   Check,
   AlertTriangle,
@@ -22,24 +19,29 @@ import { Assignment } from '../../types';
 import { Badge } from '../common/Badge';
 import { Modal } from '../common/Modal';
 import { getLetterGrade } from '../../utils/gradeCalculations';
+import { isQuizAnswerMissing } from '../../utils/quizAnswers';
 
 interface StudentAssignmentsProps {
   assignments: Assignment[];
-  onSubmitAssignment: (assignmentId: string, fileName: string, notes?: string) => void;
+  onSubmitAssignment: (
+    assignmentId: string,
+    file: File | string,
+    notes?: string
+  ) => void | Promise<boolean | void>;
+  onGetAssignmentPdf?: (assignmentId: string) => Promise<Blob>;
 }
 
 export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
   assignments,
   onSubmitAssignment,
+  onGetAssignmentPdf,
 }) => {
-  const [filter, setFilter] = useState<'all' | 'pending' | 'submitted' | 'graded'>('all');
-  const [courseFilter, setCourseFilter] = useState<string>('all');
-  const [searchQuery, setSearchQuery] = useState('');
-
   // Modals
   const [activeSubmitItem, setActiveSubmitItem] = useState<Assignment | null>(null);
-  const [selectedFile, setSelectedFile] = useState<string>('');
-  const [selectedFileSize, setSelectedFileSize] = useState<string>('9.4 MB');
+  const [quizAnswers, setQuizAnswers] = useState<Record<string, string | number>>({});
+  const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const [selectedFileName, setSelectedFileName] = useState('');
+  const [selectedFileSize, setSelectedFileSize] = useState('');
   const [submissionNotes, setSubmissionNotes] = useState('');
   const [academicIntegrityChecked, setAcademicIntegrityChecked] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -48,6 +50,29 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
 
   const [activeFeedbackItem, setActiveFeedbackItem] = useState<Assignment | null>(null);
   const [expandedInstructions, setExpandedInstructions] = useState<Record<string, boolean>>({});
+  const [assignmentPdfUrl, setAssignmentPdfUrl] = useState<string | null>(null);
+  const [assignmentPdfError, setAssignmentPdfError] = useState<string | null>(null);
+  const [openingAssignmentPdf, setOpeningAssignmentPdf] = useState<string | null>(null);
+
+  useEffect(() => () => {
+    if (assignmentPdfUrl) URL.revokeObjectURL(assignmentPdfUrl);
+  }, [assignmentPdfUrl]);
+
+  const openAssignmentPdf = async (assignmentId: string) => {
+    if (!onGetAssignmentPdf) return;
+    if (assignmentPdfUrl) URL.revokeObjectURL(assignmentPdfUrl);
+    setAssignmentPdfUrl(null);
+    setAssignmentPdfError(null);
+    setOpeningAssignmentPdf(assignmentId);
+    try {
+      const file = await onGetAssignmentPdf(assignmentId);
+      setAssignmentPdfUrl(URL.createObjectURL(file));
+    } catch (error) {
+      setAssignmentPdfError(error instanceof Error ? error.message : String(error));
+    } finally {
+      setOpeningAssignmentPdf(null);
+    }
+  };
 
   // Calculate deadline urgency helper
   const getDeadlineStatus = (dueDateStr: string, isSubmitted: boolean) => {
@@ -92,64 +117,80 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
     }
   };
 
-  // Filter assignments
-  const filteredAssignments = assignments.filter((a) => {
-    // Status filter
-    if (filter === 'pending' && a.status !== 'pending') return false;
-    if (filter === 'submitted' && a.status !== 'submitted') return false;
-    if (filter === 'graded' && a.status !== 'graded' && a.status !== 'late') return false;
-
-    // Course filter
-    if (courseFilter !== 'all' && a.courseCode !== courseFilter) return false;
-
-    // Search query
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
-      const match =
-        a.title.toLowerCase().includes(q) ||
-        a.courseCode.toLowerCase().includes(q) ||
-        a.courseTitle.toLowerCase().includes(q) ||
-        a.description.toLowerCase().includes(q);
-      if (!match) return false;
-    }
-
-    return true;
-  });
-
-  // Unique course list for dropdown
-  const courseOptions = Array.from(new Set(assignments.map((a) => a.courseCode)));
-
   // KPI calculations
   const totalCount = assignments.length;
   const pendingCount = assignments.filter((a) => a.status === 'pending').length;
   const submittedCount = assignments.filter((a) => a.status === 'submitted').length;
   const gradedCount = assignments.filter((a) => a.status === 'graded' || a.status === 'late').length;
+  const activeQuiz = activeSubmitItem?.ai_quiz;
+  const hasEssayQuestions = Boolean(activeQuiz?.questions.some((question) => question.type === 'essay'));
+  const structuredQuiz = activeQuiz && !hasEssayQuestions ? activeQuiz : undefined;
+  const essayQuiz = activeQuiz && hasEssayQuestions ? activeQuiz : undefined;
 
-  const gradedAssignments = assignments.filter(
-    (a) => (a.status === 'graded' || a.status === 'late') && a.studentScore !== undefined
-  );
-  const avgScore =
-    gradedAssignments.length > 0
-      ? Math.round(
-          (gradedAssignments.reduce((acc, a) => acc + (a.studentScore || 0), 0) / gradedAssignments.length) * 10
-        ) / 10
-      : 0;
+  const selectSubmissionFile = (file: File) => {
+    if (hasEssayQuestions && !file.name.toLowerCase().endsWith('.pdf')) {
+      setSelectedFile(null);
+      setSelectedFileName('');
+      setSelectedFileSize('');
+      setSubmitError('Vui lòng tải bài tự luận lên dưới dạng PDF.');
+      return;
+    }
+
+    setSubmitError(undefined);
+    setSelectedFile(file);
+    setSelectedFileName(file.name);
+    setSelectedFileSize(`${(file.size / (1024 * 1024)).toFixed(1)} MB`);
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!activeSubmitItem) return;
-    if (!selectedFile.trim()) {
-      setSubmitError('Please select a file before submitting.');
+    if (structuredQuiz) {
+      const required = structuredQuiz.questions;
+      const unanswered = required.some((question) => isQuizAnswerMissing(quizAnswers[question.id]));
+      if (unanswered) {
+        setSubmitError('Vui lòng trả lời tất cả câu hỏi.');
+        return;
+      }
+      (async () => {
+        setSubmitting(true);
+        setSubmitError(undefined);
+        try {
+          const payload = '__AI_QUIZ__' + JSON.stringify(
+            required.map((question) => ({ question_id: question.id, answer: quizAnswers[question.id] }))
+          );
+          const result = await onSubmitAssignment(activeSubmitItem.id, payload, submissionNotes);
+          if (result === false) setSubmitError('Submission failed.');
+          else {
+            setSubmitSuccess(true);
+            setTimeout(() => {
+              setSubmitSuccess(false);
+              setActiveSubmitItem(null);
+              setQuizAnswers({});
+            }, 1000);
+          }
+        } catch (err: any) {
+          setSubmitError(err?.message || String(err));
+        } finally {
+          setSubmitting(false);
+        }
+      })();
+      return;
+    }
+    if (!selectedFile) {
+      setSubmitError(hasEssayQuestions
+        ? 'Vui lòng tải bài làm PDF lên trước khi nộp.'
+        : 'Please select a file before submitting.');
       return;
     }
     // Use backend submission API when available
     (async () => {
       setSubmitting(true);
       setSubmitError(undefined);
-      const fileName = selectedFile.trim();
+      const file: File | string = selectedFile || selectedFileName.trim();
       try {
         // Delegate submission to parent App which will call backend APIs.
-        const result = await (onSubmitAssignment as any)(activeSubmitItem.id, fileName, submissionNotes);
+        const result = await onSubmitAssignment(activeSubmitItem.id, file, submissionNotes);
         // If parent returned falsy, surface generic error
         if (result === false) {
           setSubmitError('Submission failed.');
@@ -158,7 +199,9 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
           setTimeout(() => {
             setSubmitSuccess(false);
             setActiveSubmitItem(null);
-            setSelectedFile('');
+            setSelectedFile(null);
+            setSelectedFileName('');
+            setSelectedFileSize('');
             setSubmissionNotes('');
           }, 1000);
         }
@@ -180,26 +223,6 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
 
   return (
     <div className="space-y-6">
-      {/* Top Header & Intro */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <h2 className="text-xl font-bold text-slate-900 tracking-tight">Course Assignments & Tasks</h2>
-          <p className="text-xs text-slate-500 mt-1">
-            Track lab deliverables, manage deadlines, submit coursework, and inspect grading feedback.
-          </p>
-        </div>
-
-        {/* Global Stats Banner */}
-        <div className="flex items-center gap-3">
-          <div className="bg-white border border-slate-200 rounded-xl px-3.5 py-1.5 shadow-2xs text-xs text-slate-600 flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-indigo-600" />
-            <span>
-              Cumulative Grade: <strong className="text-slate-900">{avgScore > 0 ? `${avgScore}%` : 'N/A'}</strong>
-            </span>
-          </div>
-        </div>
-      </div>
-
       {/* KPI Cards */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
         <div className="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-xs">
@@ -227,77 +250,15 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
         </div>
       </div>
 
-      {/* Filters and Search Bar */}
-      <div className="bg-white p-3 rounded-2xl border border-slate-200 shadow-xs space-y-3">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          {/* Search Input */}
-          <div className="relative flex-1 max-w-md">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              id="input-student-asg-search"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search assignment title, topic, or course..."
-              className="w-full pl-9 pr-3 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-indigo-500 text-slate-900"
-            />
-          </div>
-
-          {/* Course Selector Dropdown */}
-          <div className="flex items-center gap-2">
-            <span className="text-xs text-slate-500 font-medium whitespace-nowrap">Course:</span>
-            <select
-              id="select-student-course-filter"
-              value={courseFilter}
-              onChange={(e) => setCourseFilter(e.target.value)}
-              className="px-3 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-indigo-500 text-slate-900 font-semibold"
-            >
-              <option value="all">All Courses</option>
-              {courseOptions.map((c) => (
-                <option key={c} value={c}>
-                  {c}
-                </option>
-              ))}
-            </select>
-          </div>
-        </div>
-
-        {/* Filter Pills */}
-        <div className="flex items-center gap-1.5 border-t border-slate-100 pt-2.5 overflow-x-auto">
-          {(
-            [
-              { id: 'all', label: `All Tasks (${assignments.length})` },
-              { id: 'pending', label: `To Submit (${pendingCount})` },
-              { id: 'submitted', label: `Submitted (${submittedCount})` },
-              { id: 'graded', label: `Graded & Evaluated (${gradedCount})` },
-            ] as const
-          ).map((tab) => (
-            <button
-              key={tab.id}
-              id={`filter-asg-${tab.id}`}
-              onClick={() => setFilter(tab.id)}
-              className={`px-3 py-1.5 text-xs font-semibold rounded-lg whitespace-nowrap transition-all ${
-                filter === tab.id
-                  ? 'bg-indigo-600 text-white shadow-2xs'
-                  : 'text-slate-600 hover:bg-slate-100'
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
-      </div>
-
       {/* Assignment Cards List */}
       <div className="space-y-4">
-        {filteredAssignments.length === 0 ? (
+        {assignments.length === 0 ? (
           <div className="bg-white rounded-2xl border border-slate-200 p-12 text-center text-slate-400 space-y-2">
             <FileCheck className="w-10 h-10 mx-auto text-slate-300" />
-            <p className="text-sm font-semibold text-slate-600">Không có bài tập phù hợp với bộ lọc.</p>
-            <p className="text-xs text-slate-400">Hãy điều chỉnh bộ lọc trạng thái hoặc từ khóa tìm kiếm.</p>
+            <p className="text-sm font-semibold text-slate-600">Chưa có bài tập nào trong bài học này.</p>
           </div>
         ) : (
-          filteredAssignments.map((asg) => {
+          assignments.map((asg) => {
             const isPending = asg.status === 'pending';
             const isGraded = asg.status === 'graded' || asg.status === 'late';
             const isSubmitted = asg.status === 'submitted';
@@ -461,12 +422,26 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
 
                   {/* Right Action Buttons */}
                   <div className="flex items-center gap-2.5">
+                    {asg.assignmentPdfAvailable && onGetAssignmentPdf && (
+                      <button
+                        type="button"
+                        onClick={() => void openAssignmentPdf(asg.id)}
+                        disabled={openingAssignmentPdf === asg.id}
+                        className="px-3.5 py-2 bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 text-slate-700 text-xs font-semibold rounded-xl transition-colors flex items-center gap-1.5 disabled:opacity-50"
+                      >
+                        <FileText className="w-3.5 h-3.5" />
+                        {openingAssignmentPdf === asg.id ? 'Đang mở đề...' : 'Xem đề PDF'}
+                      </button>
+                    )}
                     {isPending && (
                       <button
                         id={`btn-submit-${asg.id}`}
                         onClick={() => {
                           setActiveSubmitItem(asg);
-                          setSelectedFile('');
+                          setQuizAnswers({});
+                          setQuizAnswers({});
+                          setSelectedFile(null);
+                          setSelectedFileName('');
                           setSelectedFileSize('');
                         }}
                         className="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl shadow-xs transition-colors flex items-center gap-2"
@@ -481,7 +456,8 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
                         id={`btn-resubmit-${asg.id}`}
                         onClick={() => {
                           setActiveSubmitItem(asg);
-                          setSelectedFile(asg.submittedFile || '');
+                          setSelectedFile(null);
+                          setSelectedFileName(asg.submittedFile || '');
                           setSelectedFileSize('');
                         }}
                         className="px-3.5 py-1.5 bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 text-slate-700 text-xs font-semibold rounded-xl transition-colors flex items-center gap-1.5"
@@ -543,57 +519,133 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
                 </span>
               </div>
 
-              {/* Upload Dropzone */}
-              <div className="p-5 border-2 border-dashed border-indigo-200 hover:border-indigo-500 rounded-2xl bg-indigo-50/20 text-center transition-colors">
-                <Upload className="w-8 h-8 text-indigo-600 mx-auto mb-2" />
-                <p className="text-xs font-bold text-slate-800">
-                  Select your project archive or drag & drop files here
-                </p>
-                <p className="text-[11px] text-slate-400 mt-0.5">
-                  Supported extensions: .ZIP, .TAR.GZ, .PDF, .IPYNB, .GO, .JAVA (Max 50MB)
-                </p>
-
-                <input
-                  type="file"
-                  id="student-file-upload-input"
-                  className="hidden"
-                  onChange={(e) => {
-                    if (e.target.files && e.target.files[0]) {
-                      setSelectedFile(e.target.files[0].name);
-                      setSelectedFileSize(`${(e.target.files[0].size / (1024 * 1024)).toFixed(1)} MB`);
-                    }
-                  }}
-                />
-
-                <div className="flex items-center justify-center gap-2 mt-3">
-                  <button
-                    type="button"
-                    onClick={() => document.getElementById('student-file-upload-input')?.click()}
-                    className="px-3.5 py-1.5 bg-white border border-slate-300 text-slate-800 text-xs font-semibold rounded-lg hover:bg-slate-50 transition-colors shadow-2xs"
-                  >
-                    Browse Local File
-                  </button>
-                </div>
-
-                {/* Selected File Chip */}
-                {selectedFile && (
-                  <div className="mt-3 p-2.5 bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-medium rounded-xl flex items-center justify-between">
-                    <div className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                      <span className="font-mono font-bold">{selectedFile}</span>
-                      <span className="text-emerald-700 text-[11px]">({selectedFileSize})</span>
+              {structuredQuiz ? (
+                <div className="space-y-3">
+                  {structuredQuiz.questions.map((question, index) => (
+                    <div key={question.id} className="rounded-xl border border-slate-200 p-3">
+                      <div className="mb-2 text-xs font-bold text-slate-800">
+                        Câu {index + 1} • {question.type === 'essay' ? 'Tự luận' : 'Trắc nghiệm'} • {question.points} điểm
+                      </div>
+                      <p className="mb-3 text-sm text-slate-700">{question.prompt}</p>
+                      {question.type === 'multiple_choice' && question.options ? (
+                        <div className="grid gap-2 sm:grid-cols-2">
+                          {question.options.map((option, optionIndex) => (
+                            <label key={optionIndex} className="flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-xs">
+                              <input
+                                type="radio"
+                                name={`quiz-${question.id}`}
+                                checked={quizAnswers[question.id] === optionIndex}
+                                onChange={() => setQuizAnswers((answers) => ({ ...answers, [question.id]: optionIndex }))}
+                              />
+                              {option}
+                            </label>
+                          ))}
+                        </div>
+                      ) : (
+                        <textarea
+                          value={typeof quizAnswers[question.id] === 'string' ? String(quizAnswers[question.id]) : ''}
+                          onChange={(event) => setQuizAnswers((answers) => ({ ...answers, [question.id]: event.target.value }))}
+                          rows={4}
+                          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+                          placeholder="Nhập câu trả lời..."
+                        />
+                      )}
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => setSelectedFile('')}
-                      className="text-slate-400 hover:text-rose-600 text-[11px] font-bold"
-                    >
-                      Remove
-                    </button>
-                  </div>
-                )}
-              </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="space-y-3">
+                  {essayQuiz && (
+                    <div className="space-y-3 rounded-xl border border-slate-200 p-3">
+                      <p className="text-xs font-semibold text-slate-700">
+                        Hoàn thành các câu hỏi dưới đây trong bài làm PDF của bạn:
+                      </p>
+                      {essayQuiz.questions.map((question, index) => (
+                        <div key={question.id} className="border-t border-slate-100 pt-3 first:border-0 first:pt-0">
+                          <div className="mb-1 text-xs font-bold text-slate-800">
+                            Câu {index + 1} • {question.type === 'essay' ? 'Tự luận' : 'Trắc nghiệm'} • {question.points} điểm
+                          </div>
+                          <p className="text-sm text-slate-700">{question.prompt}</p>
+                          {question.type === 'multiple_choice' && question.options && (
+                            <ol className="mt-2 list-[upper-alpha] space-y-1 pl-5 text-xs text-slate-600">
+                              {question.options.map((option, optionIndex) => (
+                                <li key={optionIndex}>{option}</li>
+                              ))}
+                            </ol>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
 
+                  <div
+                    className="p-5 border-2 border-dashed border-indigo-200 hover:border-indigo-500 rounded-2xl bg-indigo-50/20 text-center transition-colors"
+                    onDragOver={(event) => event.preventDefault()}
+                    onDrop={(event) => {
+                      event.preventDefault();
+                      const file = event.dataTransfer.files[0];
+                      if (file) selectSubmissionFile(file);
+                    }}
+                  >
+                    <Upload className="w-8 h-8 text-indigo-600 mx-auto mb-2" />
+                    <p className="text-xs font-bold text-slate-800">
+                      {hasEssayQuestions
+                        ? 'Chọn bài làm PDF hoặc kéo thả tệp vào đây'
+                        : 'Select your project archive or drag & drop files here'}
+                    </p>
+                    <p className="text-[11px] text-slate-400 mt-0.5">
+                      {hasEssayQuestions
+                        ? 'Bài tự luận cần nộp dưới dạng PDF. Tối đa 15 MiB và 100 trang.'
+                        : 'Supported extensions: .ZIP, .TAR.GZ, .PDF, .IPYNB, .GO, .JAVA. PDF: maximum 15 MiB and 100 pages.'}
+                    </p>
+
+                    <input
+                      type="file"
+                      id="student-file-upload-input"
+                      accept={hasEssayQuestions
+                        ? '.pdf,application/pdf'
+                        : '.zip,.tar.gz,.pdf,.ipynb,.go,.java'}
+                      className="hidden"
+                      onChange={(event) => {
+                        const file = event.target.files?.[0];
+                        if (file) selectSubmissionFile(file);
+                        event.target.value = '';
+                      }}
+                    />
+
+                    <div className="flex items-center justify-center gap-2 mt-3">
+                      <button
+                        type="button"
+                        onClick={() => document.getElementById('student-file-upload-input')?.click()}
+                        className="px-3.5 py-1.5 bg-white border border-slate-300 text-slate-800 text-xs font-semibold rounded-lg hover:bg-slate-50 transition-colors shadow-2xs"
+                      >
+                        Browse Local File
+                      </button>
+                    </div>
+
+                    {(selectedFile || selectedFileName) && (
+                      <div className="mt-3 p-2.5 bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-medium rounded-xl flex items-center justify-between">
+                        <div className="flex items-center gap-2">
+                          <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                          <span className="font-mono font-bold">{selectedFile?.name || selectedFileName}</span>
+                          <span className="text-emerald-700 text-[11px]">({selectedFileSize})</span>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setSelectedFile(null);
+                            setSelectedFileName('');
+                            setSelectedFileSize('');
+                          }}
+                          className="text-slate-400 hover:text-rose-600 text-[11px] font-bold"
+                        >
+                          Remove
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )}
               {/* Submission Notes / GitHub Repo URL */}
               <div>
                 <label className="block font-semibold text-slate-700 mb-1">
@@ -622,6 +674,12 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
                 </span>
               </label>
 
+              {submitError && (
+                <div role="alert" className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-700">
+                  {submitError}
+                </div>
+              )}
+
               {/* Modal Actions */}
               <div className="flex justify-end gap-2 pt-2 border-t border-slate-100">
                 <button
@@ -633,7 +691,13 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
                 </button>
                 <button
                   type="submit"
-                  disabled={submitting || !selectedFile || !academicIntegrityChecked}
+                  disabled={
+                    submitting ||
+                    !academicIntegrityChecked ||
+                    (structuredQuiz
+                      ? structuredQuiz.questions.some((question) => isQuizAnswerMissing(quizAnswers[question.id]))
+                      : !selectedFile)
+                  }
                   id="btn-confirm-submit-assignment"
                   className="px-5 py-2 font-bold text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed rounded-xl shadow-xs flex items-center gap-2"
                 >
@@ -718,6 +782,7 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
                   Your notes: "{activeFeedbackItem.submissionNotes}"
                 </p>
               )}
+
             </div>
 
             {/* Close Button */}
@@ -734,6 +799,23 @@ export const StudentAssignments: React.FC<StudentAssignmentsProps> = ({
           </div>
         </Modal>
       )}
+
+      <Modal
+        isOpen={Boolean(assignmentPdfUrl || assignmentPdfError)}
+        onClose={() => {
+          if (assignmentPdfUrl) URL.revokeObjectURL(assignmentPdfUrl);
+          setAssignmentPdfUrl(null);
+          setAssignmentPdfError(null);
+        }}
+        title="Đề bài PDF"
+        maxWidth="2xl"
+      >
+        {assignmentPdfError ? (
+          <p role="alert" className="text-sm text-rose-700">{assignmentPdfError}</p>
+        ) : assignmentPdfUrl ? (
+          <iframe title="Đề bài PDF" src={assignmentPdfUrl} className="w-full h-[70vh] rounded-lg" />
+        ) : null}
+      </Modal>
     </div>
   );
 };

@@ -61,6 +61,47 @@ export interface WeightedGradeComponent {
   weight: number;
 }
 
+export function normalizeGradeComponentKey(component: string): string {
+  const normalized = String(component || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim()
+    .toLowerCase()
+    .replace(/[-_]+/g, ' ')
+    .replace(/\s+/g, ' ');
+
+  const aliases: Record<string, string> = {
+    attendance: 'attendance',
+    'attendance score': 'attendance',
+    'diem danh': 'attendance',
+    'chuyen can': 'attendance',
+    'diem danh chuyen can': 'attendance',
+    'chuyen can diem danh': 'attendance',
+    assignment: 'assignment',
+    'assignment score': 'assignment',
+    'bai tap': 'assignment',
+    midterm: 'midterm',
+    'midterm exam': 'midterm',
+    'midterm score': 'midterm',
+    'giua ky': 'midterm',
+    'giua ki': 'midterm',
+    'diem giua ky': 'midterm',
+    'diem giua ki': 'midterm',
+    'kiem tra giua ky': 'midterm',
+    'kiem tra giua ki': 'midterm',
+    final: 'finalExam',
+    'final exam': 'finalExam',
+    'final score': 'finalExam',
+    'cuoi ky': 'finalExam',
+    'cuoi ki': 'finalExam',
+    'thi cuoi ky': 'finalExam',
+    'thi cuoi ki': 'finalExam',
+    quiz: 'quiz',
+    'bai kiem tra': 'quiz',
+  };
+  return aliases[normalized] || `custom:${normalized}`;
+}
+
 export interface AssignmentScore {
   score: number;
   maxScore: number;
@@ -110,6 +151,24 @@ export function calculateWeightedGrade(components: WeightedGradeComponent[]): {
     overallScore: Math.round((weightedTotal / totalWeight) * 10) / 10,
     totalWeight,
   };
+}
+
+export function calculateGradeDistributionScore(
+  components: WeightedGradeComponent[],
+  attendanceExceeded: boolean
+): number | null {
+  const { overallScore, totalWeight } = calculateWeightedGrade(components);
+  if (totalWeight <= 0) return null;
+  return attendanceExceeded ? 0 : overallScore / 10;
+}
+
+export function isAttendanceBelowMinimum(attendedSessions: number, totalSessions: number): boolean {
+  return (
+    Number.isFinite(attendedSessions) &&
+    Number.isFinite(totalSessions) &&
+    totalSessions > 0 &&
+    attendedSessions / totalSessions < 0.8
+  );
 }
 
 /**

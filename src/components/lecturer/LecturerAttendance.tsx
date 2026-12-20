@@ -37,8 +37,13 @@ interface LecturerAttendanceProps {
   schedule?: import('../../types').ScheduleItem[];
   selectedSchedule?: ScheduleItem | null;
   sessions?: AttendanceSession[];
-  onUpdateAttendance?: (studentId: string, newStatus: AttendanceStatus) => void;
-  onMarkAllPresent?: () => void;
+  onUpdateAttendance?: (
+    studentId: string,
+    newStatus: AttendanceStatus,
+    courseId?: string,
+    sessionId?: string
+  ) => void;
+  onMarkAllPresent?: (courseId?: string, sessionId?: string) => void;
   onCreateSession?: (newSession: {
     courseId: string;
     courseCode: string;
@@ -532,14 +537,14 @@ export const LecturerAttendance: React.FC<LecturerAttendanceProps> = ({
 
     // Also notify general roster if handler available
     if (onUpdateAttendance) {
-      onUpdateAttendance(studentId, newStatus);
+      onUpdateAttendance(studentId, newStatus, activeSession.courseId, activeSession.id);
     }
   };
 
   const handleMarkAllPresentClick = () => {
     if (!activeSession) return;
     if (onMarkAllPresent) {
-      onMarkAllPresent();
+      onMarkAllPresent(activeSession.courseId, activeSession.id);
     }
   };
 

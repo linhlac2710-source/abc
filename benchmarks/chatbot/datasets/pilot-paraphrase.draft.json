@@ -1,0 +1,175 @@
+{
+  "datasetId": "smart-classroom-chatbot-pilot-paraphrase-v0",
+  "version": "0.2.0-draft",
+  "status": "DRAFT",
+  "courseScope": "primary-course",
+  "sourceDataset": "pilot-20.draft.json",
+  "pairs": [
+    {
+      "pairId": "PARA-PILOT-001",
+      "questionId": "PILOT-001",
+      "originalQuestion": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "paraphrase": "Marketing theo định nghĩa rộng bao gồm những hoạt động gì và hướng tới mục đích nào?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-002",
+      "questionId": "PILOT-002",
+      "originalQuestion": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "paraphrase": "Tài liệu mô tả MIS trong marketing là hệ thống như thế nào?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-003",
+      "questionId": "PILOT-003",
+      "originalQuestion": "Phân đoạn thị trường được hiểu là gì?",
+      "paraphrase": "Khái niệm phân chia thị trường thành các đoạn trong tài liệu được giải thích ra sao?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-004",
+      "questionId": "PILOT-004",
+      "originalQuestion": "Định vị thị trường có nghĩa là gì?",
+      "paraphrase": "Trong marketing, định vị thị trường nhằm tạo ra điều gì trong tâm trí khách hàng mục tiêu?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-005",
+      "questionId": "PILOT-005",
+      "originalQuestion": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "paraphrase": "Hãy nêu tuần tự các giai đoạn của quá trình nghiên cứu marketing.",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-006",
+      "questionId": "PILOT-006",
+      "originalQuestion": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "paraphrase": "Nhà quản trị có thể sử dụng việc nghiên cứu môi trường marketing để đạt những mục tiêu nào?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-007",
+      "questionId": "PILOT-007",
+      "originalQuestion": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "paraphrase": "Các nhân tố xã hội nào gắn với hành vi tiêu dùng, và vì sao không nên tách người tiêu dùng khỏi cộng đồng của họ?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-008",
+      "questionId": "PILOT-008",
+      "originalQuestion": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "paraphrase": "Khi chọn thị trường mục tiêu, doanh nghiệp cần đánh giá những gì và quyết định ra sao?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-009",
+      "questionId": "PILOT-009",
+      "originalQuestion": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "paraphrase": "Môi trường vi mô khác môi trường vĩ mô như thế nào về mức độ ảnh hưởng và khả năng doanh nghiệp tác động?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-010",
+      "questionId": "PILOT-010",
+      "originalQuestion": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "paraphrase": "Theo tài liệu, quảng cáo và PR khác nhau thế nào về hình thức truyền tin và việc trả chi phí?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-011",
+      "questionId": "PILOT-011",
+      "originalQuestion": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "paraphrase": "Ở hai giai đoạn giới thiệu và tăng trưởng, đặc điểm thị trường và mục tiêu marketing khác nhau ra sao?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-012",
+      "questionId": "PILOT-012",
+      "originalQuestion": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "paraphrase": "Nếu phân nhóm khách hàng dựa vào tuổi tác và mức thu nhập, doanh nghiệp đang dùng tiêu thức phân đoạn gì?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-013",
+      "questionId": "PILOT-013",
+      "originalQuestion": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "paraphrase": "Với sản phẩm mới bán chậm và đang gây lỗ, đó là giai đoạn nào của chu kỳ sống, mục tiêu là gì và hoạt động xúc tiến nào được khuyến nghị?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-014",
+      "questionId": "PILOT-014",
+      "originalQuestion": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "paraphrase": "Khi người tiêu dùng tìm hiểu thông tin sau khi nhận thấy nhu cầu, họ đang ở giai đoạn nào của tiến trình mua?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-015",
+      "questionId": "PILOT-015",
+      "originalQuestion": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "paraphrase": "Hãy tổng hợp trình tự phân đoạn, chọn thị trường mục tiêu và định vị; định vị giúp doanh nghiệp đạt điều gì với khách hàng mục tiêu?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-016",
+      "questionId": "PILOT-016",
+      "originalQuestion": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "paraphrase": "Khi sản phẩm bước vào giai đoạn tăng trưởng, điều gì xảy ra với tiêu thụ, số đối thủ và lợi nhuận, doanh nghiệp theo đuổi mục tiêu marketing nào, và vòng đời sản phẩm tác động tới cấu trúc truyền thông ra sao?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-017",
+      "questionId": "PILOT-017",
+      "originalQuestion": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "paraphrase": "Nếu doanh thu hiện tại là 10 tỷ đồng, dự báo năm sau tăng 20% và ngân sách xúc tiến bằng 5% doanh thu dự kiến, cần chi bao nhiêu?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-018",
+      "questionId": "PILOT-018",
+      "originalQuestion": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "paraphrase": "Trong bảng về loại hàng hóa và thị trường, những công cụ xúc tiến nào được nêu cho nhóm hàng tư liệu sản xuất?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-019",
+      "questionId": "PILOT-019",
+      "originalQuestion": "Thủ đô của Pháp là thành phố nào?",
+      "paraphrase": "Thành phố nào là thủ đô nước Pháp?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    },
+    {
+      "pairId": "PARA-PILOT-020",
+      "questionId": "PILOT-020",
+      "originalQuestion": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "paraphrase": "Các tài liệu này cho biết thị phần hiện tại của Vinamilk trên thị trường sữa Việt Nam là bao nhiêu?",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewerNote": ""
+    }
+  ],
+  "notes": [
+    "These are paraphrase variants for repeatability testing, not additional Golden Dataset questions.",
+    "Every pair needs human confirmation that both phrasings request the same answer.",
+    "Paraphrase runs are not included in the independent 20-question count; one paraphrase per question is planned as a separate stability check.",
+    "No paraphrase is APPROVED."
+  ]
+}

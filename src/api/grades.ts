@@ -15,11 +15,25 @@ export interface GradeRecord {
 
 export interface ClassStudentResult {
   student_id: number;
+  class_id?: number;
   student_code: string;
   student_name: string;
+  attendance_stats?: {
+    total: number;
+    present: number;
+    late: number;
+    absent: number;
+    excused?: number;
+    attendanceRate: number;
+    absenceRate: number;
+    attendanceExceeded?: boolean;
+    attendanceScore?: number;
+  };
+  attendance_exceeded?: boolean;
   grades: Array<{ id: number; component: string; score: number; weight: number; created_at: string }>;
   total_weight: number;
   aggregate_score: number;
+  letter_grade?: string;
   is_complete: boolean;
 }
 

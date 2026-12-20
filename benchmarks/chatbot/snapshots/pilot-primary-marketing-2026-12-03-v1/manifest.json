@@ -1,0 +1,1049 @@
+{
+  "schemaVersion": 1,
+  "snapshotVersion": "pilot-primary-marketing-2026-12-03-v1",
+  "courseScope": "primary-course only",
+  "documentCount": 8,
+  "totalPages": 246,
+  "totalExtractedCharacters": 82540,
+  "chunkCount": 81,
+  "chunking": {
+    "algorithm": "splitTextIntoChunks from src/server/lessonDocumentStorage.ts",
+    "configuration": {
+      "maximumCharacters": 1200,
+      "preferredBreak": "\\n\\n",
+      "preferredBreakMinimumOffset": 700,
+      "overlap": 0
+    },
+    "implementationPath": "src/server/lessonDocumentStorage.ts",
+    "implementationSha256": "f6893667b6c901c458ca6bd002eda0ee5d7344086277bbf41d0b67de73eda7e1"
+  },
+  "baselineImplementation": {
+    "extractionPath": "benchmarks/chatbot/inspect-input-documents.ts",
+    "extractionSha256": "3d05496e3c3af6326e5c4d325d611feb00a676db3e2c64dbffe3f8c02090d61c",
+    "ragPath": "src/server/ragChat.ts",
+    "ragSha256": "80dfa5a0ee4a49bdb00439a9d3c433b7753e60f315994b2d67141976602e2377",
+    "serverPath": "server.ts",
+    "serverSha256": "369fa2a678673438c02b798082fddedc5fdd0e8e5c646c7c8cfe0e17901b3e4e"
+  },
+  "baselineConfig": {
+    "path": "benchmarks/chatbot/configs/v0.json",
+    "sha256": "e3f218fece2f1e508c44d7096140a1d59d4eed2c3d1063af6c0c4b98f69adb65"
+  },
+  "sourceArtifacts": {
+    "documentInventorySha256": "d4ee124d7d4b66b6c2500f4d6d2ab5dab46899206dc3578666fb5549021b4306",
+    "chunkInventorySha256": "c94514ac73fa29abb2d8905b9610ab8546b327a751576dd87be39fe0d30950b2",
+    "datasetPath": "benchmarks/chatbot/datasets/pilot-20.draft.json",
+    "datasetSha256": "6d350b4c24ea71416081286ae672c8a6adf424be31ab4c0b0ae2d6849551df8f",
+    "datasetQuestionCount": 20,
+    "datasetPendingReviewCount": 20,
+    "paraphrasePath": "benchmarks/chatbot/datasets/pilot-paraphrase.draft.json",
+    "paraphraseSha256": "fae160055ca0f1033ef87941150b98ffdd981bd48073c3d1ca540be19ecae5ea",
+    "paraphraseCount": 20
+  },
+  "documents": [
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf",
+      "byteSize": 1625710,
+      "sha256": "b48076cc816b9de8d5348fb4a175d73e0548aec5b2bf9fb510023f398ce10f6f",
+      "pageCount": 17,
+      "chunkCount": 5,
+      "pagesWithoutExtractableText": [
+        1
+      ],
+      "stableDocumentId": "document-0d84293b99b9717cd12373d89aa1e7ceb819291f4c241cbeed89befe6dba0f64",
+      "chunks": [
+        {
+          "offlineChunkId": "862e0205-4cba-44c8-9f2d-beba1c111c82",
+          "stableChunkId": "chunk-2accca2cb8585ad699b31036512ce2e678e2c383cbc18a49a2fa3d08199256ef",
+          "chunkIndex": 0,
+          "textSha256": "520ac4d58f208191649cadde00f8eb35ffafbf9ef53324a8b6afcdabf0ca0e1e",
+          "expectedPageNumbers": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "offlineChunkId": "4a5cce4e-9822-431e-b213-a3391c8fc200",
+          "stableChunkId": "chunk-f5fdb33540842e9736a907ab6f2ecb40e2c5717f21d207186fb1194b8be91cb9",
+          "chunkIndex": 1,
+          "textSha256": "3433effa77d15a0bf794dea223e391ff7fa1cbbda2e1eca6ce7797c6abd4fb8f",
+          "expectedPageNumbers": [
+            8,
+            9
+          ]
+        },
+        {
+          "offlineChunkId": "ea0613e0-54df-41a4-bd5a-149671aa7596",
+          "stableChunkId": "chunk-0bf984ee1ec9e959e2c7916c40725433549e5e0b233dd0b3cc608ee252967b05",
+          "chunkIndex": 2,
+          "textSha256": "da110c476c834e8c10a84543aa29de0aed1eb06c16f8686a6fc0a3fabda712be",
+          "expectedPageNumbers": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "offlineChunkId": "409db874-ac34-4757-9d5f-1bfd8bb50664",
+          "stableChunkId": "chunk-1500157602f967c617cf423f71b61b6418c156d5913b79a7af530cd807f2471b",
+          "chunkIndex": 3,
+          "textSha256": "b6252a72ce1874ae959d326358d5ea857d147e353d405edc539e8b7226ba69a6",
+          "expectedPageNumbers": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "offlineChunkId": "9bbc0875-20e3-4d4f-bd65-683e87d79247",
+          "stableChunkId": "chunk-c23e7a6ca50300c59601460fef3da3e9f19c99220acd4bae28b0de5cceb9bde8",
+          "chunkIndex": 4,
+          "textSha256": "61eb97515d1ed449bdd508ed7374098d0926a2e4eb8ca610fcc9eb05fe99371e",
+          "expectedPageNumbers": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf",
+      "byteSize": 847902,
+      "sha256": "cf54033285b8de5f6c0312cb4c0d5a16962ed1a0fec6e61c8279b96ddad24da3",
+      "pageCount": 20,
+      "chunkCount": 7,
+      "pagesWithoutExtractableText": [],
+      "stableDocumentId": "document-44ac0bfe7cbcb51a2e41c1351dacb4e99288c7bb3162aa471c61d736202ff43e",
+      "chunks": [
+        {
+          "offlineChunkId": "ff503d5f-2d6e-4e91-9e0c-86b71e3004cb",
+          "stableChunkId": "chunk-3487d77b5c016d5b2e5d7dda218c6f77bbf3e06cca1edbac470d5677c069e31a",
+          "chunkIndex": 0,
+          "textSha256": "78ca61a8ec40687d20b7a58c49518c96d7368d84335b552de5bd78ed8caf84c7",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "offlineChunkId": "c79fa00f-bfa6-4f2e-b7f2-516c338bf955",
+          "stableChunkId": "chunk-ea7a2304892b43858f41291cb56a57c96f21f4aef454e02f796875fd83f06cf9",
+          "chunkIndex": 1,
+          "textSha256": "28c5f29af37e3ba91836d655bd244ee96b169ef5b737a67507504aede4a0fd38",
+          "expectedPageNumbers": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "offlineChunkId": "2c17cce5-2cfd-4cc6-a93b-04e626f11df6",
+          "stableChunkId": "chunk-5a572eeab0c79947f33484e41b7553b6ed7bf51333cf293dc8dabba3456c28c8",
+          "chunkIndex": 2,
+          "textSha256": "b948b994fc579dddbcf982ac204c3dab9139b4ca110b1e4588d50322bd0e0b83",
+          "expectedPageNumbers": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "offlineChunkId": "de15c6fe-ef1c-4b73-a0d4-4f208a226a8b",
+          "stableChunkId": "chunk-12c005f3b55fced445ee66da17fad7305ccea321dfb600dc3b32fde9731f125a",
+          "chunkIndex": 3,
+          "textSha256": "ae853f77df21c030562c205c2aba5bed043587cc85352ba4f73edfc5d69bce01",
+          "expectedPageNumbers": [
+            12,
+            13
+          ]
+        },
+        {
+          "offlineChunkId": "6c6d17f4-8d9d-4d55-8b4f-fe6f372f068d",
+          "stableChunkId": "chunk-958029374b793999a43ae102f493085c3af43737c26ed0fe1b14a0d9411c9093",
+          "chunkIndex": 4,
+          "textSha256": "6ba8e63cd4ba2c5b361306490a3d9e5b70a72a64e4c45fe125412f7da0eee211",
+          "expectedPageNumbers": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "offlineChunkId": "40bfe455-62e6-462d-9e2f-bd11ac93abe4",
+          "stableChunkId": "chunk-b66115010bd1bb90c148fe8485a8cdf32dfe27289226b8fdf79fc288e0b0f504",
+          "chunkIndex": 5,
+          "textSha256": "ed50f4b2254e5ede0c0b80d65d7d911a649a29492e14286efc663469ac1ac827",
+          "expectedPageNumbers": [
+            17,
+            18
+          ]
+        },
+        {
+          "offlineChunkId": "a611ae5b-9bd3-40cd-951d-17e55f46e4c5",
+          "stableChunkId": "chunk-af44f771d3496ad17d9baf351b63d775d0b415ff9e1d87cb3650bc71f555cb6b",
+          "chunkIndex": 6,
+          "textSha256": "7de44070fd4256d013bfec288e368f27f5e4c5cac5e4dfa94dbe77201c2197d3",
+          "expectedPageNumbers": [
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf",
+      "byteSize": 1960770,
+      "sha256": "b6d7bf5f205a7214aa9478f181722b43c664bb0e46486d597321e4925329692e",
+      "pageCount": 29,
+      "chunkCount": 10,
+      "pagesWithoutExtractableText": [],
+      "stableDocumentId": "document-e8fbc0f69f3456b0c6ad2222abaacdc32dbdd0de6a497455a5a2add85b4a25b9",
+      "chunks": [
+        {
+          "offlineChunkId": "fa489d8d-7c74-4933-ac4d-37dd0191605e",
+          "stableChunkId": "chunk-7ce7e653ae142f86128c785b26d16e483ade2fd4ea3b108fee0a4e0110d898b5",
+          "chunkIndex": 0,
+          "textSha256": "89547ca9cfd134c21e5328f611d9026c54b2f96cceba1b5ca650542d1287e4e5",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "offlineChunkId": "6a01e819-559c-463e-b0f4-97b2f0bf24d8",
+          "stableChunkId": "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a",
+          "chunkIndex": 1,
+          "textSha256": "ea4a5d1291e0a78a7e61126c4884bd0a17b9c4563d1fbe45d6f8a2647e9b5b27",
+          "expectedPageNumbers": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "offlineChunkId": "2ee412aa-a643-4f43-b729-d7534a74d8b7",
+          "stableChunkId": "chunk-8a72dcc996091abc8ddcaf3c0c6c66df642c0dabe3367df7315c9eb0ab5db6fc",
+          "chunkIndex": 2,
+          "textSha256": "656404e1a6a04d2789e517697cc1aabddb5ce294b8fbf846773b67f73af11f36",
+          "expectedPageNumbers": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "offlineChunkId": "da5d075f-1f23-43b9-a45b-124db935b36d",
+          "stableChunkId": "chunk-9ac0df03f50aa9eb6bc5d730524314bd4c0d1e262c1ad297202b9cc74b517dd0",
+          "chunkIndex": 3,
+          "textSha256": "f607f30889c9556972710c2d267e527c62ebd5f07cb31f6c7a7cdf9f89424546",
+          "expectedPageNumbers": [
+            11,
+            12
+          ]
+        },
+        {
+          "offlineChunkId": "261117bd-0d61-42b1-b905-97b197cc6aff",
+          "stableChunkId": "chunk-dd332200f7ef5e229c813ccf17f507de7b7365144ae8122929705aa3ea1f00dc",
+          "chunkIndex": 4,
+          "textSha256": "72016117469ad509b9d4631186efacc618bc2b48f6333301cdc1e8c2380a449d",
+          "expectedPageNumbers": [
+            13,
+            14
+          ]
+        },
+        {
+          "offlineChunkId": "b001ab6a-b186-4275-9253-8172343b5f2f",
+          "stableChunkId": "chunk-63c75060cb924a7d97f7eb42721d7fa3b5491fdfc279e94d34a4dd9b2aa4bc76",
+          "chunkIndex": 5,
+          "textSha256": "ffcf88c6ca962c453b118286d2cd3c049423ec2d9ade9fcdea380a5da283b4b3",
+          "expectedPageNumbers": [
+            15,
+            16
+          ]
+        },
+        {
+          "offlineChunkId": "d7bec0ca-92c9-4dc8-bead-856cd5226c8d",
+          "stableChunkId": "chunk-8784f257ef0b160485cba8c0bcb09e6d7570f00d45760f66244c11f30d0dcc9d",
+          "chunkIndex": 6,
+          "textSha256": "14d52fa0cd9efda878ec112623b31b00c6ba0027c312348c84dbc3bc5dcd3aa0",
+          "expectedPageNumbers": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "offlineChunkId": "f107ef41-c838-46c4-8b2b-c70cc0dd34e0",
+          "stableChunkId": "chunk-3b01d8466050ffd0027bc58a98d18aa660f5a9e60bf669ba27cc46e749ed9179",
+          "chunkIndex": 7,
+          "textSha256": "c103490248013275d1829acd565f13de0b3740044a0fad8086c3f93d2c642528",
+          "expectedPageNumbers": [
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "offlineChunkId": "12fcd966-251e-4fbf-a414-6fca6bbd0cb7",
+          "stableChunkId": "chunk-bbb639a0be0587fb5e58c0e6ae343ac3e67b311513bad9a881318017315f180a",
+          "chunkIndex": 8,
+          "textSha256": "5077d765548a72f14704a4d73ef2ff2796cdebf930a4fb13538517c555e181fa",
+          "expectedPageNumbers": [
+            23,
+            24
+          ]
+        },
+        {
+          "offlineChunkId": "262b8b8f-6db3-488e-8ab3-d4a3a1685eb5",
+          "stableChunkId": "chunk-ff0d8a43b216725bfffe1b6d7151a8d4e14a1a0c85efb3afad27f362abd2a84b",
+          "chunkIndex": 9,
+          "textSha256": "37c878fe8f803c6b82569003e24a814eb77d174ef6cf86df3680178d480d4de4",
+          "expectedPageNumbers": [
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf",
+      "byteSize": 2299085,
+      "sha256": "a13ef3378cecddf29ceb5cd568d1d7912fa10bb12ff5ac7f6375b2ae8ede5846",
+      "pageCount": 37,
+      "chunkCount": 14,
+      "pagesWithoutExtractableText": [],
+      "stableDocumentId": "document-488e9dd4f06be780ed0186d11b9ef41bbc183aa7cbf7a6a8d3581f2de3e9db1f",
+      "chunks": [
+        {
+          "offlineChunkId": "2d6d5791-d272-4874-8e53-afb61da29b87",
+          "stableChunkId": "chunk-ca497bce8e263312c8749540c4309d542c26414b9ab77411e45cfd0f86d76774",
+          "chunkIndex": 0,
+          "textSha256": "880d6e5598b2b540b803ed87c5bb999fe15c58c11c393656e6a6631923da769c",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "offlineChunkId": "941ffe9a-6176-49ec-8309-7444f99da2da",
+          "stableChunkId": "chunk-20d0d8805130a9aaeba86297eae813a21ac01beb869733a1cc08844df794e1f4",
+          "chunkIndex": 1,
+          "textSha256": "3611d440197d30e46ef842e5fd1f77207baa126df00a31ba6f73082072092455",
+          "expectedPageNumbers": [
+            6,
+            7
+          ]
+        },
+        {
+          "offlineChunkId": "54612f51-35dc-4510-9802-ecb40629636b",
+          "stableChunkId": "chunk-878473f12bd3fe117407cac04fdb7885820463e4fbc21a1d5227c93905435376",
+          "chunkIndex": 2,
+          "textSha256": "d964be77884c9a2489c5a1dfd618803c4fa53a7c36c4b0a5cbcefe5ac919ace1",
+          "expectedPageNumbers": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "offlineChunkId": "9ba3ae61-610f-4ac6-acb6-912f6c5cb3ff",
+          "stableChunkId": "chunk-ebdc91e9c6d4bb92b25c76d3d5cf40f304e5d1bc099d1d9354dab038662e9f12",
+          "chunkIndex": 3,
+          "textSha256": "53fd3510a90468481bb833eeb710ce4fdeb4c86f961b31200a7b8b5fa6795453",
+          "expectedPageNumbers": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "offlineChunkId": "d3a7ac0a-ab0a-4c5f-a9e8-a2a55c1b7671",
+          "stableChunkId": "chunk-9b8de0d805eeb64f01add4fe67cdb4f54b5fa7f2d53c95c8546deb4d17542f12",
+          "chunkIndex": 4,
+          "textSha256": "6f0e343f32655257bb69ff8e65be4bc50da767bcad10e128e55c053fc15844c9",
+          "expectedPageNumbers": [
+            15,
+            16
+          ]
+        },
+        {
+          "offlineChunkId": "828197a4-46dd-4312-9d17-1bb1da1538e2",
+          "stableChunkId": "chunk-0328085cf3b08ca7d1d8c095721f30c0694572a776264d60543de2e2c4b1790d",
+          "chunkIndex": 5,
+          "textSha256": "b8e6d7414f31ade21a9e1adb94dc1da1881b3c19a28744e59129d64cc1beb052",
+          "expectedPageNumbers": [
+            17,
+            18
+          ]
+        },
+        {
+          "offlineChunkId": "2f5f0ae6-4664-4c3e-bf8c-a54dae3bcecd",
+          "stableChunkId": "chunk-952197129e571343ecf56427442e9362b9484172ec9ea0409cc88bc51681def1",
+          "chunkIndex": 6,
+          "textSha256": "e3200738accb91eb0569117c8e0f8910f3e499e85128aa21f897c829a5d959c8",
+          "expectedPageNumbers": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "offlineChunkId": "8ebbff06-83ea-4335-b71f-3dfa467a426e",
+          "stableChunkId": "chunk-a17b6cc603ac28c12b7e7b61426a9823b869842ec3e16fd4b87ff805c52cddfb",
+          "chunkIndex": 7,
+          "textSha256": "585d0c3a1f0ae54ad5b24effb87543409dc3594a010311822675baa3b847adbd",
+          "expectedPageNumbers": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "offlineChunkId": "c4e9c739-22b8-4f48-a7f7-c6862e69b128",
+          "stableChunkId": "chunk-bbb8af7eae3f6769102eb92f3a6b9eb977fa5a3830767b27ef4e4deed0b1ea62",
+          "chunkIndex": 8,
+          "textSha256": "ef7cc34187ad52bfb0062cfceeeb652a6aae71a2fe9c3c01705f8082c8662c8f",
+          "expectedPageNumbers": [
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "offlineChunkId": "05af2818-2b7e-4240-aa41-35e6cc4042cd",
+          "stableChunkId": "chunk-62d331b9efe6351fe2de40e79bd8849496fa3384481d343f02b4f15b51d498a9",
+          "chunkIndex": 9,
+          "textSha256": "42fa394c3f0c765bca7861e7fa5e230596efee3ddd54491b24dfa81daaaad15b",
+          "expectedPageNumbers": [
+            28,
+            29
+          ]
+        },
+        {
+          "offlineChunkId": "f9bbae0c-ccee-4368-8196-6e6bf5433502",
+          "stableChunkId": "chunk-4e1ba34bf4e480ff06fc97ab84f17fbb1d0222e16469860e0087a3c4a08dea26",
+          "chunkIndex": 10,
+          "textSha256": "9faa4939776c99d8a3e5737a16d6cee80c033052cb272037f731dda81ee603e4",
+          "expectedPageNumbers": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "offlineChunkId": "baf09f7f-79d9-4fcf-b79b-0c7aca2a6b55",
+          "stableChunkId": "chunk-0a3cbf18acb0b7789ef535dcec611a68809dcb19922d3bfffbda3fab4805d5fb",
+          "chunkIndex": 11,
+          "textSha256": "c386ba84b4de4017674691e275d482c7cddd86ca701eea2a2524d32344b3baf8",
+          "expectedPageNumbers": [
+            33,
+            34
+          ]
+        },
+        {
+          "offlineChunkId": "5cc2e1d4-3df1-4899-99fd-d9d196f6a5db",
+          "stableChunkId": "chunk-6b9744e1afbb4f49322fef5b4e1c2347147602f651dc51ff1425eb2c7e301ec4",
+          "chunkIndex": 12,
+          "textSha256": "bc56d96bb92016b647fd3f07f9fe13b92bc0649bc167f01d316aaa67efb2db0b",
+          "expectedPageNumbers": [
+            35,
+            36
+          ]
+        },
+        {
+          "offlineChunkId": "2a3652ce-2d2d-4918-b54e-f428e7afc1f9",
+          "stableChunkId": "chunk-690e708b8badd81ae90fe9a361f1eacfa24be65bc8f9b7d762dd6e8ab58a3d36",
+          "chunkIndex": 13,
+          "textSha256": "cecdc9b63418a267053201a499368cac0bf2065f693d3a8285cc063c5a8246c2",
+          "expectedPageNumbers": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf",
+      "byteSize": 2125907,
+      "sha256": "38e77aa059828485c6220c80e34768d7f495e21186e8c11a73094167a80e14cb",
+      "pageCount": 35,
+      "chunkCount": 10,
+      "pagesWithoutExtractableText": [
+        30
+      ],
+      "stableDocumentId": "document-4db93221fa13b3993b670b7854c9625c08d1d43e9d3c5f94d415ec942f4fd259",
+      "chunks": [
+        {
+          "offlineChunkId": "b34c9fb4-511b-4f8c-aa5b-5eb9a0b910c9",
+          "stableChunkId": "chunk-d58ce372e619ba4b47e657b23e984ca8a3f5da74ea8d470eb6e8ad98c4282414",
+          "chunkIndex": 0,
+          "textSha256": "c0ccb3d25c30681b9413e4a4833264e94303c758e03a57a4e18d5329e5e2df10",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "offlineChunkId": "c25d3db0-ab32-4bfe-96ae-5623a50c826b",
+          "stableChunkId": "chunk-4f910794746be900bed279c703fe7d2d69bb37a9cf4a202497ba6bbb7b17beae",
+          "chunkIndex": 1,
+          "textSha256": "c4ee70647645d32e3ad8517be3ccc263a7bf085f3505ea32ded466642d6feeac",
+          "expectedPageNumbers": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "offlineChunkId": "1655f632-f94e-4da7-bd1b-be8289477c62",
+          "stableChunkId": "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7",
+          "chunkIndex": 2,
+          "textSha256": "ec95ee24aa86b45fcc68a7e5cc706bbae912d83c09cd60a39d731b9678ac017f",
+          "expectedPageNumbers": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "offlineChunkId": "b37691a1-2661-4b53-8e86-7960333fe55f",
+          "stableChunkId": "chunk-56851f9b4f0cf51742bc1c710a08ad37131df8306f75505e279bc4afcbe7a0ab",
+          "chunkIndex": 3,
+          "textSha256": "1cab7362ed4a62240bab3d69065bc9e874ba7d89c95fd522cd2eaef8b6a8e1d5",
+          "expectedPageNumbers": [
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "offlineChunkId": "edc659f9-36d7-4462-9949-4fa3f9c1365e",
+          "stableChunkId": "chunk-fdba76328b1969ad2bd1e249aefb8d83fcb54d5a9f640f8e06cc57f06eafd93c",
+          "chunkIndex": 4,
+          "textSha256": "60cf4767f049d65a49cbe517e43dcfa5629a9bbd1a9932692e6cce52415ddc0e",
+          "expectedPageNumbers": [
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "offlineChunkId": "4bd5ff19-6b9c-4326-aafe-a29eed147935",
+          "stableChunkId": "chunk-605fbb5b148ab4bcc589582d05dcf31eca51667aba5669e45bfc3d3fc243be5d",
+          "chunkIndex": 5,
+          "textSha256": "6017817eb9143f542b95fef730b6c284da82da990d91e647a0d78cfe9efbf88a",
+          "expectedPageNumbers": [
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "offlineChunkId": "7fec9f6a-0fe0-459e-8675-361394b015ea",
+          "stableChunkId": "chunk-435f8d1a8d84fb5a36498076c9118c584298d81950946a4cd70d6c598f054a57",
+          "chunkIndex": 6,
+          "textSha256": "a3bc5b45b484a5b6120e30981b5c02391a4f5e7355dc9e2cd9e87fe2529dceac",
+          "expectedPageNumbers": [
+            24,
+            25
+          ]
+        },
+        {
+          "offlineChunkId": "ab8cc82e-cd9d-466c-846c-6273d6984cc9",
+          "stableChunkId": "chunk-3ca392f57835bf0c0882725f2d3ce952d187dc18b15ee5fe261c0d1bde19c5db",
+          "chunkIndex": 7,
+          "textSha256": "9e23c4f52ddf992169af3118ee341d2744b5597c9933f28b98fe2b18b1b77ae8",
+          "expectedPageNumbers": [
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "offlineChunkId": "164ee2b0-bb51-4bd7-a848-ec7222f0c1f2",
+          "stableChunkId": "chunk-d4d170de92267436bb597d338c916c9de36d099285f1366908aaf49c88b35d48",
+          "chunkIndex": 8,
+          "textSha256": "1a6f1472bccd3c35e33b70fa4719428cf165feb0cc14cbf8ccb80b2aa437e4b4",
+          "expectedPageNumbers": [
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "offlineChunkId": "541743ab-24b1-46cb-97c2-f2e8e90d00dd",
+          "stableChunkId": "chunk-181c8f8b3c42afd7df127c58687ac9bf5a50cb5db0812819f202bf86d23938be",
+          "chunkIndex": 9,
+          "textSha256": "8ac322d109efead12bbfa460042313d6af45ca3b9f6bc6eea6b255c70e701e3b",
+          "expectedPageNumbers": [
+            34,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf",
+      "byteSize": 3610811,
+      "sha256": "311d6fb02cbb9c6204ce5ddc4e67059928ad2a5dd203e6a1a4f18831dd8bf05f",
+      "pageCount": 37,
+      "chunkCount": 11,
+      "pagesWithoutExtractableText": [],
+      "stableDocumentId": "document-2cd4adb188cbc01983683f355346035ddca3fa762364050272c4f2b83737cb32",
+      "chunks": [
+        {
+          "offlineChunkId": "07b4e033-dd2d-4dfa-bc17-bb6fbe36f56c",
+          "stableChunkId": "chunk-8f1ce6183d1c9425aed432b67e135760363f17372a225701957b1502afa0cc68",
+          "chunkIndex": 0,
+          "textSha256": "ef16be0cd0e21ce62e3c47cf7d8d4e8c53b12e0605b3ba72a8ea35c372bdec9d",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "offlineChunkId": "7baa6660-df4a-4cdc-8558-e26f059513fb",
+          "stableChunkId": "chunk-ccdc3b6d5ae59138532a2ff324de066ee189732717ad76028ef2578467606eec",
+          "chunkIndex": 1,
+          "textSha256": "91d37194ac2cbad321aaa5efee86063a6dc3091c65ce6fede7a065a664577045",
+          "expectedPageNumbers": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "offlineChunkId": "1a2293f8-bc89-4289-b92b-810ea454bb0c",
+          "stableChunkId": "chunk-071acb797ea7d7e630e707b34396dd3a09bdedc5a9214ab6968e0c84810dbb40",
+          "chunkIndex": 2,
+          "textSha256": "27cdb1dea5b1be5af55dd414a74f5e86c5ee8fa8e0eb9da23fa73139a2775424",
+          "expectedPageNumbers": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "offlineChunkId": "f1d79fd1-0b24-4bd6-8179-914a268eaabb",
+          "stableChunkId": "chunk-874ebdb5d66a3d5f21d578dbe54a56f68fe9190b9edee1a0ce7f71569e1b6bb5",
+          "chunkIndex": 3,
+          "textSha256": "d0f45a5d89d905752376eda18fd1797b8495cb3dec9264263900c487f30d35a1",
+          "expectedPageNumbers": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "offlineChunkId": "e3797756-509c-4b4f-81da-5a2f394e63ba",
+          "stableChunkId": "chunk-9eef240dbed9b32696bd684fde9f29642cdf99e014c9f700b5303b054b9e23d4",
+          "chunkIndex": 4,
+          "textSha256": "3cedefd30e5a54ccfdd466c1511342714d75b7663144cffd5abae75ba5d96ad5",
+          "expectedPageNumbers": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "offlineChunkId": "2909a09a-1c72-4d0e-b579-f2ad8e0812ef",
+          "stableChunkId": "chunk-4586ad6777e14b02794be41ff7b43297ca6f0d2913f42c1e8a850f42712bcea4",
+          "chunkIndex": 5,
+          "textSha256": "f70b76d415cb68f0510bd76f258fba227d982f335caaf800367fbc858803fa32",
+          "expectedPageNumbers": [
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "offlineChunkId": "ae9d278f-a90b-4c8c-ad1d-4e363e692cf6",
+          "stableChunkId": "chunk-01f63c33daba95d54b5545b504215cf2afd244e5e3e9c2ba59d6f4e109c22532",
+          "chunkIndex": 6,
+          "textSha256": "04100577f50e5f258d572bb63a318ee2340632d4e733f5226d347368c797bba4",
+          "expectedPageNumbers": [
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "offlineChunkId": "e33c9d7f-4a00-4936-9846-bded6f95f92c",
+          "stableChunkId": "chunk-0795ec549eafb5df4a4b9a1ce85c00a2f3357bcc2ebe08b3c39cef7547b957bc",
+          "chunkIndex": 7,
+          "textSha256": "fa3c4f2f0bad9f74399c361c33c14cf62d03bcceba127529dbc33ecda849a5c0",
+          "expectedPageNumbers": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "offlineChunkId": "aea066e7-b2ff-41e9-884f-ded959ae3169",
+          "stableChunkId": "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055",
+          "chunkIndex": 8,
+          "textSha256": "b4f1dd17a21a32d6f73f6cc4f232beb0c2af74697a31a27b30c6ecf3fbe76060",
+          "expectedPageNumbers": [
+            32,
+            33
+          ]
+        },
+        {
+          "offlineChunkId": "86d1ac1d-3a1c-40f0-97c0-d84c2ee80c60",
+          "stableChunkId": "chunk-6b2e3c05907b31a90fc09a0b8c71eeccc927663ef78b7f293fd565d7f52ae4bc",
+          "chunkIndex": 9,
+          "textSha256": "6f4ef475d4845c8c1f10f247da9c63e268012e218b5ce39cf22e4a88a981ca83",
+          "expectedPageNumbers": [
+            34,
+            35
+          ]
+        },
+        {
+          "offlineChunkId": "2c31ce5e-5547-4677-87a9-ff244a124717",
+          "stableChunkId": "chunk-5801f03129e8bb5467429c265e870a4d2ffa26b6534cd2c1a360f1f49d532e81",
+          "chunkIndex": 10,
+          "textSha256": "cfba4e67e60309c43eeae3b1fefe26bc2f696cad336231abf649a26b80578da2",
+          "expectedPageNumbers": [
+            36,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 7 Các quyết định về giá - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 7 Các quyết định về giá - Lê Thị Hải Hà.pdf",
+      "byteSize": 1146700,
+      "sha256": "c80707bb104c9f136459dbad4ec443a9cc306b419ee460facfb0f6c61c8fa00d",
+      "pageCount": 26,
+      "chunkCount": 10,
+      "pagesWithoutExtractableText": [],
+      "stableDocumentId": "document-e1841d41a0846a8b531a3aca0b32553ec4eb323842883fa088e20fa422c6b437",
+      "chunks": [
+        {
+          "offlineChunkId": "aef0fcb9-37df-408d-a212-799399b53f4f",
+          "stableChunkId": "chunk-9d6139615e0325274bbc7b1b80513a0cf377711cc76d19467bf01c6a9e641a31",
+          "chunkIndex": 0,
+          "textSha256": "98d73290fae4c347b6c3a166ac6f58f763e5d191f5dc8b5230069ab1268d3571",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "offlineChunkId": "2a359515-8b91-4d79-ad37-198677f0d8be",
+          "stableChunkId": "chunk-ed7f3cfc8d19ffa2257f4e3c5bb32f42b3777cb057627277a622cfd01c5233db",
+          "chunkIndex": 1,
+          "textSha256": "f4e59e9e13b489adf3dbaa9040cdb6f6e9bfb30ea824ab699ce0dd5d374dbf70",
+          "expectedPageNumbers": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "offlineChunkId": "9e5e3e88-8dfc-4ed4-81e7-0874e152e561",
+          "stableChunkId": "chunk-30270c2afecd38eb8d65b64990e152c4141d132088b54822ad88a02f93d008e4",
+          "chunkIndex": 2,
+          "textSha256": "b0702e20f86873b55a68430da3b2c5ade607e0504b2f7aa60e5c13382de5583e",
+          "expectedPageNumbers": [
+            8,
+            9
+          ]
+        },
+        {
+          "offlineChunkId": "c62bdebf-b750-495c-856e-573214bae7bc",
+          "stableChunkId": "chunk-1d7fae57fcc141678536ae685689e1e2f3df8be8a504eda06c9bcb35de85e218",
+          "chunkIndex": 3,
+          "textSha256": "714c6e52987bb2768f861e0d97f040625293ecfcae8f86301da3b8c8105dcbd9",
+          "expectedPageNumbers": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "offlineChunkId": "81846ff7-45c3-4f24-8765-ffcdbe1de5c8",
+          "stableChunkId": "chunk-3d54c25b416603de3ffc4525f4dd20a2cd0c2a3d24976d353313c13e4578d192",
+          "chunkIndex": 4,
+          "textSha256": "b69534c7ab78090313dc2c6308f8db7fd222b4fbdcfcf9daadd2a50608b9b6cf",
+          "expectedPageNumbers": [
+            13,
+            14
+          ]
+        },
+        {
+          "offlineChunkId": "d609d568-2795-420d-8595-d4fec0f90f78",
+          "stableChunkId": "chunk-f7b8fa96d476f1a2f7effbdc980e3a3882c386c949a898bc69d599bdba4f5760",
+          "chunkIndex": 5,
+          "textSha256": "f66d0970ee32a07c27fb52ce526fd216c6aa6243a785df5257de6875a074fabf",
+          "expectedPageNumbers": [
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "offlineChunkId": "ed91053b-9aa0-432d-b41b-4fdd5ab78681",
+          "stableChunkId": "chunk-c36837b086216b5d85bee0960e9eaafc1ee0cca6eff9934e2d61f4ec184932ae",
+          "chunkIndex": 6,
+          "textSha256": "cfdb579f3832f31097032d2d9b856827982f1b66dd0984261d86ade50d8aeba3",
+          "expectedPageNumbers": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "offlineChunkId": "708bd409-a674-4f85-b4e2-3d41f5e9ec91",
+          "stableChunkId": "chunk-f9c531b0789b5b38e279556460c68ad68fc0a532d621e0f3a6b2d3aac316a86f",
+          "chunkIndex": 7,
+          "textSha256": "e33caec518e3975b178d3fa8a290bb63a4c7179484a98d6b3520dc9fef2cb77c",
+          "expectedPageNumbers": [
+            22,
+            23
+          ]
+        },
+        {
+          "offlineChunkId": "fb3de317-2053-469e-8bae-e403352a983c",
+          "stableChunkId": "chunk-071f88a82d11bc0d1149ea6b75339e1d26ac3b3e93f389900aff8990218e7034",
+          "chunkIndex": 8,
+          "textSha256": "067ae17253580f56ddfc187faf0214e647dfc0dcb421cb04aa6f33ffc67e8dfa",
+          "expectedPageNumbers": [
+            24
+          ]
+        },
+        {
+          "offlineChunkId": "c0a7d253-a872-4281-bfbf-039ee4ac3248",
+          "stableChunkId": "chunk-88c9b8ddefea9d74fcd698799fde5d3495380a5475514889cf736e1031f32058",
+          "chunkIndex": 9,
+          "textSha256": "5f88907ad768c08ab50cfdd873156eb960024e166f173338aeec6f80a82a30de",
+          "expectedPageNumbers": [
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "fileName": "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf",
+      "relativePath": "benchmarks\\chatbot\\input-documents\\primary-course\\Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf",
+      "byteSize": 2309923,
+      "sha256": "c7901a0bf918c815a8af8693ae64c6ff5ba2ea518f75c78762ff68caea046528",
+      "pageCount": 45,
+      "chunkCount": 14,
+      "pagesWithoutExtractableText": [],
+      "stableDocumentId": "document-fe5d414503d8440d925d13212e1cac47b5fbe1947369126326da6d6df1b3d98e",
+      "chunks": [
+        {
+          "offlineChunkId": "6cd9340b-8487-479e-973d-b1c078ead21d",
+          "stableChunkId": "chunk-93b07f61cca16985a4e2d19e18da9e083c3020b09b04680a4da791bc5578615f",
+          "chunkIndex": 0,
+          "textSha256": "f18f3d94da7e138f648e988768c0ca254cb32db1df102775f4c05cac9c3f083e",
+          "expectedPageNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "offlineChunkId": "39a2d6a9-e9cf-4117-bee7-4bf3bc1fd69b",
+          "stableChunkId": "chunk-3a27448afbddd496e4583b1381a189e0ea38625786a5e8ab53a47eb102b28d42",
+          "chunkIndex": 1,
+          "textSha256": "71c41674795ec8cdda895a35b462e4039827f2d9bfd01afe68cccb4a58adf902",
+          "expectedPageNumbers": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "offlineChunkId": "90677f43-5dd0-4fe1-873f-d037c23b23e3",
+          "stableChunkId": "chunk-74bdd4200f005333d1448b0ce1f6af6249b652034bbf94dab3fb9ebfb32d269f",
+          "chunkIndex": 2,
+          "textSha256": "d186cf9a11d9efbe0d7467955dbfcd9b54e0ed02c26d3102bcf01dffb765232c",
+          "expectedPageNumbers": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "offlineChunkId": "b9b1b01a-5c38-41bd-bb07-c5f484f9f8a5",
+          "stableChunkId": "chunk-3cd2e570303ba69677a8fd4e63fe76d2b3b29c2066016683418101d5520ecdf0",
+          "chunkIndex": 3,
+          "textSha256": "948acde1003e3ebf33c04bc3d41149db655905746b92bde5773a57bfce244237",
+          "expectedPageNumbers": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "offlineChunkId": "431a5119-c8e2-4d4e-b576-14a6de5e77f8",
+          "stableChunkId": "chunk-28fcb040e3b197fe3466fc119bb62d8c48eccdfa20d52332968f0b5be88f7dbd",
+          "chunkIndex": 4,
+          "textSha256": "2e87fde0b9db9911d20814248cee4c055cb98941a33bcb4bb54bfac2aa09f903",
+          "expectedPageNumbers": [
+            17,
+            18
+          ]
+        },
+        {
+          "offlineChunkId": "4d99808c-e857-470c-9026-ae1cd8136c5e",
+          "stableChunkId": "chunk-16be1db61552779256a1622bcb9912c7baa2e7cff6511ed7ecc6e7cd3e6f13db",
+          "chunkIndex": 5,
+          "textSha256": "587869c29ebfc1d8217438063dbaf0a0cedda6f742d6ca002eb9f3ffce19bc01",
+          "expectedPageNumbers": [
+            19,
+            20
+          ]
+        },
+        {
+          "offlineChunkId": "f9c08741-d081-4975-aea3-cfd8ad85237d",
+          "stableChunkId": "chunk-5bd52098f4c0dc6c6bb42bbaae01c8cb18f32d7afe063428173ee2a6e50397ec",
+          "chunkIndex": 6,
+          "textSha256": "5438c9df5f4f4e5804afd442bd5a73a69efa16b80cfc3ba178724dd786b701d8",
+          "expectedPageNumbers": [
+            21,
+            22
+          ]
+        },
+        {
+          "offlineChunkId": "4560dee3-93b9-49d9-b392-9a0612b1db48",
+          "stableChunkId": "chunk-2253d72830cf405c1fd709675d978d505f046a8678c5cd628d0583d9a0e3d95a",
+          "chunkIndex": 7,
+          "textSha256": "ada37288119ae5348725eda101a5ae9597d3793b1035dd0eb4cf843b48178056",
+          "expectedPageNumbers": [
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "offlineChunkId": "529fef30-47d4-4732-b6d9-95bc1b63ae42",
+          "stableChunkId": "chunk-638983699ebb247f1cc32116778a7886e755cf14f28083cbff94e2e323bae5d4",
+          "chunkIndex": 8,
+          "textSha256": "29a9d9f9b8d0623c99d2ac39957a6f0277f1be859c3a798f8af9082593bafc1e",
+          "expectedPageNumbers": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "offlineChunkId": "50af91fd-f208-4916-9a6e-13543c0cc0a3",
+          "stableChunkId": "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5",
+          "chunkIndex": 9,
+          "textSha256": "f634cfe54022a1b5882ffcdd41c24560de67f3f9b40a757c024e954bec8eb169",
+          "expectedPageNumbers": [
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "offlineChunkId": "ae1a7043-4ee0-4e90-9539-b93a024de66f",
+          "stableChunkId": "chunk-c2b04dc3dcb876c61fc9413ffd0328b0dfd4bbe233c743cab141467235a07972",
+          "chunkIndex": 10,
+          "textSha256": "ca34815ef69f6b9bd8cc174ef590d6e8616c66f87e3ac929e1485c5f391cc448",
+          "expectedPageNumbers": [
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "offlineChunkId": "24dd5eb9-b2ba-4b8b-bd82-60843b4a6e98",
+          "stableChunkId": "chunk-e2558c1550de4a5556b2ed59332aaabcf459f39e05db144c17d6c26f32f059cc",
+          "chunkIndex": 11,
+          "textSha256": "fe5a4fe2b45188efdf85dbbfc8c4875f2f0e1005584554466a218973333b1596",
+          "expectedPageNumbers": [
+            37,
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "offlineChunkId": "d12cbf48-f9b0-4d8e-8463-8951cfc377e4",
+          "stableChunkId": "chunk-c56ac414bec666bc0360efa6d2cb32b26d89b6816592f4dccb9bca5839dfff4f",
+          "chunkIndex": 12,
+          "textSha256": "d96a83a7751e1c792bd16f95a9678ec8cc179d84a053959d16d9434f52a2a4ab",
+          "expectedPageNumbers": [
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "offlineChunkId": "4340c8ab-7e68-466f-8294-bdfa5677699d",
+          "stableChunkId": "chunk-1bd6682251ea240779de25d002d8617c6859f7ed3513c611111212d7402d5cdb",
+          "chunkIndex": 13,
+          "textSha256": "f563309d16ab518740639c891d1a845c1f05ecb10fc6d33a8dc225fd3ba2c495",
+          "expectedPageNumbers": [
+            45
+          ]
+        }
+      ]
+    }
+  ],
+  "productionMapping": {
+    "productionChunkIdsAreRandom": true,
+    "requiredMatchFields": [
+      "source PDF SHA-256",
+      "document file name",
+      "chunk index",
+      "chunk text SHA-256"
+    ],
+    "mismatchAction": "Stop mapping and investigate; do not use fuzzy matching.",
+    "productionDocumentIds": "Unavailable until an approved test-database ingestion."
+  },
+  "snapshotSha256": "b4e43a3c8058305410bd1c3cbbfc4716d52c96f4b2870994181fba7a7a6f4a1c"
+}

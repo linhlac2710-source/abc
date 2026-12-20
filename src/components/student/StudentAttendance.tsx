@@ -868,7 +868,7 @@ export const StudentAttendance: React.FC<StudentAttendanceProps> = ({
                     {/* Eligibility Badge & Recent Sessions */}
                     <div className="flex flex-col items-end gap-1.5 shrink-0">
                       <Badge variant={isWarning ? 'rose' : 'emerald'} size="sm">
-                        {isWarning ? 'Vắng quá 20% (Cấm thi)' : 'Đủ điều kiện dự thi'}
+                        {isWarning ? 'Tham gia dưới 80% · Điểm 0/10 (F)' : 'Chuyên cần đạt chuẩn'}
                       </Badge>
                       {item.recentSessions && item.recentSessions.length > 0 && (
                         <div className="flex items-center gap-1 flex-wrap justify-end">

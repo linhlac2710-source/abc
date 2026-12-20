@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B · Phát hiện bất thường</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09172b;color:#f4f8ff;font-family:"Segoe UI","Noto Sans",sans-serif}.slide{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;padding:4.5cqw 5.5cqw;container-type:inline-size}.label{font-size:1cqw;color:#8fb4e8;letter-spacing:.1em;font-weight:700}.title{font-size:3.1cqw;line-height:1.1;margin:1.2cqw 0 .7cqw}.desc{font-size:1.3cqw;color:#aabbd1}.lane{display:grid;grid-template-columns:1.05fr .12fr 1.05fr .12fr 1.05fr .12fr 1.1fr;align-items:center;gap:.8cqw;margin-top:5.2cqw}.node{min-height:13cqw;border:1px solid #3c587d;background:#102542;padding:1.25cqw}.node.focus{border-color:#5796f5;background:#122e51}.node small{font:1cqw ui-monospace,monospace;color:#82b5ff}.node b{display:block;font-size:1.35cqw;margin:1.5cqw 0 .8cqw}.node p{font-size:1.25cqw;line-height:1.42;color:#b9c9de;margin:0}.connector{height:.14cqw;background:#4779b7;position:relative}.connector:after{content:"";position:absolute;right:-.02cqw;top:-.35cqw;border-left:.55cqw solid #78abf6;border-top:.4cqw solid transparent;border-bottom:.4cqw solid transparent}.controls{display:flex;gap:2.5cqw;position:absolute;left:5.5cqw;bottom:5.4cqw;font-size:1.25cqw;color:#9db0c9}.controls strong{color:#f5f8fc}.controls span{border-top:.1cqw solid #38577f;padding-top:.7cqw}.note{position:absolute;right:5.5cqw;bottom:4.8cqw;max-width:27cqw;color:#9fb2ca;font-size:1.25cqw;line-height:1.45}.note b{color:#80b0fa}.page{position:absolute;right:5.5cqw;bottom:2.6cqw;color:#8fb4e8;font:1cqw ui-monospace,monospace}
+html,body{overflow:hidden}
+</style></head><body><main class="slide">
+<h1 class="title">Phát hiện trước. Diễn giải sau.</h1><p class="desc">Giữ bằng chứng gốc xuyên suốt từ tín hiệu đến khuyến nghị điều tra.</p>
+<div class="lane">
+<section class="node"><small>01 / INGEST</small><b>Log events</b><p>Thời gian · service · severity · trace ID</p></section><i class="connector"></i>
+<section class="node"><small>02 / LINK</small><b>Tương quan</b><p>Nhóm chuỗi liên quan trong cùng request</p></section><i class="connector"></i>
+<section class="node focus"><small>03 / DETECT</small><b>Điểm bất thường</b><p>Rule / mô hình đánh dấu lệch khỏi baseline</p></section><i class="connector"></i>
+<section class="node"><small>04 / ASSIST</small><b>LLM + người</b><p>Tóm tắt bằng chứng; SRE xác minh</p></section>
+</div>
+<div class="controls"><span><strong>Đầu vào</strong><br>Log + metadata</span><span><strong>Kiểm soát</strong><br>Redaction + giới hạn ngữ cảnh</span><span><strong>Đầu ra</strong><br>Giả thuyết, không phải kết luận</span></div>
+<div class="note"><b>HITL:</b> quyết định hành động vẫn thuộc về quy trình vận hành và người trực.</div>
+</main></body></html>

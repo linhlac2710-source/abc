@@ -1,0 +1,327 @@
+{
+  "status": "NOT_RUN",
+  "plannedRuns": [
+    {
+      "questionId": "PILOT-001",
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "83956b40-7a95-4792-a6f9-cef628555651"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-002",
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "b3652218-28ad-4df9-8b95-b7d89585a3ca"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-003",
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-004",
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-005",
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "db0d7ad8-c2e1-4002-89af-0bc746b78462"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-006",
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-007",
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "aa866e58-e48d-44c4-8000-a35e08cf2514"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-008",
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-009",
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-010",
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "5d87a558-aa4c-4511-8a30-5f21b67bc013",
+        "0eeecfc2-412e-47ee-97c9-15515a1cc8c2"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-011",
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-012",
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-013",
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-014",
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "b0d7301e-0497-4801-b82c-3e3c228722f4"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-015",
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790",
+        "9dec711f-3390-4262-bebf-2d70324d6f3e",
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-016",
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708",
+        "01b87760-1a1a-4a82-86d1-165e9c2e9d89",
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-017",
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "124cb9cc-6c97-4703-921a-86765312909e"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-018",
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-019",
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    },
+    {
+      "questionId": "PILOT-020",
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "expectedEvidenceChunkIds": [],
+      "retrievedChunks": null,
+      "metrics": {
+        "recallAtK": null,
+        "precisionAtK": null,
+        "hitRateAtK": null,
+        "mrr": null,
+        "latencyMs": null
+      }
+    }
+  ],
+  "results": []
+}

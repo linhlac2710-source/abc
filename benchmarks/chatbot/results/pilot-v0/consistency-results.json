@@ -1,0 +1,127 @@
+{
+  "status": "NOT_RUN",
+  "comparisonMethod": "Compare key points, factual claims, conclusions, citations, and retrieved evidence; wording variation alone is not an error.",
+  "plannedQuestionGroups": [
+    {
+      "questionId": "PILOT-001",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatedAnswers": 3,
+      "compareOriginalWithParaphrase": true,
+      "status": "NOT_RUN"
+    }
+  ],
+  "results": []
+}

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A · Quy trình</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#10243e;font-family:"Segoe UI","Noto Sans",sans-serif}.slide{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;padding:4.5cqw 5.7cqw 3.5cqw;container-type:inline-size;border-top:.18cqw solid #1d5bc3}.kicker{font-size:1.05cqw;font-weight:700;color:#285fae;letter-spacing:.08em}.title{font-size:3.05cqw;line-height:1.1;margin:1.2cqw 0 .7cqw;letter-spacing:-.03em}.desc{font-size:1.3cqw;color:#52647b;margin:0}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:1.8cqw;margin-top:5.1cqw;position:relative}.step{position:relative;padding-top:1.5cqw;border-top:.22cqw solid #aebfd3}.step:nth-child(3){border-color:#2468db}.step b{display:block;font-size:1.52cqw;margin:1.1cqw 0 .65cqw;color:#173b69}.step p{font-size:1.25cqw;line-height:1.45;color:#53657c;margin:0;max-width:15cqw}.num{font:1cqw ui-monospace,monospace;color:#2a65bd}.arrow{position:absolute;top:-.55cqw;right:-1.45cqw;color:#2468db;font-size:1.5cqw}.signal{position:absolute;right:5.7cqw;bottom:5.2cqw;width:31cqw;border-left:.16cqw solid #c3d0df;padding-left:1.5cqw;font-size:1.25cqw;color:#425870;line-height:1.55}.signal strong{color:#1454ae}.legend{position:absolute;left:5.7cqw;bottom:4.8cqw;font-size:1cqw;color:#718096}.foot{position:absolute;right:5.7cqw;bottom:2.4cqw;font:1cqw ui-monospace,monospace;color:#2c68c2}
+html,body{overflow:hidden}
+</style></head><body><main class="slide">
+<h1 class="title">Từ tín hiệu thô đến dấu hiệu cần điều tra</h1><p class="desc">Đầu tiên giữ ngữ cảnh. Sau đó mới yêu cầu mô hình diễn giải.</p>
+<div class="flow">
+<section class="step"><span class="num">01</span><b>Thu thập</b><p>Logs, traces, metrics từ từng service</p><span class="arrow">›</span></section>
+<section class="step"><span class="num">02</span><b>Chuẩn hóa</b><p>Thời gian, service, mức độ, trace/span ID</p><span class="arrow">›</span></section>
+<section class="step"><span class="num">03</span><b>Phát hiện</b><p>Luật và mô hình chuỗi đánh dấu lệch chuẩn</p><span class="arrow">›</span></section>
+<section class="step"><span class="num">04</span><b>Diễn giải</b><p>LLM tóm tắt bằng chứng và giả thuyết</p><span class="arrow">›</span></section>
+<section class="step"><span class="num">05</span><b>Xác minh</b><p>SRE kiểm tra trace, log gốc, chính sách</p></section>
+</div>
+<div class="signal"><strong>Nguyên tắc:</strong> cảnh báo đến từ tín hiệu có thể kiểm chứng; LLM chỉ bổ sung ngữ cảnh, lý do và bước điều tra gợi ý.</div>
+<div class="legend">Sơ đồ khái niệm · không phải benchmark</div>
+</main></body></html>

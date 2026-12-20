@@ -1,0 +1,18 @@
+{
+  "status": "NOT_RUN",
+  "categories": [
+    "EXTRACTION_ERROR",
+    "CHUNKING_ERROR",
+    "RETRIEVAL_MISS",
+    "RANKING_ERROR",
+    "CONTEXT_INSUFFICIENT",
+    "GENERATION_ERROR",
+    "UNSUPPORTED_CLAIM",
+    "INCORRECT_REFERENCE",
+    "ABSTENTION_FAILURE",
+    "INCONSISTENT_ANSWER",
+    "NO_ERROR",
+    "UNDETERMINED"
+  ],
+  "cases": []
+}

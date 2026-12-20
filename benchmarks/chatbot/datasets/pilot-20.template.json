@@ -1,0 +1,10 @@
+{
+  "datasetId": "smart-classroom-chatbot-pilot-v0",
+  "version": "0.1.0-unreviewed-template",
+  "split": {
+    "development": 20,
+    "test": 0
+  },
+  "questions": [
+  ]
+}

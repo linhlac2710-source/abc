@@ -10,3 +10,6 @@ export { GradesAPI } from './grades';
 export { QuizzesAPI } from './quizzes';
 export { AnalyticsAPI } from './analytics';
 export { TeachingAnalyticsAPI } from './teachingAnalytics';
+export { LessonsAPI } from './lessons';
+export { RagAPI } from './rag';
+export { AIQuizAPI } from './aiQuiz';

@@ -1,0 +1,78 @@
+{
+  "runId": "06cf32ff-e2ee-40ef-a011-10d0bbd3bb53",
+  "status": "COMPLETED_NEEDS_HUMAN_REVIEW",
+  "createdAt": "2026-12-03T15:26:12.398Z",
+  "datasetId": "smart-classroom-chatbot-pilot-v0",
+  "datasetVersion": "1.0.0-approved",
+  "snapshotVersion": "pilot-primary-marketing-approved-2026-12-03-v1",
+  "snapshotSha256": "8f1595a6ca42c11ff88d14763c7ca55e2ed69af12202f2564c26522070db3381",
+  "questionIds": [
+    "PILOT-001",
+    "PILOT-016",
+    "PILOT-020"
+  ],
+  "models": {
+    "generation": "gemini-3.5-flash-lite",
+    "embedding": "gemini-embedding-001"
+  },
+  "baseline": {
+    "retrieval": "production rankRagChunks: cosine, topK=6, minimumSimilarity=0.45",
+    "contextBuilder": "production buildRagContext",
+    "promptVersion": "V0-RAGCHAT-1",
+    "systemInstructionSha256": "7591864f95d17dd7b95ea71ed458d4773985215eff2be858c2aaab3a3c1f41cc",
+    "generationParametersChanged": false
+  },
+  "limits": {
+    "providerCalls": 20,
+    "retryAttempts": 0,
+    "concurrency": 1,
+    "maxInputTokens": 100000,
+    "maxOutputTokens": 20000,
+    "maxEstimatedCostUsd": 1
+  },
+  "plannedMaximumProviderCalls": 20,
+  "plannedCalls": {
+    "documentEmbedding": 8,
+    "retrievalOnlyQueryEmbedding": 3,
+    "oracleGeneration": 3,
+    "endToEndQueryEmbedding": 3,
+    "endToEndGenerationMaximum": 3
+  },
+  "retryAttempts": 0,
+  "concurrency": 1,
+  "providerQuota": {
+    "verified": true,
+    "generationRpm": 15,
+    "generationTpm": 250000,
+    "generationRequestsRemainingToday": 436,
+    "embeddingRpm": 100,
+    "embeddingTpm": 30000,
+    "embeddingRequestsRemainingToday": 1000,
+    "tokenWindowSafetyFraction": 0.8,
+    "tokenRateEstimate": "UTF-8 request bytes plus 1,024 estimated generation output tokens"
+  },
+  "pricingUsdPerMillionTokens": {
+    "generationInput": 0.3,
+    "generationOutput": 2.5,
+    "embeddingInput": 0.15
+  },
+  "pricingSource": {
+    "generation": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite",
+    "embedding": "https://ai.google.dev/gemini-api/docs/models/gemini-embedding-001",
+    "checkedAt": "2026-12-03"
+  },
+  "estimate": {
+    "estimatedInputTokens": 60043,
+    "estimatedOutputTokens": 6144,
+    "estimatedCostUsd": 0.027075150000000003,
+    "estimatedEmbeddingCostUsd": 0.00629775,
+    "estimatedGenerationCostUsd": 0.0207774,
+    "estimatedEmbeddingTpmTokens": 109833,
+    "maximumEmbeddingRequestTpmTokens": 18388,
+    "estimatedGenerationTpmTokens": 53068,
+    "maximumGenerationRequestTpmTokens": 13104,
+    "method": "Approximation: UTF-16 characters / 2; 1,024 output tokens per generation; official paid standard rates. Not billed usage or a Google spend cap."
+  },
+  "completedAt": "2026-12-03T15:33:10.946Z",
+  "providerCalls": 20
+}

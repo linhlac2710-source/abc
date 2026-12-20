@@ -50,14 +50,21 @@ export function calculateStudentRisk(metrics: StudentRiskMetrics, calculatedAt =
   const totalWeight = factors.reduce((sum, factor) => sum + factor.weight, 0);
   const riskScore = factors.reduce((sum, factor) => sum + factor.score * factor.weight, 0) / totalWeight;
   const roundedRiskScore = Number(riskScore.toFixed(3));
-  const riskLevel: LearningRiskLevel = roundedRiskScore >= 0.6
-    ? 'HIGH'
-    : roundedRiskScore >= 0.3
-      ? 'MEDIUM'
-      : 'LOW';
+  const attendanceBelowMinimum =
+    metrics.attendance_rate !== null &&
+    Math.max(0, Math.min(1, metrics.attendance_rate)) < 0.8;
+  const riskLevel: LearningRiskLevel =
+    attendanceBelowMinimum || roundedRiskScore >= 0.6
+      ? 'HIGH'
+      : roundedRiskScore >= 0.3
+        ? 'MEDIUM'
+        : 'LOW';
 
   if (reasons.length === 0) reasons.push('Các chỉ số hiện có chưa vượt ngưỡng cảnh báo.');
   reasons.push('Mức rủi ro được tính từ chuyên cần (35%), tỷ lệ nộp bài (35%) và điểm học phần (30%), chỉ trên các chỉ số đã có dữ liệu.');
+  if (attendanceBelowMinimum) {
+    reasons.push('Chuyên cần dưới 80% được ưu tiên thành mức rủi ro cao vì quy tắc học phần có thể đặt điểm tổng kết về 0/10.');
+  }
 
   return {
     ...metrics,

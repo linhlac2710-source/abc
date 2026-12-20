@@ -2,8 +2,6 @@ import React, { useState, useMemo, useEffect } from 'react';
 import {
   ChevronDown,
   ChevronUp,
-  FileSpreadsheet,
-  Sparkles,
   CheckCircle2,
   Clock,
   XCircle,
@@ -24,6 +22,7 @@ import {
   getGradeStatus,
   DEFAULT_GRADE_WEIGHTS,
   normalizeGradeScore,
+  isAttendanceBelowMinimum,
 } from '../../utils/gradeCalculations';
 import { GradesAPI } from '../../api/grades';
 
@@ -239,7 +238,7 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
     const rate = totalSes > 0 ? Number((((pres + lt) / totalSes) * 100).toFixed(1)) : 100;
     const absCount = totalSes > 0 ? Math.max(0, totalSes - pres - lt) : 0;
     const absRate = totalSes > 0 ? Number(((absCount / totalSes) * 100).toFixed(1)) : 0;
-    const exceeded = totalSes > 0 && (absCount / totalSes) > 0.2; // Vắng quá 20%
+    const exceeded = isAttendanceBelowMinimum(pres + lt, totalSes);
     const score = exceeded ? 0 : rate;
 
     // Backend result if available
@@ -254,7 +253,7 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
         ? Number(backendStats.attendanceRate)
         : Number((((backendPresent + backendLate) / backendTotal) * 100).toFixed(1));
       const backendAbsenceRate = Number(((backendAbsent / backendTotal) * 100).toFixed(1));
-      const backendExceeded = backendStats.attendanceExceeded ?? (backendAbsent / backendTotal > 0.2);
+      const backendExceeded = backendStats.attendanceExceeded ?? isAttendanceBelowMinimum(backendPresent + backendLate, backendTotal);
 
       return {
         total: backendTotal,
@@ -332,11 +331,12 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
         };
       });
 
-      const overallPercent = completedWeight > 0 ? weightedGrade.overallScore : (grade.currentPercentage || 0);
+      const calculatedOverall = completedWeight > 0 ? weightedGrade.overallScore : (grade.currentPercentage || 0);
+      const overallPercent = isAttendanceExceeded ? 0 : calculatedOverall;
       const letter = getLetterGrade(overallPercent);
       const points = getGradePoints(letter);
       const status = isAttendanceExceeded
-        ? { status: 'warning' as const, label: 'Vượt ngưỡng vắng; kiểm tra điều kiện dự thi', description: 'Tỷ lệ vắng được theo dõi riêng và không làm thay đổi GPA.' }
+        ? { status: 'warning' as const, label: 'Tỷ lệ tham gia dưới 80%: điểm tổng kết 0/10 (F)', description: 'Điểm tổng kết tự động là 0/10 và điểm chữ F do tỷ lệ tham gia dưới 80%.' }
         : getGradeStatus(overallPercent, completedWeight >= 100);
 
       return {
@@ -372,11 +372,12 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
       weights
     );
 
-    const overallPercent = calcResult.overallScore || grade.currentPercentage || 0;
+    const calculatedOverall = calcResult.overallScore || grade.currentPercentage || 0;
+    const overallPercent = isAttendanceExceeded ? 0 : calculatedOverall;
     const letter = getLetterGrade(overallPercent);
     const points = getGradePoints(letter);
     const status = isAttendanceExceeded
-      ? { status: 'warning' as const, label: 'Vượt ngưỡng vắng; kiểm tra điều kiện dự thi', description: 'Tỷ lệ vắng được theo dõi riêng và không làm thay đổi GPA.' }
+      ? { status: 'warning' as const, label: 'Tỷ lệ tham gia dưới 80%: điểm tổng kết 0/10 (F)', description: 'Điểm tổng kết tự động là 0/10 và điểm chữ F do tỷ lệ tham gia dưới 80%.' }
       : getGradeStatus(overallPercent, finScore !== null && finScore !== undefined);
 
     const fallbackComponents = [
@@ -409,49 +410,6 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
     return map;
   }, [grades, classResults, attendanceSessions, courses, currentUser]);
 
-  // Compute Semester GPA accurately from all enrolled courses
-  const totalCredits = grades.reduce((sum, g) => sum + (g.credits || 0), 0);
-  const weightedPoints = grades.reduce((sum, g) => {
-    const details = courseDetailsMap.get(g.id);
-    const coursePoints = details ? details.points : (g.gradePoints || 0);
-    return sum + (g.credits || 0) * coursePoints;
-  }, 0);
-  const semesterGpa = totalCredits > 0 ? (weightedPoints / totalCredits).toFixed(2) : '0.00';
-
-  const handleDownloadTranscript = () => {
-    const lines = [
-      '===========================================================',
-      '        OFFICIAL STUDENT ACADEMIC TRANSCRIPT (FALL 2026)',
-      '===========================================================',
-      `Term GPA: ${semesterGpa} / 4.00    |    Credits Enrolled: ${totalCredits}`,
-      `Academic Standing: ${Number(semesterGpa) >= 3.6 ? 'Xuất sắc (Dean’s Honor List)' : Number(semesterGpa) >= 3.2 ? 'Giỏi' : Number(semesterGpa) >= 2.5 ? 'Khá' : 'Trung bình'}`,
-      '-----------------------------------------------------------',
-      'Course Code | Course Title | Credits | Overall % | Grade | GPA | Status',
-      '-----------------------------------------------------------',
-      ...grades.map((g) => {
-        const details = courseDetailsMap.get(g.id);
-        const overall = details ? details.overallPercent : g.currentPercentage;
-        const letter = details ? details.letter : g.letterGrade;
-        const pts = details ? details.points : g.gradePoints;
-        const statusLabel = details?.status.label || g.gradeStatusLabel || 'Passed';
-        return `${g.courseCode.padEnd(11)} | ${g.courseTitle.slice(0, 25).padEnd(25)} | ${g.credits} cr | ${overall.toFixed(1)}% | ${letter.padEnd(3)} | ${pts.toFixed(1)} | ${statusLabel}`;
-      }),
-      '===========================================================',
-      'Detailed Component Scores Breakdown Available in Student Portal',
-      '===========================================================',
-    ];
-
-    const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = `Academic_Transcript_Fall_2026.txt`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
-  };
-
   // Filtered grades list
   const filteredGrades = useMemo(() => {
     return grades.filter((g) => {
@@ -467,66 +425,6 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
 
   return (
     <div className="space-y-6">
-      {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <h2 className="text-xl font-bold text-slate-900 tracking-tight">
-            Bảng điểm học phần & Điểm danh chuyên cần
-          </h2>
-          <p className="text-xs text-slate-500 mt-1">
-            Theo dõi chi tiết các cột điểm thành phần, điểm chuyên cần đồng bộ từ giảng viên và kết quả học tập.
-          </p>
-        </div>
-
-        <div className="flex items-center gap-2">
-          {onRefreshGrades && (
-            <button
-              onClick={() => onRefreshGrades()}
-              disabled={isSyncing}
-              className="flex items-center gap-2 px-3.5 py-2 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold rounded-xl border border-indigo-200 transition-colors shadow-2xs"
-            >
-              <RefreshCw className={`w-3.5 h-3.5 ${isSyncing ? 'animate-spin' : ''}`} />
-              Đồng bộ dữ liệu giảng viên
-            </button>
-          )}
-          <button
-            onClick={handleDownloadTranscript}
-            className="flex items-center gap-2 px-3.5 py-2 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold rounded-xl border border-slate-200 transition-colors shadow-2xs"
-          >
-            <FileSpreadsheet className="w-4 h-4 text-slate-500" />
-            Tải bảng điểm (TXT)
-          </button>
-        </div>
-      </div>
-
-      {/* GPA & Academic Status Banner Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-        <div className="bg-gradient-to-br from-indigo-600 to-indigo-800 rounded-2xl p-5 text-white shadow-xs flex flex-col justify-between">
-          <span className="text-xs font-medium uppercase tracking-wider text-indigo-200">
-            Điểm trung bình học kỳ (GPA)
-          </span>
-          <div className="my-2">
-            <span className="text-4xl font-black font-mono">{semesterGpa}</span>
-            <span className="text-xs text-indigo-200 ml-1.5">/ Thang điểm 4.00</span>
-          </div>
-          <span className="text-[11px] text-indigo-200 flex items-center gap-1">
-            <Sparkles className="w-3 h-3 text-amber-300" />
-            Học lực: {Number(semesterGpa) >= 3.6 ? 'Xuất sắc' : Number(semesterGpa) >= 3.2 ? 'Giỏi' : Number(semesterGpa) >= 2.5 ? 'Khá' : 'Trung bình'}
-          </span>
-        </div>
-
-        <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs flex flex-col justify-between">
-          <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
-            Số tín chỉ tích lũy
-          </span>
-          <div className="my-2">
-            <span className="text-4xl font-extrabold text-slate-900 font-mono">{totalCredits}</span>
-            <span className="text-xs text-slate-400 ml-1.5">Tín chỉ</span>
-          </div>
-          <span className="text-[11px] text-slate-500">Tất cả các học phần đang được đánh giá và tính điểm</span>
-        </div>
-      </div>
-
       {/* Courses List */}
       <div className="space-y-4">
         {filteredGrades.map((grade) => {
@@ -586,7 +484,7 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
                       )}
                       {isAttendanceExceeded && (
                         <span className="text-[9px] bg-rose-600 text-white px-1.5 py-0.5 rounded-sm font-bold uppercase tracking-wider">
-                          Vắng &gt;20%
+                          Tham gia dưới 80%
                         </span>
                       )}
                     </span>
@@ -747,7 +645,7 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
                                 <span>{item.name}</span>
                                 {item.highlight && (
                                   <span className="text-[10px] bg-rose-600 text-white px-1.5 py-0.2 rounded-sm font-bold">
-                                    Vắng &gt;20%
+                                    Tham gia dưới 80% · Điểm F
                                   </span>
                                 )}
                                 {item.weight === 0 && (
@@ -867,10 +765,10 @@ export const StudentGrades: React.FC<StudentGradesProps> = ({
                         <AlertTriangle className="w-4 h-4 text-rose-600 shrink-0 mt-0.5" />
                         <div>
                           <strong className="font-bold text-rose-950 block">
-                            Cảnh báo quy chế: Vắng quá 20% số buổi học ({attStats.absent}/{attStats.total} buổi)
+                            Cảnh báo quy chế: Tỷ lệ tham gia dưới 80% ({attStats.present + attStats.late}/{attStats.total} buổi)
                           </strong>
                           <span>
-                            Vui lòng xác nhận điều kiện dự thi với giảng viên. Chuyên cần có trọng số 0% nên cảnh báo này không tự thay đổi điểm thành phần hoặc GPA.
+                            Điểm tổng kết của học phần tự động được tính là 0/10 và điểm chữ F.
                           </span>
                         </div>
                       </div>

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C · Bảng so sánh</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8fafc;color:#12243b;font-family:"Segoe UI","Noto Sans",sans-serif}.slide{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;padding:4.2cqw 5.1cqw;container-type:inline-size;border-top:.16cqw solid #2468db}.label{font:1cqw ui-monospace,monospace;color:#52647a}.title{font-size:2.75cqw;line-height:1.12;margin:1cqw 0 .65cqw}.subtitle{font-size:1.25cqw;color:#52647a;margin:0}.table{width:100%;border-collapse:collapse;margin-top:3.2cqw;font-size:1.25cqw}.table th{text-align:left;padding:1.05cqw .85cqw;color:#294a77;background:#edf2f8;border-top:.1cqw solid #aebdce;border-bottom:.1cqw solid #aebdce}.table td{padding:1.35cqw .85cqw;border-bottom:.08cqw solid #cbd5e1;vertical-align:top;line-height:1.35}.table th:last-child,.table td:last-child{background:#e8f1ff}.table td:first-child{font-weight:700;color:#16375f;width:17%}.table td:nth-child(2),.table td:nth-child(3),.table td:nth-child(4){width:27.6%}.foot{position:absolute;left:5.1cqw;bottom:3.5cqw;font-size:1.25cqw;color:#607289}.foot strong{color:#1f589f}.pageno{position:absolute;right:5.1cqw;bottom:3.5cqw;font:1cqw ui-monospace,monospace;color:#52647a}
+html,body{overflow:hidden}
+</style></head><body><main class="slide">
+<div class="label">Hình 2 · So sánh phương pháp</div><h1 class="title">LLM tăng khả năng diễn giải — không thay thế phát hiện</h1><p class="subtitle">Vai trò phụ thuộc vào pipeline; không có một phương pháp phù hợp cho mọi hệ thống.</p>
+<table class="table"><thead><tr><th>Tiêu chí</th><th>Rule-based</th><th>ML / sequence</th><th>LLM-assisted</th></tr></thead><tbody>
+<tr><td>Phát hiện</td><td>Điều kiện/ngưỡng định nghĩa trước</td><td>Lệch mẫu từ dữ liệu huấn luyện</td><td>Thường nhận tín hiệu từ detector ngoài</td></tr>
+<tr><td>Giải thích</td><td>Rõ, nhưng giới hạn theo rule</td><td>Phụ thuộc tính diễn giải của mô hình</td><td>Tóm tắt ngữ cảnh và bằng chứng</td></tr>
+<tr><td>Điểm mạnh</td><td>Dễ kiểm tra, chi phí dự đoán thấp</td><td>Học mẫu lặp và chuỗi sự kiện</td><td>Ngôn ngữ tự nhiên, hỗ trợ điều tra</td></tr>
+<tr><td>Rủi ro</td><td>Drift, nhiều rule cần bảo trì</td><td>Nhãn/dữ liệu và drift</td><td>Ảo giác, riêng tư, độ trễ/chi phí</td></tr>
+<tr><td>Kiểm soát</td><td>Versioning + review rule</td><td>Đánh giá theo dữ liệu vận hành</td><td>Redaction + nguồn dẫn + người xác minh</td></tr>
+</tbody></table>
+<div class="foot"><strong>Đọc bảng:</strong> so sánh định tính; không biểu thị kết quả benchmark.</div>
+</main></body></html>

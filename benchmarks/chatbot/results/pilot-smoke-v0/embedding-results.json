@@ -1,0 +1,88 @@
+{
+  "status": "SUCCEEDED",
+  "expectedChunks": 81,
+  "vectors": 81,
+  "vectorDimension": 3072,
+  "documents": [
+    {
+      "documentId": 1,
+      "fileName": "Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 5,
+      "status": "SUCCEEDED",
+      "latencyMs": 919,
+      "usage": null,
+      "vectorsStored": 5
+    },
+    {
+      "documentId": 2,
+      "fileName": "Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 7,
+      "status": "SUCCEEDED",
+      "latencyMs": 1358,
+      "usage": null,
+      "vectorsStored": 7
+    },
+    {
+      "documentId": 3,
+      "fileName": "Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 10,
+      "status": "SUCCEEDED",
+      "latencyMs": 1489,
+      "usage": null,
+      "vectorsStored": 10
+    },
+    {
+      "documentId": 4,
+      "fileName": "Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 14,
+      "status": "SUCCEEDED",
+      "latencyMs": 1649,
+      "usage": null,
+      "vectorsStored": 14
+    },
+    {
+      "documentId": 5,
+      "fileName": "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 10,
+      "status": "SUCCEEDED",
+      "latencyMs": 1546,
+      "usage": null,
+      "vectorsStored": 10
+    },
+    {
+      "documentId": 6,
+      "fileName": "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 11,
+      "status": "SUCCEEDED",
+      "latencyMs": 1527,
+      "usage": null,
+      "vectorsStored": 11
+    },
+    {
+      "documentId": 7,
+      "fileName": "Slide Nguyên lý Marketing - Chương 7 Các quyết định về giá - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 10,
+      "status": "SUCCEEDED",
+      "latencyMs": 1655,
+      "usage": null,
+      "vectorsStored": 10
+    },
+    {
+      "documentId": 8,
+      "fileName": "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf",
+      "batchStart": 0,
+      "batchSize": 14,
+      "status": "SUCCEEDED",
+      "latencyMs": 1786,
+      "usage": null,
+      "vectorsStored": 14
+    }
+  ]
+}

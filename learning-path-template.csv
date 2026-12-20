@@ -1,0 +1,4 @@
+course_code,course_name,semester,credits,prerequisites,course_group,related_courses
+CS101,Introduction to Programming,1,3,,Core,CS102
+CS102,Data Structures,2,3,CS101,Core,CS103
+CS103,Algorithms,3,3,CS102,Core,CS101

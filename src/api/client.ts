@@ -94,12 +94,52 @@ async function request<T>(
   return data as T;
 }
 
+async function uploadBinary<T>(method: string, path: string, file: File): Promise<T> {
+  const headers: Record<string, string> = {
+    'Content-Type': file.type || 'application/octet-stream',
+    'X-File-Name': encodeURIComponent(file.name),
+  };
+  const token = getAuthToken();
+  if (token) headers.Authorization = `Bearer ${token}`;
+
+  const res = await fetch(`${API_BASE}${path}`, { method, headers, body: file });
+  const contentType = res.headers.get('content-type') || '';
+  const data = contentType.includes('application/json') ? await res.json() : await res.text();
+  if (!res.ok) {
+    if (res.status === 401) {
+      setAuthToken(null);
+      window.dispatchEvent(new CustomEvent('smart-classroom:unauthorized'));
+    }
+    const message = data && typeof data === 'object' ? data.detail || data.message : data;
+    throw new ApiError(res.status, String(message || res.statusText), data);
+  }
+  return data as T;
+}
+
+async function requestBlob(path: string): Promise<Blob> {
+  const headers: Record<string, string> = {};
+  const token = getAuthToken();
+  if (token) headers.Authorization = `Bearer ${token}`;
+  const res = await fetch(`${API_BASE}${path}`, { headers });
+  if (!res.ok) {
+    const data = await res.json().catch(() => undefined);
+    if (res.status === 401) {
+      setAuthToken(null);
+      window.dispatchEvent(new CustomEvent('smart-classroom:unauthorized'));
+    }
+    throw new ApiError(res.status, data?.detail || res.statusText, data);
+  }
+  return res.blob();
+}
+
 const api = {
   get: <T>(path: string, query?: QueryParams) => request<T>('GET', path, { query }),
   post: <T>(path: string, body?: any) => request<T>('POST', path, { body }),
   put: <T>(path: string, body?: any) => request<T>('PUT', path, { body }),
   patch: <T>(path: string, body?: any) => request<T>('PATCH', path, { body }),
   del: <T>(path: string, body?: any) => request<T>('DELETE', path, { body }),
+  uploadBinary,
+  getBlob: requestBlob,
   ApiError,
   setAuthToken,
   getAuthToken,

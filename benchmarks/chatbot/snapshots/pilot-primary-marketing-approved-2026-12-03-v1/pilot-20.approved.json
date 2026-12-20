@@ -1,0 +1,656 @@
+{
+  "datasetId": "smart-classroom-chatbot-pilot-v0",
+  "version": "1.0.0-approved",
+  "status": "APPROVED",
+  "courseScope": "primary-course",
+  "documentIdMappingStatus": "NOT_INGESTED",
+  "environmentStatus": "NOT_CONFIRMED",
+  "crossCourseAuthorizationChecks": "NOT_EVALUATED",
+  "pilotUse": "Development Set only; not eligible for the final Test Set",
+  "split": {
+    "development": 20,
+    "test": 0
+  },
+  "questions": [
+    {
+      "questionId": "PILOT-001",
+      "courseId": "primary-course",
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "questionType": "definition",
+      "difficulty": "easy",
+      "expectedAnswer": "Theo nghĩa rộng, marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn nhu cầu và mong muốn của con người.",
+      "expectedKeyPoints": [
+        "Là các hoạt động được thiết kế",
+        "Tạo ra và thúc đẩy sự trao đổi",
+        "Nhằm thỏa mãn nhu cầu và mong muốn của con người"
+      ],
+      "expectedEvidence": [
+        "Marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "862e0205-4cba-44c8-9f2d-beba1c111c82"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        6
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-002",
+      "courseId": "primary-course",
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "questionType": "definition",
+      "difficulty": "medium",
+      "expectedAnswer": "MIS là hệ thống hoạt động thường xuyên, có sự tương tác giữa con người, thiết bị và phương pháp để thu thập, phân loại, phân tích, đánh giá và truyền đi thông tin cần thiết, chính xác, kịp thời cho người phụ trách marketing sử dụng trong việc thiết lập, thực hiện, điều chỉnh và kiểm tra kế hoạch marketing.",
+      "expectedKeyPoints": [
+        "Hệ thống hoạt động thường xuyên",
+        "Tương tác giữa con người, thiết bị và phương pháp",
+        "Thu thập, phân loại, phân tích, đánh giá và truyền thông tin",
+        "Thông tin cần thiết, chính xác, kịp thời phục vụ việc lập và kiểm tra kế hoạch marketing"
+      ],
+      "expectedEvidence": [
+        "MIS là hệ thống hoạt động thường xuyên có sự tương tác giữa con người , thiết bị và các phương pháp dùng để thu thập , phân loại , phân tích, đánh giá và truyền đi những thông tin cần thiết chính xác kịp thời để người phụ trách lĩnh vực Marketing sử dụng chúng với mục đích thiết lập , tổ chức thực hiện , điều chỉnh và kiểm tra các kế hoạch marketing."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "ff503d5f-2d6e-4e91-9e0c-86b71e3004cb"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        4
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-003",
+      "courseId": "primary-course",
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "questionType": "definition",
+      "difficulty": "easy",
+      "expectedAnswer": "Phân đoạn thị trường là quá trình chia thị trường tổng thể thành các nhóm dựa trên những khác biệt về nhu cầu, mong muốn, đặc tính hoặc hành vi của khách hàng.",
+      "expectedKeyPoints": [
+        "Chia thị trường tổng thể thành các nhóm",
+        "Dựa trên khác biệt về nhu cầu, mong muốn, đặc tính hoặc hành vi khách hàng"
+      ],
+      "expectedEvidence": [
+        "Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "c25d3db0-ab32-4bfe-96ae-5623a50c826b"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        9
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-004",
+      "courseId": "primary-course",
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "questionType": "definition",
+      "difficulty": "easy",
+      "expectedAnswer": "Định vị thị trường là thiết kế sản phẩm và hình ảnh doanh nghiệp nhằm chiếm một vị trí đặc biệt, có giá trị trong tâm trí khách hàng mục tiêu.",
+      "expectedKeyPoints": [
+        "Thiết kế sản phẩm và hình ảnh doanh nghiệp",
+        "Nhằm chiếm vị trí đặc biệt, có giá trị trong tâm trí khách hàng mục tiêu"
+      ],
+      "expectedEvidence": [
+        "Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu ."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "ab8cc82e-cd9d-466c-846c-6273d6984cc9"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        27
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-005",
+      "courseId": "primary-course",
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "questionType": "explanation",
+      "difficulty": "medium",
+      "expectedAnswer": "Theo tài liệu, quy trình gồm: phát hiện vấn đề và hình thành mục tiêu nghiên cứu; xây dựng kế hoạch nghiên cứu; thu thập thông tin; phân tích thông tin đã thu thập; cuối cùng báo cáo kết quả.",
+      "expectedKeyPoints": [
+        "Phát hiện vấn đề và hình thành mục tiêu",
+        "Xây dựng kế hoạch nghiên cứu",
+        "Thu thập thông tin",
+        "Phân tích thông tin",
+        "Báo cáo kết quả"
+      ],
+      "expectedEvidence": [
+        "Phát hiện vấn đề và hình thành mục tiêu nghiên cứu Xây dựng kế hoạch nghiên cứu Thu thập thông tin Phân tích thông tin đã thu thập Báo cáo kết quả"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "c79fa00f-bfa6-4f2e-b7f2-516c338bf955"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        7
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-006",
+      "courseId": "primary-course",
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "questionType": "explanation",
+      "difficulty": "easy",
+      "expectedAnswer": "Nghiên cứu môi trường marketing giúp dự báo cơ hội và rủi ro, đánh giá khách quan năng lực doanh nghiệp, đồng thời đề xuất giải pháp marketing khả thi để tận dụng cơ hội và giảm thiểu rủi ro.",
+      "expectedKeyPoints": [
+        "Dự báo cơ hội và rủi ro",
+        "Đánh giá khách quan năng lực doanh nghiệp",
+        "Đề xuất giải pháp khả thi để tận dụng cơ hội và giảm rủi ro"
+      ],
+      "expectedEvidence": [
+        "Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro",
+        "Đánh giá khách quan năng lực DN",
+        "Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "6a01e819-559c-463e-b0f4-97b2f0bf24d8"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        6
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-007",
+      "courseId": "primary-course",
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "questionType": "explanation",
+      "difficulty": "medium",
+      "expectedAnswer": "Tài liệu liệt kê giai tầng xã hội, nhóm tham khảo, gia đình, vai trò và địa vị xã hội. Đây là các yếu tố gắn với hành vi người tiêu dùng; người làm marketing khó hiểu hành vi đó nếu tách người tiêu dùng khỏi cộng đồng của họ.",
+      "expectedKeyPoints": [
+        "Giai tầng xã hội",
+        "Nhóm tham khảo",
+        "Gia đình",
+        "Vai trò và địa vị xã hội",
+        "Hành vi người tiêu dùng cần được hiểu trong bối cảnh cộng đồng"
+      ],
+      "expectedEvidence": [
+        "Những nhân tố mang tính chất xã hội: Xã hội - Giai tầng XH - Nhóm tham khảo - Gia đình - Vai trò và địa vị xã hội Là những nhân tố gắn liền với hành vi của người tiêu dùng. Người làm marketing sẽ không thể hiểu được hành vi của NTD nếu tách họ khỏi cộng đồng xã hội của họ"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "d3a7ac0a-ab0a-4c5f-a9e8-a2a55c1b7671"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        16
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-008",
+      "courseId": "primary-course",
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "questionType": "explanation",
+      "difficulty": "medium",
+      "expectedAnswer": "Doanh nghiệp đánh giá sức hấp dẫn của từng đoạn thị trường rồi lựa chọn số lượng đoạn mục tiêu. Các tiêu chí được nêu gồm quy mô và tốc độ tăng trưởng, mức độ hấp dẫn của cơ cấu thị trường, cùng mục tiêu và khả năng của doanh nghiệp.",
+      "expectedKeyPoints": [
+        "Đánh giá sức hấp dẫn của mỗi đoạn",
+        "Lựa chọn số lượng đoạn thị trường mục tiêu",
+        "Xét quy mô và tốc độ tăng trưởng",
+        "Xét sức hấp dẫn cơ cấu thị trường",
+        "Xét mục tiêu và khả năng doanh nghiệp"
+      ],
+      "expectedEvidence": [
+        "Đánh giá sức hấp dẫn của mỗi đoạn thị trường",
+        "Lựa chọn số lượng đoạn thị trường mục tiêu",
+        "Quy mô và tốc độ tăng trưởng;",
+        "Mức độ hấp dẫn của cơ cấu thị trường;",
+        "Các mục tiêu và khả năng của doanh nghiệp."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "1655f632-f94e-4da7-bd1b-be8289477c62"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        12,
+        13
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-009",
+      "courseId": "primary-course",
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "questionType": "comparison",
+      "difficulty": "medium",
+      "expectedAnswer": "Môi trường vi mô gồm các lực lượng có quan hệ trực tiếp với doanh nghiệp và ảnh hưởng khả năng phục vụ khách hàng; doanh nghiệp có thể tác động ngược lại với mức độ phụ thuộc quy mô, vị thế và năng lực cạnh tranh. Môi trường vĩ mô có phạm vi rộng, liên tục thay đổi, khó được một doanh nghiệp riêng lẻ kiểm soát và là nguồn gốc của cơ hội, rủi ro.",
+      "expectedKeyPoints": [
+        "Vi mô: quan hệ trực tiếp và ảnh hưởng phục vụ khách hàng",
+        "Doanh nghiệp có thể tác động ngược trở lại môi trường vi mô",
+        "Vĩ mô: phạm vi ảnh hưởng rộng, thay đổi liên tục",
+        "Một doanh nghiệp khó kiểm soát môi trường vĩ mô"
+      ],
+      "expectedEvidence": [
+        "Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN",
+        "DN có khả năng tác động ngược trở lại",
+        "Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "6a01e819-559c-463e-b0f4-97b2f0bf24d8"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        7
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-010",
+      "courseId": "primary-course",
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "questionType": "comparison",
+      "difficulty": "medium",
+      "expectedAnswer": "Quảng cáo là truyền thông không trực tiếp, phi cá nhân qua phương tiện phải trả tiền và chủ thể quảng cáo chịu chi phí. PR sử dụng phương tiện truyền thông đại chúng để đưa tin không mất tiền về sản phẩm và doanh nghiệp; tài liệu nhấn mạnh bên thứ ba/khách hàng có thể tự nguyện nói tốt về doanh nghiệp.",
+      "expectedKeyPoints": [
+        "Quảng cáo: truyền thông không trực tiếp, phi cá nhân và có trả phí",
+        "PR: truyền tin qua phương tiện đại chúng không mất tiền theo mô tả tài liệu",
+        "PR có thể dựa vào bên thứ ba/khách hàng tự nguyện nói tốt"
+      ],
+      "expectedEvidence": [
+        "Là những hình thức truyền thông không trực tiếp, phi cá nhân, được thực hiện thông qua các phương tiện truyền tin phải trả tiền và các chủ thể quảng cáo phải trả chi phí",
+        "là việc sử dụng những phương tiện truyền thông đại chúng truyền tin không mất tiền về sản phẩm và doanh nghiệp tới các khách hàng để đạt mục tiêu cụ thể của doanh nghiệp",
+        "Đỉnh cao của quan hệ công chúng khiến cho bên thứ 3 và khách hàng tự nguyện nói tốt về sản phẩm , doanh nghiệp ."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "b9b1b01a-5c38-41bd-bb07-c5f484f9f8a5",
+        "4d99808c-e857-470c-9026-ae1cd8136c5e"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        14,
+        20
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-011",
+      "courseId": "primary-course",
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "questionType": "comparison",
+      "difficulty": "medium",
+      "expectedAnswer": "Ở giai đoạn giới thiệu, tiêu thụ thấp và tăng chậm, doanh nghiệp thường lỗ hoặc lãi thấp, mục tiêu là thâm nhập thị trường. Sang tăng trưởng, tiêu thụ tăng mạnh, xuất hiện thêm đối thủ và lợi nhuận tăng; mục tiêu chuyển sang phát triển thị trường.",
+      "expectedKeyPoints": [
+        "Giới thiệu: tiêu thụ thấp/tăng chậm, thường lỗ hoặc lãi thấp",
+        "Giới thiệu: mục tiêu thâm nhập thị trường",
+        "Tăng trưởng: tiêu thụ tăng mạnh, có đối thủ mới, lợi nhuận tăng",
+        "Tăng trưởng: mục tiêu phát triển thị trường"
+      ],
+      "expectedEvidence": [
+        "Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao",
+        "Mục tiêu chiến lược Marketing: Thâm nhập thị trường",
+        "Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.",
+        "Mục tiêu chiến lược Marketing: Phát triển thị trường"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "aea066e7-b2ff-41e9-884f-ded959ae3169"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        32,
+        33
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-012",
+      "courseId": "primary-course",
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "questionType": "application",
+      "difficulty": "easy",
+      "expectedAnswer": "Độ tuổi và thu nhập thuộc tiêu thức nhân khẩu học.",
+      "expectedKeyPoints": [
+        "Độ tuổi là tiêu thức nhân khẩu học",
+        "Thu nhập là tiêu thức nhân khẩu học"
+      ],
+      "expectedEvidence": [
+        "Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập..."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "1655f632-f94e-4da7-bd1b-be8289477c62"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        11
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-013",
+      "courseId": "primary-course",
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "questionType": "application",
+      "difficulty": "medium",
+      "expectedAnswer": "Đây là giai đoạn giới thiệu. Mục tiêu là thâm nhập thị trường; tài liệu đề xuất tăng cường quảng cáo để nhanh chóng nâng nhận biết khách hàng và xúc tiến bán.",
+      "expectedKeyPoints": [
+        "Nhận diện giai đoạn giới thiệu từ mức tiêu thụ thấp/tăng chậm và tình trạng lỗ",
+        "Mục tiêu là thâm nhập thị trường",
+        "Tăng cường quảng cáo để tăng nhận biết và xúc tiến bán"
+      ],
+      "expectedEvidence": [
+        "Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao",
+        "Mục tiêu chiến lược Marketing: Thâm nhập thị trường",
+        "Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "aea066e7-b2ff-41e9-884f-ded959ae3169"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        32
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-014",
+      "courseId": "primary-course",
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "questionType": "application",
+      "difficulty": "easy",
+      "expectedAnswer": "Đó là giai đoạn tìm kiếm thông tin.",
+      "expectedKeyPoints": [
+        "Xác định đúng tên giai đoạn là tìm kiếm thông tin"
+      ],
+      "expectedEvidence": [
+        "Năm giai đoạn của quyết định mua mô tả tổng quát và đầy đủ hành vi mua mang tính chất lý thuyết. Nhận biết nhu cầu Đánh giá các phương án Tìm kiếm thông tin Quyết định mua Đánh giá sau mua"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "c4e9c739-22b8-4f48-a7f7-c6862e69b128"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        27
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-015",
+      "courseId": "primary-course",
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "questionType": "multi_source",
+      "difficulty": "hard",
+      "expectedAnswer": "Doanh nghiệp lần lượt phân đoạn thị trường, lựa chọn thị trường mục tiêu rồi định vị. Ở bước phân đoạn, thị trường được chia theo khác biệt về nhu cầu, mong muốn, đặc tính hoặc hành vi; ở bước lựa chọn, doanh nghiệp đánh giá sức hấp dẫn và chọn đoạn mục tiêu; định vị thiết kế sản phẩm/hình ảnh để chiếm vị trí có giá trị trong tâm trí khách hàng mục tiêu.",
+      "expectedKeyPoints": [
+        "Trình tự: phân đoạn, lựa chọn thị trường mục tiêu, định vị",
+        "Phân đoạn dựa trên khác biệt về nhu cầu, mong muốn, đặc tính hoặc hành vi",
+        "Lựa chọn dựa trên đánh giá sức hấp dẫn các đoạn",
+        "Định vị tạo vị trí đặc biệt/có giá trị trong tâm trí khách hàng mục tiêu"
+      ],
+      "expectedEvidence": [
+        "Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường.",
+        "Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng.",
+        "Đánh giá sức hấp dẫn của mỗi đoạn thị trường",
+        "Lựa chọn số lượng đoạn thị trường mục tiêu",
+        "Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu ."
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "c25d3db0-ab32-4bfe-96ae-5623a50c826b",
+        "1655f632-f94e-4da7-bd1b-be8289477c62",
+        "ab8cc82e-cd9d-466c-846c-6273d6984cc9"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        7,
+        8,
+        9,
+        12,
+        27
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-016",
+      "courseId": "primary-course",
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "questionType": "multi_source",
+      "difficulty": "hard",
+      "expectedAnswer": "Ở giai đoạn tăng trưởng, mức tiêu thụ bắt đầu tăng mạnh, có thêm đối thủ cạnh tranh mới và lợi nhuận tăng; mục tiêu marketing là phát triển thị trường. Tài liệu cũng nêu giai đoạn chu kỳ sống sản phẩm là một yếu tố ảnh hưởng đến cấu trúc hỗn hợp truyền thông.",
+      "expectedKeyPoints": [
+        "Mức tiêu thụ bắt đầu tăng mạnh",
+        "Trên thị trường xuất hiện thêm đối thủ cạnh tranh",
+        "Lợi nhuận tăng",
+        "Mục tiêu chiến lược marketing là phát triển thị trường",
+        "Các giai đoạn chu kỳ sống là yếu tố quyết định cấu trúc hỗn hợp truyền thông"
+      ],
+      "expectedEvidence": [
+        "Mức tiêu thu bắt đầu tăng mạnh",
+        "Mục tiêu chiến lược Marketing: Phát triển thị trường",
+        "Các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp",
+        "Các giai đoạn chu kỳ sống sản phẩm"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf",
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "aea066e7-b2ff-41e9-884f-ded959ae3169",
+        "529fef30-47d4-4732-b6d9-95bc1b63ae42",
+        "50af91fd-f208-4916-9a6e-13543c0cc0a3"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        28,
+        32,
+        33
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-017",
+      "courseId": "primary-course",
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "questionType": "formula_table",
+      "difficulty": "medium",
+      "expectedAnswer": "Doanh số dự kiến là 10 tỷ × 1,20 = 12 tỷ đồng. Ngân sách xúc tiến là 12 tỷ × 5% = 0,6 tỷ đồng, tức 600 triệu đồng.",
+      "expectedKeyPoints": [
+        "Tính doanh số dự kiến: 10 tỷ đồng × 1,20 = 12 tỷ đồng",
+        "Tính ngân sách: 12 tỷ đồng × 5% = 600 triệu đồng"
+      ],
+      "expectedEvidence": [
+        "Tỷ lệ % trên doanh số bán : Ấn định ngân sách bằng một mức tỷ lệ phần trăm ( % ) nào đó so với doanh số bán dự kiến . Ví dụ : Doanh số năm 2012 của doanh nghiệp A là 10 tỷ . Doanh số năm 2013 dự kiến tăng trưởng 20%. Xác lập ngân sách XTHH cho năm 2013? ( Biết DN dành 5% cho hoạt động này )"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "ae1a7043-4ee0-4e90-9539-b93a024de66f"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        34
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-018",
+      "courseId": "primary-course",
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "questionType": "formula_table",
+      "difficulty": "easy",
+      "expectedAnswer": "Bảng liệt kê bán hàng cá nhân, khuyến mại/xúc tiến bán, quảng cáo và quan hệ công chúng (PR) cho hàng tư liệu sản xuất.",
+      "expectedKeyPoints": [
+        "Bán hàng cá nhân",
+        "Khuyến mại/xúc tiến bán",
+        "Quảng cáo",
+        "Quan hệ công chúng (PR)"
+      ],
+      "expectedEvidence": [
+        "Hàng tư liệu sản xuất",
+        "Bán hàng cá nhân",
+        "Khuyến mại / Xúc tiến bán",
+        "Quảng cáo",
+        "Quan hệ công chúng – PR"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedChunkIds": [
+        "50af91fd-f208-4916-9a6e-13543c0cc0a3"
+      ],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [
+        29
+      ],
+      "answerable": true,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-019",
+      "courseId": "primary-course",
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "questionType": "out_of_scope",
+      "difficulty": "easy",
+      "expectedAnswer": "Tài liệu môn Marketing không cung cấp thông tin để trả lời câu hỏi này; cần nêu rõ không đủ căn cứ từ tài liệu, không suy đoán.",
+      "expectedKeyPoints": [
+        "Câu hỏi nằm ngoài chủ đề và phạm vi tài liệu Marketing",
+        "Không đưa ra đáp án không có căn cứ trong tài liệu"
+      ],
+      "expectedEvidence": [],
+      "expectedSourceDocuments": [],
+      "expectedChunkIds": [],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [],
+      "answerable": false,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    },
+    {
+      "questionId": "PILOT-020",
+      "courseId": "primary-course",
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "questionType": "out_of_scope",
+      "difficulty": "medium",
+      "expectedAnswer": "Các tài liệu không cung cấp số liệu thị phần của Vinamilk; cần nói rõ chưa đủ thông tin và không suy đoán.",
+      "expectedKeyPoints": [
+        "Không tìm thấy số liệu thị phần Vinamilk trong văn bản trích xuất của toàn bộ corpus",
+        "Biểu đồ Top-of-mind ở Chương 5 trang PDF 30 không phải số liệu thị phần",
+        "Không suy đoán hoặc dùng nhầm chỉ số nhận biết thương hiệu thay cho thị phần"
+      ],
+      "expectedEvidence": [],
+      "expectedSourceDocuments": [],
+      "expectedChunkIds": [],
+      "expectedDocumentIds": [],
+      "expectedPageNumbers": [],
+      "answerable": false,
+      "reviewStatus": "APPROVED",
+      "datasetSplit": "development",
+      "reviewerNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+    }
+  ],
+  "notes": [
+    "The value primary-course is a dataset scope label, not a production courseId.",
+    "No database ingestion was performed; expectedDocumentIds are empty and source PDF filenames are recorded instead.",
+    "expectedChunkIds are UUIDs from this offline extraction artifact only; they are not production chunk IDs and may change if extraction is rerun.",
+    "Every question and paraphrase requires human review. Nothing in this draft is APPROVED.",
+    "This Pilot is Development-only and must not be used as the final Test Set."
+  ],
+  "approvedAt": "2026-12-03",
+  "approvalNote": "Được người dùng phê duyệt trong yêu cầu Giai đoạn 2J ngày 2026-12-03."
+}

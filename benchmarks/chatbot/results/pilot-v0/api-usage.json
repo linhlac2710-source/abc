@@ -1,0 +1,71 @@
+{
+  "status": "DRY_RUN_ONLY",
+  "providerCallsExecuted": 0,
+  "plannedCalls": {
+    "embedding": 100,
+    "generation": 140,
+    "total": 240,
+    "documentEmbedding": 0
+  },
+  "retries": 0,
+  "concurrency": 1,
+  "quotaStatus": "NOT_RECHECKED_NO_PROVIDER_CALLS",
+  "usageEstimate": {
+    "method": {
+      "inputTokens": "Approximation using UTF-16 character count / 2, the unchanged Baseline V0 prompt, exact approved Oracle evidence text, empty-context lower bound, and six longest corpus chunks as a conservative E2E/paraphrase context bound.",
+      "outputTokens": "Smoke mean is projected from the 6 successful Smoke generation responses (actual usage metadata); conservative reserve uses the Smoke runner allowance of 1,024 output tokens per generation.",
+      "cost": "Estimated only using Smoke manifest rates checked 2026-12-03; not a current price quote, invoice, or enforceable provider budget."
+    },
+    "providerCalls": {
+      "embedding": 100,
+      "generation": 140,
+      "total": 240,
+      "documentEmbedding": 0
+    },
+    "embeddingQueryInputTokens": 4329,
+    "rateLimitProxy": {
+      "method": "UTF-8 request bytes plus 1,024 estimated output tokens per generation; preserve the Smoke rolling-window 80% safety fraction.",
+      "embeddingMaximumRequestBytes": 317,
+      "minimumEmbeddingTpmForOneMaximumRequest": 397,
+      "generationMaximumRequestBytes": 13104,
+      "minimumGenerationTpmForOneMaximumRequest": 16380,
+      "minimumRpmForSerialExecution": {
+        "embedding": 1,
+        "generation": 1
+      },
+      "dailyRequestsRequired": {
+        "embedding": 100,
+        "generation": 140
+      }
+    },
+    "generationInputTokens": {
+      "minimum": 124556,
+      "maximum": 443487
+    },
+    "smokeObservedGeneration": {
+      "successfulCalls": 6,
+      "oracleCallsWithInputUsage": 3,
+      "endToEndCallsWithInputUsage": 3,
+      "inputTokens": 9906,
+      "outputTokens": 499,
+      "endToEndInputTokensPerCallMean": 2457,
+      "projectedInputTokensAtSmokeContext": 273747,
+      "outputTokensPerCallMean": 83.16666666666667,
+      "projectedOutputTokensAtSmokeMean": 11644,
+      "projectedOutputTokensAtExistingReserve": 143360
+    },
+    "estimatedCostUsd": {
+      "minimum": 0.06712615,
+      "representativeAtSmokeOutputMean": 0.11188345,
+      "conservative": 0.49209545
+    },
+    "pricingUsdPerMillionTokens": {
+      "generationInput": 0.3,
+      "generationOutput": 2.5,
+      "embeddingInput": 0.15
+    },
+    "pricingCheckedAt": "2026-12-03",
+    "reuseDocumentVectors": true,
+    "documentEmbeddingCalls": 0
+  }
+}

@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.72in]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+\setmainfont{Arial}
+\definecolor{navy}{HTML}{183153}
+\definecolor{accent}{HTML}{4F46E5}
+\definecolor{pale}{HTML}{EEF2FF}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=2pt,topsep=2pt}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=2pt,topsep=2pt}
+\renewcommand{\arraystretch}{1.25}
+\titleformat{\section}{\Large\bfseries\color{navy}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{navy}}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{navy}ĐÁP ÁN ALG-01 — GIẢNG VIÊN}
+\fancyhead[R]{\small\color{navy}Tài liệu riêng tư}
+\fancyfoot[C]{\small Trang \thepage}
+\setlength{\headheight}{14pt}
+
+\newcommand{\points}[1]{\hfill\textbf{(#1 điểm)}}
+\newcommand{\rubricrow}[2]{#1 & #2\\\hline}
+
+\begin{document}
+
+{\Huge\bfseries\color{navy} ĐÁP ÁN VÀ THANG ĐIỂM}\\[-2pt]
+{\Large\color{accent} ALG-01 \quad|\quad Tổng điểm: 10}
+
+\vspace{8pt}
+\colorbox{pale}{\parbox{\dimexpr\textwidth-2\fboxsep}{
+\textbf{Nguyên tắc chấm:} Chấm theo từng tiêu chí dưới đây; có thể cho điểm phần
+khi sinh viên thể hiện đúng phương pháp nhưng mắc lỗi tính toán. Không trừ điểm
+lặp lại cho cùng một lỗi ở các bước sau. Tổng điểm tối đa là 10.
+}}
+
+\section*{Câu 1 — Phương trình một ẩn \points{3}}
+\[
+2x+3=11,\qquad 2x=11-3=8,\qquad x=8\div 2=4.
+\]
+Thử lại: \(2(4)+3=11\). Vậy nghiệm \(x=4\).
+
+\begin{tabularx}{\textwidth}{|X|>{\raggedleft\arraybackslash}p{1.15in}|}
+\hline
+\textbf{Tiêu chí chấm} & \textbf{Điểm}\\\hline
+\rubricrow{Trừ 3 ở cả hai vế, được \(2x=8\).}{1}
+\rubricrow{Chia hai vế cho 2 và tìm được \(x=4\).}{1}
+\rubricrow{Thử lại đúng hoặc nêu rõ kết luận \(x=4\).}{1}
+\end{tabularx}
+
+\section*{Câu 2 — Hệ phương trình \points{4}}
+\[
+\begin{aligned}
+x+y&=7\\
+2x-y&=5
+\end{aligned}
+\]
+Cộng hai phương trình: \(3x=12\), suy ra \(x=4\).
+Thay vào phương trình thứ nhất: \(4+y=7\), suy ra \(y=3\).
+Nghiệm là \((x,y)=(4,3)\). Kiểm tra:
+\(4+3=7\) và \(2(4)-3=5\).
+
+\begin{tabularx}{\textwidth}{|X|>{\raggedleft\arraybackslash}p{1.15in}|}
+\hline
+\textbf{Tiêu chí chấm} & \textbf{Điểm}\\\hline
+\rubricrow{Cộng hai phương trình đúng, được \(3x=12\).}{0.5}
+\rubricrow{Giải đúng \(x=4\).}{0.5}
+\rubricrow{Thay \(x=4\) vào \(x+y=7\), được \(4+y=7\).}{1}
+\rubricrow{Tính đúng \(y=3\).}{1}
+\rubricrow{Nêu đúng nghiệm có thứ tự \((x,y)=(4,3)\).}{0.5}
+\rubricrow{Thử lại đúng trong cả hai phương trình ban đầu.}{0.5}
+\end{tabularx}
+
+\textbf{Lưu ý chấm lỗi tính toán:} Nếu sinh viên làm đúng phép cộng hai phương
+trình, tìm đúng \(x=4\), và lập đúng \(4+y=7\) nhưng tính nhầm \(y=2\), cho
+2/4 điểm cho ba tiêu chí đầu; không cho điểm tiêu chí nghiệm đúng hoặc thử lại
+đúng. Không trừ thêm lần nữa cho việc ghi cặp nghiệm dựa trên cùng lỗi \(y\).
+
+\newpage
+
+{\Huge\bfseries\color{navy} ĐÁP ÁN VÀ THANG ĐIỂM}\\[-2pt]
+{\Large\color{accent} ALG-01 \quad|\quad Trang 2}
+
+\section*{Câu 3 — Giá trị và phân tích đa thức \points{3}}
+\textbf{a)} Tính giá trị:
+\[
+f(3)=3^2-2\cdot3+1=9-6+1=4.
+\]
+\textbf{b)} Phân tích:
+\[
+x^2-2x+1=(x-1)^2.
+\]
+Kiểm tra khai triển: \((x-1)^2=x^2-2x+1\). Đồ thị parabol có đỉnh
+\((1,0)\), và \(f(3)=4\).
+
+\begin{tabularx}{\textwidth}{|X|>{\raggedleft\arraybackslash}p{1.15in}|}
+\hline
+\textbf{Tiêu chí chấm} & \textbf{Điểm}\\\hline
+\rubricrow{Thay \(x=3\) đúng vào biểu thức \(f(x)\).}{1}
+\rubricrow{Tính đúng \(f(3)=4\).}{1}
+\rubricrow{Phân tích đúng \(x^2-2x+1=(x-1)^2\).}{1}
+\end{tabularx}
+
+\section*{Tổng hợp thang điểm}
+\begin{tabularx}{\textwidth}{|X|>{\raggedleft\arraybackslash}p{1.15in}|}
+\hline
+\textbf{Câu 1 — Phương trình một ẩn} & 3 điểm\\\hline
+\textbf{Câu 2 — Hệ phương trình} & 4 điểm\\\hline
+\textbf{Câu 3 — Giá trị và phân tích đa thức} & 3 điểm\\\hline
+\textbf{Tổng điểm tối đa} & \textbf{10 điểm}\\\hline
+\end{tabularx}
+
+\vfill
+\colorbox{pale}{\parbox{\dimexpr\textwidth-2\fboxsep}{
+\textbf{Đáp án tham khảo.} Chấp nhận phương pháp tương đương nếu lập luận hợp lệ.
+Điểm từng câu phải tuân theo đúng các tiêu chí và mức điểm đã nêu; không tự ý
+bổ sung tiêu chí hoặc vượt quá điểm tối đa của câu.
+}}
+
+\end{document}

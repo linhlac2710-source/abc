@@ -1,0 +1,120 @@
+{
+  "status": "PENDING_HUMAN_REVIEW",
+  "judge": "local deterministic evaluator; no LLM judge calls",
+  "questions": [
+    {
+      "questionId": "PILOT-001",
+      "oracle": {
+        "correctness": 0.3333333333333333,
+        "abstention": true,
+        "faithfulness": {
+          "supported": 1,
+          "contradicted": 0,
+          "insufficientEvidence": 0,
+          "unsupportedRate": 0
+        }
+      },
+      "endToEnd": {
+        "correctness": {
+          "correctness": 0.3333333333333333,
+          "faithfulness": {
+            "supported": 1,
+            "contradicted": 0,
+            "insufficientEvidence": 0,
+            "unsupportedRate": 0
+          },
+          "consistentWithGold": false,
+          "hallucinated": false,
+          "abstentionCorrect": true,
+          "citationCoverage": 1
+        },
+        "abstention": true,
+        "faithfulness": {
+          "supported": 1,
+          "contradicted": 0,
+          "insufficientEvidence": 0,
+          "unsupportedRate": 0
+        }
+      },
+      "causalLabels": [
+        "PENDING_HUMAN_REVIEW"
+      ]
+    },
+    {
+      "questionId": "PILOT-016",
+      "oracle": {
+        "correctness": 0.4,
+        "abstention": true,
+        "faithfulness": {
+          "supported": 9,
+          "contradicted": 0,
+          "insufficientEvidence": 0,
+          "unsupportedRate": 0
+        }
+      },
+      "endToEnd": {
+        "correctness": {
+          "correctness": 0.6,
+          "faithfulness": {
+            "supported": 6,
+            "contradicted": 0,
+            "insufficientEvidence": 2,
+            "unsupportedRate": 0.25
+          },
+          "consistentWithGold": false,
+          "hallucinated": true,
+          "abstentionCorrect": true,
+          "citationCoverage": 1
+        },
+        "abstention": true,
+        "faithfulness": {
+          "supported": 6,
+          "contradicted": 0,
+          "insufficientEvidence": 2,
+          "unsupportedRate": 0.25
+        }
+      },
+      "causalLabels": [
+        "PENDING_HUMAN_REVIEW"
+      ]
+    },
+    {
+      "questionId": "PILOT-020",
+      "oracle": {
+        "correctness": 0,
+        "abstention": true,
+        "faithfulness": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficientEvidence": 1,
+          "unsupportedRate": 1
+        }
+      },
+      "endToEnd": {
+        "correctness": {
+          "correctness": 0,
+          "faithfulness": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficientEvidence": 1,
+            "unsupportedRate": 1
+          },
+          "consistentWithGold": false,
+          "hallucinated": true,
+          "abstentionCorrect": true,
+          "citationCoverage": 1
+        },
+        "abstention": true,
+        "faithfulness": {
+          "supported": 0,
+          "contradicted": 0,
+          "insufficientEvidence": 1,
+          "unsupportedRate": 1
+        }
+      },
+      "causalLabels": [
+        "PENDING_HUMAN_REVIEW"
+      ]
+    }
+  ]
+}

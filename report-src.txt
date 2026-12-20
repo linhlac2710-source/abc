@@ -1,0 +1,246 @@
+#Tóm tắt
+Dự án Smart Classroom xây dựng ứng dụng web tích hợp quản lý lớp học, điểm danh, bài tập, điểm số, phân tích dữ liệu học tập và các chức năng hỗ trợ do trí tuệ nhân tạo thực hiện. Bài làm được phân tích theo rubric do giảng viên cung cấp; kết quả tham chiếu ngữ nghĩa và chatbot được mô tả cùng nguồn tài liệu để giảng viên, sinh viên đối chiếu. Cảnh báo nguy cơ và gợi ý học phần hiện sử dụng quy tắc có tham số chứ không phải mô hình dự đoán đã được huấn luyện. Kết quả kiểm thử bao gồm 125 ca tự động đạt, 6 ca phát hiện trùng lịch khớp và kiểm tra chatbot ở quy mô pilot. Các kết quả này chứng minh tính đúng của các quy tắc trong phạm vi thử nghiệm, nhưng chưa đủ cơ sở để khẳng định cải thiện thời gian chấm bài, hiệu quả giảng dạy hoặc khả năng dự đoán trượt môn.
+=Từ khóa|ứng dụng web; quản lý lớp học; điểm danh; hỗ trợ chấm bài; RAG; phân tích học tập
+@
+#Chương 1. Giới thiệu
+##1.1. Bài toán quản lý lớp học
+Một sinh viên đã nộp bài nhưng bảng điểm vẫn để trống. Để giải thích tình huống này, giảng viên cần biết bài được gửi lúc nào, đã được chấm hay chưa và điểm đã được tính vào học phần chưa. Nếu danh sách nộp bài và bảng điểm nằm ở hai nơi khác nhau, việc đối chiếu phải thực hiện riêng cho từng sinh viên.
+Khó khăn tương tự xuất hiện khi xét chuyên cần. Một lần điểm danh bị ghi thiếu có thể làm thay đổi kết quả học phần nếu tỷ lệ tham gia của sinh viên đang ở sát ngưỡng quy định. Vì vậy, người phụ trách cần tra cứu được từng buổi học trước khi kết luận về kết quả cuối kỳ.
+##Khảo sát ngắn hệ thống LMS
+Các nền tảng LMS phổ biến thường cung cấp quản lý khóa học, tài liệu, bài nộp, lịch và bảng điểm. Điểm khác biệt của Smart Classroom không nằm ở việc sao chép toàn bộ LMS mà ở các quy trình liên kết dữ liệu lớp, quy tắc chấm và kiểm chứng kết quả AI. Các tương tác được thu thập gồm lịch sử đăng ký đã duyệt, phiên và bản ghi điểm danh, thời điểm nộp bài, trạng thái chấm, điểm thành phần, truy vấn chatbot và tài liệu được truy xuất. Dữ liệu này được dùng để tạo trạng thái chuyên cần, cảnh báo nguy cơ theo quy tắc, danh sách bài cần trao đổi và truy xuất bằng chứng cho câu trả lời AI. Quản lý tài khoản, lịch, bài nộp và bảng điểm là chức năng nền; đóng góp kỹ thuật đáng chú ý là quy trình phân tích bài làm theo rubric, tham chiếu ngữ nghĩa trong PDF, routing và truy xuất nâng cao của chatbot, cùng kiểm thử các quy tắc điểm số và rủi ro.
+##1.2. Mục tiêu của đề tài
+Đề tài xây dựng ứng dụng web Smart Classroom để quản lý hoạt động của một lớp học phần từ khi sinh viên đăng ký đến khi giảng viên tổng hợp điểm. Mỗi hoạt động gắn với lớp và người thực hiện để các bên có thể đối chiếu cùng một sự kiện trên những màn hình khác nhau.
+>Đăng ký lớp|Tham gia buổi học|Nộp bài|Nhận phản hồi
+!Hình 1.1. Các hoạt động của sinh viên trong một lớp học phần
+Hệ thống còn hỗ trợ giảng viên nhận biết sinh viên cần trao đổi sớm, đồng thời giúp sinh viên tìm lại nội dung trong tài liệu và lựa chọn học phần tiếp theo. Báo cáo tập trung vào cách các chức năng này sử dụng dữ liệu đã có trong lớp [1].
+##1.3. Phạm vi nghiên cứu
+Đối tượng nghiên cứu là các quy trình quản lý và hỗ trợ học tập trên phần mềm. Thiết bị phòng học, hệ thống điều hòa, camera và cảm biến môi trường nằm ngoài phạm vi triển khai. Kết quả đánh giá dựa trên mã nguồn, kiểm thử tự động và hồ sơ thử nghiệm chatbot của dự án.
+@
+#Yêu cầu của hệ thống
+##1.4. Người sử dụng và phạm vi thao tác
+Một lớp học phần có nhiều sinh viên và có giảng viên phụ trách. Cùng một người có thể tham gia nhiều lớp nên mọi thao tác cần xác định đúng lớp đang mở. Bảng 1.1 trình bày các công việc chính theo ba vai trò của ứng dụng [1, 2].
+|Vai trò|Công việc chính|Thông tin cần tra cứu
+|Sinh viên|Đăng ký lớp, điểm danh, nộp bài và làm bài kiểm tra.|Lịch cá nhân, bài đã nộp, điểm và nhận xét.
+|Giảng viên|Duyệt đăng ký, mở phiên điểm danh, giao bài và chấm điểm.|Danh sách lớp, tình trạng nộp bài và phân bố điểm.
+|Quản trị viên|Quản lý tài khoản và cập nhật chương trình đào tạo.|Hồ sơ người dùng và danh sách học phần.
+!Bảng 1.1. Nhiệm vụ của ba nhóm người sử dụng
+##1.5. Yêu cầu về tính nhất quán
+Khi sinh viên gửi bài sau hạn, giảng viên cần thấy cả hai thông tin là bài đã được gửi và thời điểm gửi muộn. Nếu chỉ lưu một trạng thái “quá hạn”, thống kê có thể xếp nhầm sinh viên này vào nhóm chưa nộp. Tương tự, bài đang chờ chấm phải được phân biệt với bài đã nhận điểm 0.
+Một yêu cầu khác là thay đổi điểm tại nguồn phải được phản ánh trong kết quả tổng hợp. Chẳng hạn, khi giảng viên chấm lại một bài, hệ thống cần tính lại điểm thành phần của đúng sinh viên và giữ nguyên trọng số đã quy định cho học phần.
+##1.6. Phương pháp thực hiện
+Báo cáo lần lượt đối chiếu yêu cầu với các tuyến xử lý trên máy chủ, mô tả công thức bằng ví dụ số và kiểm tra kết quả bằng các ca thử có sẵn. Các tình huống minh họa được tách khỏi số liệu thực nghiệm để người đọc xác định được căn cứ của từng nhận xét.
+@
+#Khảo sát quy trình một buổi học
+##1.7. Tình huống sử dụng và tiêu chí đánh giá
+Xét một lớp thực hành có hai buổi mỗi tuần. Trước buổi học đầu tiên, giảng viên duyệt danh sách đăng ký và thông báo lịch. Trong buổi học, sinh viên quét mã điểm danh và nhận bài thực hành. Sau buổi học, giảng viên kiểm tra bài nộp, gửi nhận xét và cập nhật điểm. Tình huống giả định này giúp xác định thông tin mà mỗi bên cần ở từng thời điểm.
+###1.7.1. Theo dõi tiến độ của một sinh viên
+Giả sử sinh viên Minh được duyệt vào lớp vào sáng thứ Hai và nộp bài lúc 21 giờ cùng ngày. Giảng viên chấm bài vào chiều thứ Tư. Trong khoảng thời gian giữa hai sự kiện, Minh cần biết bài đã được tiếp nhận, còn giảng viên cần biết bài nào đang chờ chấm. Hai màn hình sử dụng cùng một bản ghi nhưng trả lời hai câu hỏi khác nhau.
+|Thời điểm|Thao tác cần kiểm tra|Dấu hiệu hoàn thành
+|Trước giờ học|Duyệt đăng ký của Minh.|Lịch cá nhân có buổi học của lớp vừa duyệt.
+|Trong giờ học|Minh điểm danh.|Kết quả cá nhân khớp danh sách của phiên.
+|Sau khi nộp|Mở danh sách bài nộp.|Bài có thời điểm gửi và đang chờ chấm.
+|Sau khi chấm|Tra cứu bảng điểm.|Điểm nhóm phản ánh bài vừa chấm.
+!Bảng 1.2. Tiêu chí đối chiếu trong tình huống lớp thực hành
+###1.7.2. Phạm vi xác minh
+Bảng 1.2 là kịch bản đề xuất để kiểm tra từ đầu đến cuối. Nếu một bước cho kết quả khác dự kiến, người kiểm tra có thể dùng mã lớp, mã phiên hoặc mã bài tập để lần lại sự kiện liên quan. Chương 4 trình bày những phép thử đã thực hiện và giới hạn của chúng.
+@
+#Chương 2. Nền tảng lý thuyết
+##2.1. Kiến trúc ứng dụng web
+Smart Classroom tổ chức giao diện, xử lý nghiệp vụ và lưu trữ thành ba phần. Khi một sinh viên mở lịch học, giao diện gửi yêu cầu tới máy chủ. Máy chủ xác định tài khoản, tìm các lớp phù hợp rồi trả về dữ liệu để giao diện hiển thị. Cách phân chia này cho phép nhiều màn hình dùng chung quy tắc lựa chọn dữ liệu [1, 2].
+>Trình duyệt React|API Express|PostgreSQL
+!Hình 2.1. Chiều gửi yêu cầu từ giao diện đến kho dữ liệu
+###2.1.1. Giao diện và máy chủ
+Giao diện được xây dựng bằng React và TypeScript. Các thành phần như danh sách lớp, lịch theo tuần và bảng điểm nhận dữ liệu tương ứng với vai trò đăng nhập. Vite phục vụ quá trình phát triển và đóng gói ứng dụng.
+Máy chủ chạy trên Node.js và sử dụng Express để tiếp nhận yêu cầu HTTP. Ví dụ, thao tác xem danh sách điểm danh dùng phương thức GET, còn thao tác mở một phiên mới dùng POST. Mã định danh của lớp hoặc phiên trong đường dẫn giúp xác định bản ghi cần xử lý.
+###2.1.2. Xác thực và phân quyền
+Ứng dụng sử dụng JSON Web Token (JWT) để nhận diện người dùng sau đăng nhập. Đối với điểm danh, máy chủ còn kiểm tra quan hệ giữa người dùng và lớp. Một sinh viên đã đăng nhập vẫn có thể bị từ chối nếu yêu cầu thuộc lớp mà sinh viên đó chưa được duyệt.
+###2.1.3. Lưu trữ trạng thái
+Máy chủ kết nối PostgreSQL qua thư viện pg. Phiên bản hiện tại lưu trạng thái ứng dụng dưới dạng JSONB trong một bản ghi. Khi đánh giá khả năng mở rộng, cần đo chi phí cập nhật bản ghi này nếu nhiều lớp cùng điểm danh trong một khoảng thời gian ngắn.
+@
+#Cơ sở tính điểm học phần
+##2.2. Chuẩn hóa và tổng hợp điểm
+Một bài kiểm tra có thể được chấm theo thang 100 trong khi điểm giữa kỳ được nhập theo thang 10. Trước khi tính trung bình, hệ thống quy đổi các giá trị về cùng thang 100. Gọi sᵢ là điểm sau quy đổi và wᵢ là trọng số của thành phần thứ i. Khi tổng trọng số của các thành phần có điểm lớn hơn 0, điểm trên thang 10 được tính như sau [1, 3].
+=G = (Σᵢ wᵢ × sᵢ) / (10 × Σᵢ wᵢ)
+|Thành phần|Điểm gốc|Điểm quy đổi|Trọng số
+|Bài tập|8/10|80|20%
+|Giữa kỳ|70/100|70|30%
+|Cuối kỳ|9/10|90|50%
+!Bảng 2.1. Ví dụ minh họa quy đổi điểm của một sinh viên
+Với dữ liệu ở Bảng 2.1, tổng có trọng số bằng 0,2 × 80 + 0,3 × 70 + 0,5 × 90 = 82. Sinh viên đạt 8,2/10 trước khi xét điều kiện chuyên cần. Nếu chưa có điểm cuối kỳ, mức tạm tính từ hai thành phần đầu là 37/0,5 = 74 trên thang 100.
+##2.3. Điều kiện chuyên cần
+Trong cấu hình của dự án, chuyên cần có trọng số 0%. Hệ thống tính tỷ lệ tham gia bằng số buổi có mặt, đến muộn hoặc vắng có phép chia cho số buổi đã ghi nhận. Khi tỷ lệ này dưới 80%, kết quả học phần được đặt về 0/10 và điểm chữ F [1]. Đây là quy tắc riêng của phần mềm đang khảo sát.
+Quy tắc 80% trong mã nguồn là giá trị giả định của dự án, không được mô tả là quy định bắt buộc của nhà trường. Thông số này nên được lưu trong cấu hình học phần để giảng viên hoặc quản trị viên thay đổi.
+Với 10 buổi đã ghi nhận, sinh viên tham gia 8 buổi vừa đạt ngưỡng và giữ kết quả 8,2/10. Nếu chỉ tham gia 7 buổi, kết quả sau khi xét điều kiện là 0. Sự khác biệt này cho thấy bảng điểm cần trình bày cả số buổi tham gia để sinh viên có thể đối chiếu khi phát hiện sai lệch.
+@
+#Phân tích rủi ro học tập
+##2.4. Xây dựng chỉ số cảnh báo
+Điểm tổng kết thường chỉ có đủ vào cuối học phần. Trong thời gian giảng dạy, giảng viên có thể theo dõi những dấu hiệu xuất hiện sớm hơn như vắng học hoặc thiếu bài. Hàm calculateStudentRisk kết hợp ba chỉ số trên cùng thang từ 0 đến 1 [4].
+|Dữ liệu đầu vào|Mức rủi ro thành phần|Trọng số
+|Tỷ lệ tham gia a|max(0, (0,8 − a) / 0,8)|35%
+|Tỷ lệ nộp bài b|1 − b|35%
+|Điểm trung bình g trên 10|max(0, (7 − g) / 7)|30%
+!Bảng 2.2. Công thức tính rủi ro theo từng chỉ số
+Gọi I là tập các chỉ số có dữ liệu, rᵢ là rủi ro thành phần và wᵢ là trọng số tương ứng. Điểm rủi ro chung R được tính bằng tổng có trọng số chia cho tổng trọng số đang sử dụng.
+=R = Σᵢ∈I (wᵢ × rᵢ) / Σᵢ∈I wᵢ
+Nếu chưa có chỉ số nào, hàm chưa trả về đánh giá. Khi đã có dữ liệu, R được làm tròn tới ba chữ số thập phân. Mức thấp ứng với R dưới 0,3, mức trung bình từ 0,3 đến dưới 0,6 và mức cao từ 0,6 trở lên hoặc chuyên cần dưới 80% theo quy tắc ưu tiên mâu thuẫn điểm F. Việc ưu tiên chuyên cần dưới 80% nhằm xử lý trường hợp sinh viên đạt điểm thành phần cao nhưng vẫn bị điểm 0 do điều kiện học phần. Đây là quy tắc cảnh báo/eligibility, không phải xác suất trượt môn.
+##2.5. Ví dụ diễn giải cảnh báo
+Giả sử một sinh viên tham gia 60% số buổi, nộp 50% số bài và đạt trung bình 3,5/10. Ba mức rủi ro lần lượt là 0,25, 0,5 và 0,5. Kết quả R = 0,4125 được làm tròn thành 0,413, thuộc mức trung bình. Nếu chưa có điểm, R = 0,2625/0,7 = 0,375.
+Tương tự, sinh viên có chuyên cần 0%, nộp đủ bài và điểm trung bình 10/10 có R = 0,35 nhưng được phân loại cao do chuyên cần dưới 80%, thống nhất với quy tắc điểm tổng kết bằng 0/10. Đây chỉ là ví dụ kiểm tra logic, không phải kết quả dự báo.
+Chỉ số này giúp giảng viên chọn nội dung cần trao đổi. Trong ví dụ trên, giảng viên có thể xem những bài còn thiếu và hỏi sinh viên về tiến độ. Giá trị 0,413 chưa có cơ sở để diễn giải thành xác suất trượt học phần.
+@
+#Mô hình phát hiện trùng lịch
+##2.6. Biểu diễn và so sánh khung giờ
+Một phòng học có thể phục vụ nhiều lớp trong cùng ngày nếu các lớp sử dụng phòng vào những khoảng thời gian khác nhau. Ngược lại, hai lớp học ở hai phòng riêng vẫn có thể trùng lịch nếu cùng một giảng viên phụ trách. Hàm hasClassScheduleConflict xét cả yếu tố thời gian và nguồn lực được sử dụng [8].
+###2.6.1. Chuẩn hóa thời gian
+Gọi h và m là giờ và phút của một mốc thời gian. Giá trị t = 60h + m biểu diễn số phút tính từ đầu ngày. Chẳng hạn, 09 giờ 00 tương ứng với phút 540 và 10 giờ 00 tương ứng với phút 600. Mỗi buổi học được biểu diễn bằng khoảng [s, e), trong đó s là phút bắt đầu và e là phút kết thúc.
+Với hai buổi A và B diễn ra cùng ngày, phần thời gian chung có độ dài d. Công thức dưới đây diễn giải điều kiện giao nhau được dùng trong mã nguồn.
+=d = max(0, min(eᴬ, eᴮ) − max(sᴬ, sᴮ))
+Nếu A diễn ra từ 09 giờ đến 10 giờ và B bắt đầu lúc 09 giờ 30, kết thúc lúc 11 giờ thì d = 600 − 570 = 30 phút. Khi B lùi giờ bắt đầu đến 10 giờ, d bằng 0. Hai buổi có chung một mốc giờ nhưng không chiếm dụng phòng cùng lúc.
+###2.6.2. Điều kiện về phòng và giảng viên
+Hàm báo xung đột khi hai buổi cùng ngày có d lớn hơn 0 và dùng chung phòng hoặc cùng giảng viên. Trước khi so sánh, hàm bỏ khoảng trắng ở hai đầu và chuyển tên phòng về chữ thường. Với tên giảng viên, hàm còn gộp các khoảng trắng liên tiếp.
+Cách so sánh theo tên có thể gây nhầm lẫn khi hai giảng viên trùng họ tên. Một hướng cải tiến là đối chiếu mã giảng viên và mã phòng, đồng thời giữ tên hiển thị để người xếp lịch dễ nhận biết nguồn lực đang bị trùng.
+@
+#Chương 3. Thiết kế và triển khai
+##3.1. Tổ chức dữ liệu lớp học
+Lớp học phần là nơi liên kết lịch học, danh sách người học, phiên điểm danh và bài tập. Một sinh viên có thể đăng ký nhiều lớp, trong khi mỗi lớp tiếp nhận nhiều sinh viên. Bản ghi đăng ký lưu quan hệ giữa hai đối tượng và cho biết sinh viên đã được duyệt hay chưa [2].
+###3.1.1. Kiểm chứng yêu cầu phi chức năng
+Tính dễ sử dụng được kiểm chứng bằng các kịch bản đăng nhập, chọn vai trò, tạo/điểm danh/nộp bài và xem điểm trên giao diện thực tế. Tính bảo mật được kiểm tra bằng vai trò sai, truy cập lớp chưa được duyệt, truy cập PDF người khác và endpoint lecturer-only; kết quả mong đợi là HTTP 403 hoặc 404 thay vì lộ dữ liệu. Tính toàn vẹn được kiểm tra qua chấm lại bài, tính điểm thành phần, trùng lịch và chuyên cần. Tính tin cậy được kiểm tra bằng lỗi PDF, lỗi AI và dữ liệu thiếu. Khả năng mở rộng được kiểm tra bằng thêm preset/trọng số và cấu trúc dữ liệu, tuy chưa có kiểm định tải lớn. Kiểm soát AI yêu cầu giảng viên xem, chỉnh hoặc phê duyệt trước khi công bố điểm; trạng thái analysis, draft và approved score được lưu riêng. Trước khi gửi bài nộp hoặc tài liệu sang Gemini, máy chủ kiểm tra quyền giảng viên/sinh viên và chỉ gửi nội dung trong tác vụ được phép; Gemini API key chỉ nằm ở máy chủ, không gửi sang frontend.
+|Đối tượng|Liên kết chính|Ý nghĩa nghiệp vụ
+|Đăng ký|Sinh viên và lớp|Xác định tư cách tham gia lớp.
+|Phiên điểm danh|Lớp và buổi học|Phân biệt các lần điểm danh.
+|Kết quả điểm danh|Phiên và sinh viên|Ghi nhận trạng thái từng người.
+|Bài tập|Lớp và giảng viên|Xác định yêu cầu, hạn và trọng số.
+|Bài nộp|Bài tập và sinh viên|Lưu sản phẩm và kết quả chấm.
+!Bảng 3.1. Quan hệ logic giữa các đối tượng trong lớp
+Bảng 3.1 mô tả quan hệ nghiệp vụ trong trạng thái JSONB. Bảng PostgreSQL smart_classroom_state lưu một trường data dạng JSONB chứa các mảng users, classes, enrollments, schedules, attendanceSessions, attendanceRecords, assignments, submissions, gradeRecords và các thực thể khác. Quan hệ logic được lưu bằng khóa nghiệp vụ như class_id, student_id, assignment_id và session_id thay cho khóa ngoại giữa nhiều bảng quan hệ. Ví dụ, để tìm buổi vắng của một sinh viên trong một lớp, hệ thống lấy các session có class_id đúng, sau đó đối chiếu record có session_id và student_id tương ứng. Mô hình này đơn giản để triển khai và kiểm thử, nhưng chưa phù hợp hoàn toàn cho truy vấn phân tích quy mô lớn; một ERD vật lý chuẩn hóa là hướng phát triển tiếp theo.
+##3.2. Đồng bộ lịch học
+Giảng viên có thể khai báo lịch lặp theo tuần cho lớp. Với chuỗi “Mon, Wed 09:00 - 10:30”, lịch có hai khung giờ vào thứ Hai và thứ Tư. Cả hai cùng tham chiếu tới lớp đã tạo lịch nên sinh viên có thể theo dõi từng buổi mà vẫn nhận ra chúng thuộc cùng học phần [1].
+Khi kiểm tra chức năng này, cần phân biệt thay đổi lịch với tạo lớp mới. Một tình huống nên thử là chuyển buổi thứ Tư sang thứ Năm, sau đó kiểm tra xem lịch cá nhân có còn hiển thị khung giờ cũ hay xuất hiện hai bản ghi cho cùng một buổi hay không.
+@
+#Quy trình điểm danh bằng mã QR
+##3.3. Khởi tạo và tham gia phiên
+Giảng viên chọn lớp và mở phiên điểm danh bằng mã QR. Mỗi phiên có mã định danh riêng, nhờ đó kết quả của hai buổi học liên tiếp được lưu riêng dù danh sách sinh viên giống nhau. Tùy cấu hình, quy trình có thể áp dụng giới hạn thời gian và điều kiện vị trí [1, 2].
+>Mở phiên|Quét mã QR|Kiểm tra yêu cầu|Ghi nhận
+!Hình 3.1. Trình tự điểm danh khi yêu cầu hợp lệ
+###3.3.1. Ý nghĩa điểm bất thường
+Điểm bất thường trong bản ghi không phải xác suất gian lận. Mã nguồn gán 0,02 cho trường hợp IP trùng khớp hoặc không xác định được IP, và gán 0,95 cho trường hợp IP của sinh viên khác IP của giảng viên. Đây là giá trị quy ước để đánh dấu mức tín hiệu ở giao diện; 0,95 chỉ biểu thị dấu hiệu cần kiểm tra, không có cơ sở thống kê nói xác suất gian lận là 95%. Khi không xác định được IP, hệ thống không kết luận khác IP và cũng gán 0,02; trường hợp này được ghi cảnh báo riêng “Không thể xác định IP mạng”. IP công cộng, mạng di động, NAT và VPN có thể làm hai thiết bị hiển thị cùng hoặc khác địa chỉ ngoài ý nghĩa vị trí thực, vì vậy kết quả IP chỉ là tín hiệu hỗ trợ, không dùng làm căn cứ kết luận gian lận.
+###3.3.2. Quy tắc chuyên cần và trạng thái buổi học
+Tỷ lệ chuyên cần bằng (N_present + N_late + N_excused)/N_recorded trong mã nguồn hiện tại: các bản ghi present, late và excused đều được tính là tham gia trong thống kê, còn absent không được tính. Nếu chưa có phiên điểm danh, N_recorded bằng 0 và hệ thống trả tỷ lệ 100% cho trạng thái chuyên cần nội bộ; cách biểu diễn này cần hợp nhất trong giao diện vì số buổi chưa phát sinh không nên diễn giải như đã tham gia đầy đủ. Quy tắc dưới 80% đặt điểm học phần thành 0 và điểm chữ F là quy tắc riêng của dự án, không được giả định là quy định bắt buộc của nhà trường. Nó nên được lưu trong cấu hình học phần thay vì gắn cứng. Phiên chưa có bản ghi không được cộng thêm buổi vắng; buổi absent hoặc excused chỉ có ý nghĩa khi giảng viên đã ghi nhận phiên.
+###3.3.3. Kiểm tra yêu cầu tại máy chủ
+Khi nhận yêu cầu quét mã, máy chủ kiểm tra vai trò sinh viên, tìm phiên theo mã định danh và xác nhận đây là phiên QR. Tiếp theo, máy chủ đối chiếu danh sách đăng ký đã được duyệt trước khi chuyển yêu cầu cho hàm xử lý điểm danh.
+|Tình huống|Phản hồi theo mã nguồn
+|Tài khoản gửi yêu cầu không thuộc vai trò sinh viên.|HTTP 403, từ chối thao tác.
+|Không tìm thấy phiên hoặc phiên dùng phương thức khác.|HTTP 404, không tìm thấy phiên QR phù hợp.
+|Sinh viên chưa được duyệt vào lớp.|HTTP 403, từ chối điểm danh.
+!Bảng 3.2. Các trường hợp bị từ chối trước bước xử lý mã QR
+###3.3.4. Tra cứu và điều chỉnh
+Khi sinh viên xem kết quả, máy chủ lọc theo cả phiên và tài khoản đang đăng nhập. Người có quyền quản lý điểm danh được xem danh sách của phiên và cập nhật trạng thái có mặt, đến muộn, vắng hoặc có phép [2].
+Trong trường hợp thiết bị mất kết nối sau khi quét mã, sinh viên có thể tra cứu kết quả của mình. Nếu dữ liệu chưa được ghi nhận, giảng viên cần đối chiếu đúng buổi học trước khi điều chỉnh. Việc lưu thêm lý do và lịch sử sửa đổi là một hướng cải tiến cho quy trình này.
+@
+#Bài tập và hỗ trợ học tập
+##3.4. Đồng bộ kết quả chấm bài
+Hệ thống phân biệt trọng số của một bài trong nhóm bài tập với trọng số của cả nhóm trong học phần. Khi giảng viên cập nhật điểm một bài nộp, máy chủ tổng hợp lại các bài đã được chấm của sinh viên trong lớp và cập nhật thành phần bài tập, đồng thời giữ trọng số của nhóm [1, 3].
+Giả sử hai bài có điểm 6 và 9 trên thang 10, với trọng số tương đối 1 và 2. Điểm nhóm bằng (6 + 2 × 9)/3 = 8. Khi bài thứ nhất được chấm lại thành 9, điểm nhóm tăng lên 9. Nếu nhóm chiếm 20% và các thành phần khác đã đủ điểm, tổng điểm học phần tăng 0,2 trước khi xét chuyên cần.
+##3.5. Hỏi đáp theo tài liệu
+Chatbot sử dụng phương pháp sinh câu trả lời có hỗ trợ truy xuất tài liệu (RAG). Nội dung PDF được tách thành các đoạn có thông tin trang. Mỗi đoạn được biểu diễn bằng một vectơ để tìm kiếm theo mức độ gần nghĩa với câu hỏi [5].
+>Câu hỏi|Tìm đoạn liên quan|Tạo câu trả lời|Đối chiếu PDF
+!Hình 3.2. Quy trình hỏi đáp và kiểm tra nguồn tài liệu
+Cấu hình thử nghiệm cơ sở chọn tối đa sáu đoạn với ngưỡng tương đồng 0,45 [7]. Khi câu hỏi yêu cầu liệt kê nhiều ý, một đoạn đúng có thể chỉ giải thích được một phần. Vì vậy, cần kiểm tra cả số ý được tài liệu hỗ trợ và khả năng truy xuất đủ các đoạn cần thiết.
+###3.5.1. Chiến lược truy xuất của chatbot
+Chủ đề PDF được chuẩn hóa và tách thành chunk theo ranh giới văn bản, có overlap để bảo toàn ngữ cảnh. Mã nguồn lưu chunk index, tài liệu, trang, fingerprint và embedding. Câu hỏi được chuẩn hóa NFKC, bỏ khoảng trắng thừa; intent được nhận diện theo từ khóa cho tóm tắt, so sánh, liệt kê, tổng hợp, ví dụ, giải thích hoặc follow-up. Retrieval routing sử dụng hybrid search cho câu hỏi thông thường và mở rộng truy xuất cho yêu cầu tổng hợp hoặc so sánh.
+Hybrid search chạy đồng thời BM25 và cosine similarity trên tối đa 24 ứng viên cho mỗi nguồn. Mỗi ứng viên nhận điểm thứ hạng RRF = Σ1/(60+rank+1), sau đó được rerank bằng sự phủ từ khóa của câu hỏi và loại trùng theo văn bản chuẩn hóa. Advanced RAG mặc định trả tối đa sáu chunk làm ngữ cảnh. Ngưỡng cosine hiện tại trong mã truy xuất là 0,25; đoạn dưới ngưỡng không tham gia danh sách semantic; cấu hình baseline v0 dùng ngưỡng 0,45 và Top-K 6. Các ngưỡng này là tham số kỹ thuật và cần được báo cáo, kiểm thử lại cùng dữ liệu thay vì diễn giải bằng xác suất ngữ nghĩa.
+Coverage retrieval thu thập chunk theo nhiều tài liệu cho yêu cầu so sánh/tổng hợp. Với câu so sánh hai đối tượng, hệ thống tách hai phía từ khóa và cố gắng lấy tối thiểu một chunk phủ trọng tâm của mỗi phía; sau đó bổ sung chunk từ danh sách RRF đến giới hạn 10. Context Selection dùng ngữ cảnh tối đa 18.000 ký tự cho tóm tắt; nếu vượt ngân sách, hệ thống phân bổ theo tài liệu và lấy mẫu chunk phân bố đều, ghi rõ ngữ cảnh chỉ là mẫu và không đại diện cho toàn bộ tài liệu.
+###3.5.2. Tính căn cứ và câu trả lời
+Prompt yêu cầu Gemini chỉ dựa vào các trích đoạn đã truy xuất, đặt [Nguồn N] sau câu/ý sử dụng và không tự tạo dữ kiện ngoài tài liệu. Bộ kiểm tra Answer Verification kiểm tra: câu trả lời không rỗng; có ít nhất một chunk truy xuất; nhãn nguồn nằm trong phạm vi; mỗi claim có ít nhất một nguồn trích dẫn; từ khóa của claim xuất hiện trong evidence được trích dẫn. Đây là cơ chế kiểm tra nội dung phê duyệt ở mức bằng chứng, chưa thay thế đánh giá ngữ nghĩa hoàn toàn. Nếu không đủ evidence, hệ thống có thông báo từ chối thay vì bịa số hoặc tên tài liệu.
+Ví dụ minh họa: câu hỏi “Theo nghĩa rộng, marketing được định nghĩa thế nào?” truy xuất chunk định nghĩa của Chương 1 với cosine 0,751861 ở hạng 1. Ngữ cảnh được cung cấp cho mô hình gồm trích đoạn mô tả hoạt động tạo ra và thúc đẩy trao đổi nhằm thỏa mãn nhu cầu và mong muốn. Câu trả lời cuối cùng nêu ba ý chính tương ứng và kèm nguồn Chương 1. Kết quả bị loại bỏ không phải do ngữ nghĩa sai mà do nguồn trích dẫn không phủ đúng claim sẽ được gửi vào bộ kiểm tra và chưa được chấp nhận.
+##3.6. Gợi ý học phần
+Ứng dụng ưu tiên chương trình đào tạo riêng của sinh viên nếu có. Khi đã xác định được các lớp tương ứng, hệ thống xét học phần liên quan dựa trên mã môn và các điều kiện tiên quyết [1]. Trạng thái được duyệt vào lớp có thể xuất hiện trước khi sinh viên thi đạt. Vì thế, sinh viên vẫn cần đối chiếu kết quả tích lũy khi dùng gợi ý để lập kế hoạch đăng ký.
+@
+#Tạo câu hỏi kiểm tra bằng AI
+##3.7. Chuẩn hóa câu hỏi trước khi sử dụng
+Mô-đun tạo câu hỏi hỗ trợ hai dạng bài là trắc nghiệm và tự luận. Sau khi nhận nội dung do mô hình sinh ra, máy chủ đọc dữ liệu JSON và kiểm tra từng câu theo dạng bài tương ứng. Bước này giúp phát hiện sớm câu thiếu phương án hoặc thiếu đáp án tham khảo [9].
+###3.7.1. Cấu trúc một câu hỏi
+Với câu trắc nghiệm, hệ thống lưu danh sách phương án và chỉ số của phương án đúng. Với câu tự luận, đáp án tham khảo, các ý chính và hướng dẫn chấm giúp giảng viên đối chiếu bài làm. Có thể minh họa hai cách ra đề bằng cùng một nội dung về lịch học ở Chương 2.
+|Thành phần|Trắc nghiệm|Tự luận
+|Đề bài|09 giờ 30 tương ứng với phút thứ bao nhiêu tính từ đầu ngày?|Giải thích vì sao hai tiết nối tiếp có thể dùng chung phòng.
+|Dữ liệu trả lời|570, 540, 600 hoặc 630.|Sinh viên trình bày bằng lời và ví dụ.
+|Căn cứ chấm|Phương án đầu tiên, có chỉ số 0.|Nêu đúng thời điểm kết thúc và độ dài phần giao bằng 0.
+!Bảng 3.3. Hai câu hỏi minh họa do người viết xây dựng
+###3.7.2. Xử lý câu trùng và đáp án bị bỏ trống
+Một ca kiểm thử trong dự án đưa vào hai câu trắc nghiệm có cùng nội dung nhưng khác số khoảng trắng, kèm một câu tự luận. Sau khi chuẩn hóa, kết quả còn hai câu. Một ca khác xác nhận rằng lựa chọn mang chỉ số 0 vẫn là câu trả lời hợp lệ [9].
+Bước kiểm tra cấu trúc chưa xác nhận được kiến thức trong đáp án. Trước khi giao đề, giảng viên cần giải thử từng câu, kiểm tra tính duy nhất của phương án đúng và đối chiếu hướng dẫn chấm với mục tiêu của bài học.
+@
+#Chương 4. Kết quả thực nghiệm
+##4.1. Mục tiêu và môi trường kiểm thử
+Đợt kiểm thử ngày 17/12/2026 sử dụng mã nguồn trong thư mục dự án trên Windows, với Node.js v24.14.1. Lệnh npm test gọi trình chạy kiểm thử qua tsx trên 16 tệp được khai báo trong package.json [6]. Mục tiêu là kiểm tra lại các hành vi đã có tiêu chí đối chiếu trong mã nguồn.
+|Chỉ tiêu|Kết quả ghi nhận
+|Tổng số ca kiểm thử|125
+|Số ca đạt|125
+|Số ca thất bại|0
+|Số ca bị hủy hoặc bỏ qua|0
+|Thời gian do trình kiểm thử báo cáo|3.909,7192 ms
+!Bảng 4.1. Kết quả chạy bộ kiểm thử tự động của dự án
+Bộ kiểm thử bao gồm tính điểm, xử lý tài liệu PDF, tìm kiếm ngữ nghĩa, hỗ trợ chấm bài, tạo câu hỏi và các thành phần phục vụ đánh giá chatbot. Thời gian khoảng 3,91 giây là thời lượng của bộ kiểm thử trong lần chạy này. Để đo độ trễ khi sinh viên truy cập đồng thời cần một phép đo riêng.
+##4.2. Kiểm tra cách tính điểm
+|Dữ liệu của ca thử [6]|Mong đợi|Thực tế
+|Điểm 80 và 60, mỗi thành phần 50%|7/10|7/10
+|Điểm 90, trọng số 100%, vi phạm chuyên cần|0/10|0/10
+|Chỉ có điểm 90 với trọng số 0%|Chưa có điểm|null
+!Bảng 4.2. Ba ca kiểm thử hàm tính điểm dùng cho phân bố điểm
+Hai dòng cuối cho thấy sự khác biệt giữa điểm 0 và giá trị chưa xác định. Nếu thay null bằng 0, biểu đồ sẽ đưa cả sinh viên chưa có điểm vào nhóm điểm thấp nhất, làm thay đổi cách giảng viên đánh giá tình hình lớp.
+@
+#Đánh giá chatbot theo tài liệu
+##4.3. Dữ liệu và cách đo
+Phần này phân tích lại hồ sơ thử nghiệm ngày 09/12/2026 của dự án [7]. Bộ tài liệu gồm 8 tệp PDF, 246 trang và 81 đoạn văn bản. Đợt kiểm tra ban đầu sử dụng ba câu hỏi để xem hệ thống có tìm thấy bằng chứng cần thiết và có biết từ chối khi tài liệu thiếu thông tin hay không.
+Gọi E là tập đoạn bằng chứng được xác định trước và T là tập đoạn hệ thống trả về trong sáu vị trí đầu. Khi E và T khác rỗng, Recall@6 bằng |E ∩ T|/|E|, cho biết tỷ lệ bằng chứng tìm được. Precision@6 bằng |E ∩ T|/|T|, cho biết tỷ lệ đoạn trả về khớp với bằng chứng chuẩn.
+|Mã câu hỏi|Bằng chứng tìm thấy|Recall@6|Precision@6
+|PILOT-001|1 trong 1|1,000|0,167
+|PILOT-016|2 trong 3|0,667|0,333
+|PILOT-020|Không có đoạn chuẩn|Không áp dụng|Không áp dụng
+!Bảng 4.3. Kết quả truy xuất trong đợt kiểm tra ban đầu [7]
+##4.4. Phân tích kết quả
+Với PILOT-001, đoạn chứa định nghĩa marketing theo nghĩa rộng đứng đầu danh sách. Năm đoạn còn lại không thuộc tập bằng chứng chuẩn nên độ chính xác chỉ đạt 1/6, mặc dù hệ thống đã tìm đủ nội dung được đánh dấu.
+Với PILOT-016, hệ thống bỏ sót một trong ba đoạn. Hồ sơ không lưu đầy đủ các ứng viên ngoài sáu vị trí đầu, vì vậy chưa thể kết luận đoạn bị thiếu nằm dưới ngưỡng tương đồng hay chỉ xếp sau vị trí thứ sáu. Lần thử tiếp theo cần lưu thứ hạng và điểm tương đồng của đoạn này.
+PILOT-020 kiểm tra hành vi từ chối. Báo cáo gốc đánh giá sơ bộ rằng chatbot đã từ chối phù hợp. Việc chấm chất lượng câu trả lời của cả đợt vẫn chờ người đánh giá xác nhận.
+@
+#Thực nghiệm phát hiện trùng lịch
+##4.5. Kiểm tra các trường hợp biên
+Ngày 17/12/2026, sáu cặp lịch giả định được đưa trực tiếp vào hàm hasClassScheduleConflict [8]. Lớp A luôn học vào thứ Hai từ 09 giờ đến 10 giờ tại phòng A1, do giảng viên An phụ trách. Lớp B luôn kết thúc lúc 11 giờ. Mỗi dòng trong Bảng 4.4 thay đổi một số thuộc tính của lớp B để kiểm tra điều kiện đã nêu ở mục 2.6.
+|Ngày và giờ bắt đầu|Phòng và giảng viên|Dự kiến|Hàm trả về
+|Thứ Hai, 09:30|A1, Lan|Trùng|Trùng
+|Thứ Hai, 10:00|A1, Lan|Không trùng|Không trùng
+|Thứ Hai, 09:30|B2, An|Trùng|Trùng
+|Thứ Ba, 09:30|A1, An|Không trùng|Không trùng
+|Thứ Hai, 09:30|B2, Lan|Không trùng|Không trùng
+|Thứ Hai, 09:59|“ a1 ”, Lan|Trùng|Trùng
+!Bảng 4.4. Kết quả sáu phép thử bổ sung về lịch học
+Cả sáu kết quả đều khớp với dự kiến. Dòng thứ hai và dòng cuối cho thấy ranh giới giữa hai trường hợp. Nếu lớp B vào phòng đúng lúc lớp A kết thúc, hàm cho phép xếp lịch. Nếu lớp B vào sớm một phút, hàm phát hiện trùng phòng ngay cả khi mã phòng được viết thường và có khoảng trắng ở hai đầu.
+Dòng thứ ba cho thấy chuyển lớp B sang phòng khác vẫn để lại xung đột nếu giảng viên An phải dạy cả hai lớp. Để xử lý trường hợp này, người xếp lịch cần thay đổi khung giờ hoặc phân công giảng viên khác.
+Sáu phép thử này được chạy riêng ngoài bộ 125 ca ở mục 4.1. Chúng chỉ kiểm tra hàm so sánh lịch, chưa kiểm tra việc hiển thị cảnh báo hoặc lưu thay đổi trên giao diện.
+@
+#Kết luận và hướng phát triển
+##4.6. Kết quả đạt được
+Smart Classroom liên kết hoạt động đăng ký, điểm danh, nộp bài và tính điểm theo từng lớp học phần. Một kết quả có thể kiểm tra trực tiếp là cách hệ thống phân biệt sinh viên chưa có điểm với sinh viên nhận điểm 0 do điều kiện chuyên cần. Sự phân biệt này ảnh hưởng tới cả bảng điểm cá nhân và biểu đồ phân bố điểm của lớp.
+Chức năng cảnh báo tổng hợp các chỉ số hiện có và đưa ra lý do để giảng viên xem xét. Với chatbot, kết quả truy xuất cho thấy ngay cả khi đoạn đầu tiên phù hợp, câu trả lời vẫn có nguy cơ thiếu ý nếu nội dung cần thiết nằm rải rác ở nhiều đoạn.
+##4.7. Giới hạn của thực nghiệm
+Bộ kiểm thử tự động đạt 125/125 ca trong lần chạy đã ghi nhận. Phạm vi này chưa bao quát toàn bộ thao tác trên trình duyệt, tải đồng thời khi mở phiên QR hoặc tác động của cảnh báo đến kết quả học tập trong một học kỳ.
+Hồ sơ chatbot ghi nhận 20 lượt gọi dịch vụ thành công trong đợt kiểm tra ban đầu, bao gồm cả lượt tạo vectơ và sinh văn bản. Đợt đánh giá mở rộng mới lập kế hoạch cho 160 lượt đánh giá và chưa gọi dịch vụ [7]. Do đó, chưa thể suy ra tỷ lệ trả lời đúng trên toàn bộ bộ câu hỏi.
+##4.8. Hướng phát triển
+Ưu tiên đầu tiên là kiểm thử một quy trình trọn vẹn với tài khoản giảng viên và sinh viên. Sau khi mở phiên, cần mô phỏng gửi lại yêu cầu do mất kết nối, kiểm tra số bản ghi và đối chiếu tỷ lệ chuyên cần trước và sau khi giảng viên điều chỉnh.
+Tiếp theo, có thể chạy lại cùng bộ câu hỏi ở các mức giới hạn 3, 6 và 10 đoạn, giữ nguyên dữ liệu và ngưỡng tương đồng. Mỗi cấu hình cần được so sánh về số bằng chứng tìm thấy, độ đầy đủ của câu trả lời và thời gian phản hồi. Câu hỏi thiếu căn cứ cần được chấm riêng theo khả năng từ chối.
+@
+#Tài liệu tham khảo
+##Tài liệu và mã nguồn dự án
+[1] Smart Classroom System. README.md. Tài liệu tổng quan chức năng, quy tắc tổng hợp điểm, lịch học và gợi ý học phần theo chương trình đào tạo.
+[2] Smart Classroom System. server.ts. Mã nguồn máy chủ Express, xử lý dữ liệu lớp học, quản lý phiên điểm danh, kiểm tra quyền và ghi nhận kết quả.
+[3] Smart Classroom System. src/utils/gradeCalculations.ts và src/server/aiGradeSync.ts. Các hàm xử lý điểm và đồng bộ kết quả chấm.
+[4] Smart Classroom System. src/utils/learningRisk.ts. Hàm calculateStudentRisk, cách chuẩn hóa chỉ số, tính trọng số và phân loại rủi ro học tập.
+[5] Smart Classroom System. src/server/semanticReferenceSearch.ts và src/server/ragChat.ts. Xử lý tài liệu, tìm kiếm theo ngữ nghĩa và hỏi đáp theo ngữ cảnh.
+##Hồ sơ kiểm thử và thực nghiệm
+[6] Smart Classroom System. package.json và thư mục tests/. Danh sách bộ kiểm thử tự động, bao gồm ba ca đối chiếu tại tests/gradeCalculations.test.ts. Kết quả chạy cục bộ ngày 17/12/2026.
+[7] Smart Classroom System. Giai đoạn 2L — Pilot Benchmark Baseline V0. Báo cáo nội bộ ngày 09/12/2026, tệp docs/chatbot-pilot-v0-report.md. Dữ liệu thử nghiệm, chỉ số truy xuất và phân tích từng câu hỏi.
+[8] Smart Classroom System. src/utils/scheduleConflictDetector.ts. Chuẩn hóa thời gian và so sánh lịch theo phòng, giảng viên và ngày học. Sáu tình huống bổ sung được trình bày tại Bảng 4.4.
+[9] Smart Classroom System. src/server/aiQuiz.ts, src/utils/quizAnswers.ts và tests/aiQuiz.test.ts. Cấu trúc câu hỏi, xử lý dữ liệu phản hồi và kiểm tra đáp án.
+[10] Google. Gemini API and Embeddings documentation. https://ai.google.dev/gemini-api/docs. Truy cập phục vụ mô tả mô hình sinh, embedding và giới hạn dịch vụ.
+[11] N. Reimers and I. Gurevych. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. Proceedings of EMNLP-IJCNLP, 2019, pp. 3982–3992.
+[12] Y. Gao et al. Retrieval-Augmented Generation for Large Language Models: A Survey. arXiv:2312.10997, 2023.

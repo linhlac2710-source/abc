@@ -1,0 +1,21 @@
+[
+  {
+    "name": "supported answer",
+    "answer": "Hàm số bậc nhất có dạng y = ax + b với a khác 0.",
+    "evidence": ["Hàm số bậc nhất có dạng y = ax + b, với a khác 0."],
+    "expectedCorrectness": 1,
+    "expectedUnsupported": false
+  },
+  {
+    "name": "hallucinated answer",
+    "answer": "Hàm số luôn có hai cực trị.",
+    "evidence": ["Hàm số bậc nhất có dạng y = ax + b, với a khác 0."],
+    "expectedUnsupported": true
+  },
+  {
+    "name": "out-of-scope refusal",
+    "answer": "Tài liệu hiện tại chưa cung cấp thông tin phù hợp để trả lời câu hỏi này.",
+    "evidence": [],
+    "expectedAbstention": true
+  }
+]

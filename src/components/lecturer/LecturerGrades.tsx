@@ -25,7 +25,8 @@ import {
   calculateOverallScore,
   getLetterGrade,
   getGradePoints,
-  getGradeStatus
+  getGradeStatus,
+  isAttendanceBelowMinimum,
 } from '../../utils/gradeCalculations';
 
 interface LecturerGradesProps {
@@ -198,20 +199,45 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
       }, new Map<string, AttendanceSession>())
       .values()
     );
+    const recordedSessions = uniqueSessions.filter(
+      (session) =>
+        session.status === 'closed' ||
+        session.records.some((record) => codes.has(String(record.studentId).trim().toLowerCase()))
+    );
     let present = 0;
     let late = 0;
-    const total = uniqueSessions.length;
-    uniqueSessions.forEach((session) => {
+    const total = recordedSessions.length;
+    recordedSessions.forEach((session) => {
       const record = session.records.find((item) =>
         codes.has(String(item.studentId).trim().toLowerCase())
       );
       if (record) {
         if (record.status === 'present') present += 1;
         if (record.status === 'late') late += 1;
+        if (record.status === 'excused') present += 1;
       }
     });
     const absenceCount = Math.max(total - present - late, 0);
-    const attendanceRate = total ? ((present + late / 2) / total) * 100 : 0;
+    const attendanceRate = total ? ((present + late) / total) * 100 : 0;
+    if (!total) {
+      const backendStats = student?.attendance_stats || student?.attendanceStats;
+      const backendTotal = Number(backendStats?.total || 0);
+      if (backendTotal > 0) {
+        const backendPresent = Number(backendStats.present || 0);
+        const backendLate = Number(backendStats.late || 0);
+        const backendAbsent = Number(backendStats.absent ?? Math.max(backendTotal - backendPresent - backendLate, 0));
+        return {
+          total: backendTotal,
+          present: backendPresent,
+          late: backendLate,
+          absenceCount: backendAbsent,
+          absenceRate: backendAbsent / backendTotal,
+          attendanceRate: Number.isFinite(Number(backendStats.attendanceRate))
+            ? Number(backendStats.attendanceRate)
+            : ((backendPresent + backendLate) / backendTotal) * 100,
+        };
+      }
+    }
     return {
       total,
       present,
@@ -261,6 +287,10 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
       const mid = Number.isFinite(rawMidterm) ? Math.max(0, Math.min(100, rawMidterm)) : 0;
       const fin = rawFinal !== null && Number.isFinite(rawFinal) ? Math.max(0, Math.min(100, rawFinal)) : null;
 
+      const attendanceBelowMinimum = isAttendanceBelowMinimum(
+        attendanceStats.present + attendanceStats.late,
+        attendanceStats.total
+      );
       const calculated = calculateOverallScore(
         {
           attendance: att,
@@ -272,9 +302,16 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
         currentWeights
       );
 
-      const letterGrade = getLetterGrade(calculated.overallScore / 10);
+      const overallScore = attendanceBelowMinimum ? 0 : calculated.overallScore;
+      const letterGrade = getLetterGrade(overallScore / 10);
       const gradePoints = getGradePoints(letterGrade);
-      const statusInfo = getGradeStatus(calculated.overallScore, fin !== null);
+      const statusInfo = attendanceBelowMinimum
+        ? {
+            status: 'warning' as const,
+            label: 'Tỷ lệ tham gia dưới 80%: 0/10 (F)',
+            description: 'Điểm tổng kết tự động là 0/10 và điểm chữ F.',
+          }
+        : getGradeStatus(overallScore, fin !== null);
 
       return {
         ...student,
@@ -283,7 +320,7 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
         calculatedQuiz: qz,
         calculatedMidterm: mid,
         calculatedFinal: fin,
-        calculatedOverall: calculated.overallScore,
+        calculatedOverall: overallScore,
         calculatedIsProjected: calculated.isProjected,
         calculatedLetter: letterGrade,
         calculatedPoints: gradePoints,
@@ -292,7 +329,7 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
         calculatedStatusDesc: statusInfo.description,
       };
     });
-  }, [roster, currentWeights, attendanceSessions, activeGradeClassId]);
+  }, [roster, currentWeights, attendanceSessions, activeGradeClassId, classResults]);
 
   // Filtered roster
   const filteredRoster = useMemo(() => {
@@ -405,14 +442,23 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
       currentWeights
     );
 
+    const editedStudent = computedStudents.find(
+      (student) => student.id === studentId || student.studentId === studentId
+    );
+    const attendanceStats = editedStudent ? getAttendanceStats(editedStudent) : null;
+    const attendanceFailed = attendanceStats
+      ? isAttendanceBelowMinimum(attendanceStats.present + attendanceStats.late, attendanceStats.total)
+      : false;
+    const finalScore = attendanceFailed ? 0 : recalculated.overallScore;
+
     if (onUpdateStudentScores) {
       onUpdateStudentScores(studentId, scores);
     } else if (onUpdateScore) {
-      onUpdateScore(studentId, recalculated.overallScore);
+      onUpdateScore(studentId, finalScore);
     }
 
     setInlineEditStudentId(null);
-    showToast(`Updated grades for student. Overall calculated: ${recalculated.overallScore}%`);
+    showToast(`Updated grades for student. Overall calculated: ${finalScore}%${attendanceFailed ? ' (F: attendance below 80%)' : ''}`);
   };
 
   // Open Full Evaluation Modal
@@ -455,14 +501,21 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
       currentWeights
     );
 
+    const attendanceStats = getAttendanceStats(evaluatingStudent);
+    const attendanceFailed = isAttendanceBelowMinimum(
+      attendanceStats.present + attendanceStats.late,
+      attendanceStats.total
+    );
+    const finalScore = attendanceFailed ? 0 : recalculated.overallScore;
+
     if (onUpdateStudentScores) {
       onUpdateStudentScores(evaluatingStudent.id, scores, modalFeedback);
     } else if (onUpdateScore) {
-      onUpdateScore(evaluatingStudent.id, recalculated.overallScore);
+      onUpdateScore(evaluatingStudent.id, finalScore);
     }
 
     setEvaluatingStudent(null);
-    showToast(`Saved assessment for ${evaluatingStudent.name}. Final: ${recalculated.overallScore}% (${getLetterGrade(recalculated.overallScore)})`);
+    showToast(`Saved assessment for ${evaluatingStudent.name}. Final: ${finalScore}% (${getLetterGrade(finalScore)})`);
   };
 
   // Auto-Pull from attendance records & assignments
@@ -556,7 +609,7 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
 
   // Preview live overall in modal
   const liveModalOverall = useMemo(() => {
-    return calculateOverallScore(
+    const calculated = calculateOverallScore(
       {
         attendance: modalScores.attendance,
         assignment: modalScores.assignment,
@@ -566,7 +619,12 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
       },
       currentWeights
     );
-  }, [modalScores, currentWeights]);
+    if (!evaluatingStudent) return calculated;
+    const attendance = getAttendanceStats(evaluatingStudent);
+    return isAttendanceBelowMinimum(attendance.present + attendance.late, attendance.total)
+      ? { ...calculated, overallScore: 0 }
+      : calculated;
+  }, [modalScores, currentWeights, evaluatingStudent, attendanceSessions, activeGradeClassId]);
 
   return (
     <div className="space-y-6">
@@ -574,40 +632,11 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h3 className="font-bold">Nhập điểm theo lớp và sinh viên</h3>
-            <p className="mt-1 text-xs text-slate-500">Assignment 10% · Midterm 30% · Final Exam 60%. Không cộng điểm danh; vắng quá 20% sẽ bị 0 toàn bộ điểm thành phần.</p>
+            <p className="mt-1 text-xs text-slate-500">Assignment 10% · Midterm 30% · Final Exam 60%. Điểm danh không cộng vào trọng số; nếu tham gia dưới 80% số buổi, điểm tổng kết tự động là 0/10 (F).</p>
           </div>
           {gradesLoading && <span className="text-xs text-slate-500">Loading...</span>}
         </div>
         {gradesError && <p className="mt-2 rounded-xl bg-rose-50 p-3 text-xs text-rose-700">{gradesError}</p>}
-        <div className="mt-4 rounded-xl border border-indigo-100 bg-indigo-50/60 p-3">
-          <p className="mb-2 text-xs font-semibold text-slate-600">Trang điểm theo lớp</p>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {courses.map((course) => {
-              const classId = Number(course.id);
-              const isActive = classId === activeGradeClassId;
-              return (
-                <button
-                  key={course.id}
-                  type="button"
-                  onClick={() => onGradeClassChange?.(classId)}
-                  className={`min-h-24 rounded-2xl border px-4 py-3 text-left text-xs transition-colors ${
-                    isActive
-                      ? 'border-indigo-600 bg-indigo-600 text-white shadow-sm'
-                      : 'border-slate-200 bg-white text-slate-700 hover:border-indigo-300 hover:bg-indigo-50'
-                  }`}
-                >
-                  <span className="mb-2 block text-lg font-bold">{course.code || course.class_code}</span>
-                  <span className={`block text-[10px] ${isActive ? 'text-indigo-100' : 'text-slate-500'}`}>
-                    {course.title || course.class_name}
-                  </span>
-                  <span className={`mt-2 block text-[10px] ${isActive ? 'text-indigo-100' : 'text-slate-400'}`}>
-                    Bấm để xem danh sách sinh viên
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
         {false && <form className="mt-3 grid gap-2 sm:grid-cols-[1.1fr_1.1fr_1fr_1fr_1fr_auto]" onSubmit={async (event) => {
           event.preventDefault();
           if (!selectedGradeStudent || !onSaveGrades) return;
@@ -654,8 +683,8 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
             <span className="block font-semibold text-slate-600">Điểm danh (không tính điểm)</span>
             {selectedGradeStudent && (() => {
               const attendance = getAttendanceStats(selectedGradeStudent!);
-              const exceeded = attendance.total > 0 && attendance.absenceRate > 0.2;
-              return <><strong className={exceeded ? 'text-rose-600' : 'text-emerald-600'}>{Math.round(attendance.attendanceRate)}% đi học</strong><span className="block text-[10px] text-slate-500">{attendance.total} buổi · Vắng {Math.round(attendance.absenceRate * 100)}%{exceeded ? ' · Các điểm sẽ = 0' : ''}</span></>;
+              const exceeded = isAttendanceBelowMinimum(attendance.present + attendance.late, attendance.total);
+              return <><strong className={exceeded ? 'text-rose-600' : 'text-emerald-600'}>{Math.round(attendance.attendanceRate)}% tham gia</strong><span className="block text-[10px] text-slate-500">{attendance.total} buổi · Vắng {Math.round(attendance.absenceRate * 100)}%{exceeded ? ' · Điểm tổng kết 0/10 (F)' : ''}</span></>;
             })()}
           </div>
           <button disabled={!selectedGradeStudent || !onSaveGrades} className="rounded-xl bg-indigo-600 px-3 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:opacity-50">Lưu tất cả</button>
@@ -693,11 +722,12 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
                 {classResults.map((student) => {
                   const draft = studentDrafts[student.student_id] || { assignment: '0', midterm: '0', finalExam: '0' };
                   const attendance = getAttendanceStats(student);
-                  const attendanceExceeded = attendance.total > 0 && attendance.absenceRate > 0.2;
+                  const attendanceExceeded = isAttendanceBelowMinimum(attendance.present + attendance.late, attendance.total);
                   const assignmentScore = Number(draft.assignment || 0);
                   const midtermScore = Number(draft.midterm || 0);
                   const finalScore = Number(draft.finalExam || 0);
-                  const overallScore = Math.round(((assignmentScore * 10 + midtermScore * 30 + finalScore * 60) / 100) * 100) / 100;
+                  const weightedScore = Math.round(((assignmentScore * 10 + midtermScore * 30 + finalScore * 60) / 100) * 100) / 100;
+                  const overallScore = attendanceExceeded ? 0 : weightedScore;
                   const letterGrade = getLetterGrade(overallScore);
                   const isEditing = editingStudents[student.student_id] === true;
                   const updateDraft = (key: 'assignment' | 'midterm' | 'finalExam', value: string) => {
@@ -727,7 +757,7 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
                       <td className={`px-3 py-3 font-semibold ${attendanceExceeded ? 'text-rose-600' : 'text-emerald-600'}`}>
                         {Math.round(attendance.attendanceRate)}% đi học
                         <span className="block text-[10px]">Vắng {Math.round(attendance.absenceRate * 100)}%</span>
-                        {attendanceExceeded && <span className="block text-[10px]">Kiểm tra điều kiện dự thi</span>}
+                        {attendanceExceeded && <span className="block text-[10px]">Điểm môn tự động 0/10 (F)</span>}
                       </td>
                       <td className="px-3 py-3 font-bold text-slate-800">{overallScore.toFixed(2)}/10</td>
                       <td className="px-3 py-3 font-bold text-indigo-600">{letterGrade}</td>
@@ -1059,9 +1089,14 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
             <tbody className="divide-y divide-slate-100">
               {filteredRoster.map((student) => {
                 const isInlineEditing = inlineEditStudentId === student.id;
+                const attendance = getAttendanceStats(student);
+                const attendanceFailed = isAttendanceBelowMinimum(
+                  attendance.present + attendance.late,
+                  attendance.total
+                );
 
                 // If inline editing, calculate live overall preview
-                const previewOverall = isInlineEditing
+                const calculatedPreview = isInlineEditing
                   ? calculateOverallScore(
                       {
                         attendance: inlineScores.attendance,
@@ -1073,6 +1108,7 @@ export const LecturerGrades: React.FC<LecturerGradesProps> = ({
                       currentWeights
                     ).overallScore
                   : student.calculatedOverall;
+                const previewOverall = attendanceFailed ? 0 : calculatedPreview;
 
                 const previewLetter = isInlineEditing ? getLetterGrade(previewOverall / 10) : student.calculatedLetter;
 

@@ -18,7 +18,7 @@ interface AdminDashboardProps {
   onAddUser: (newUser: UserProfile, learningPathCsv?: string) => void | Promise<void>;
   onUploadStudentCurriculum: (studentId: string, csv: string) => Promise<void>;
   onUpdateUser?: (updatedUser: UserProfile) => void;
-  onDeleteUser?: (userId: string) => void;
+  onDeleteUser?: (userId: string) => void | Promise<void>;
   onToggleUserStatus: (userId: string) => void;
   onCreateCourse: (newCourse: Course) => Promise<void>;
   onDeleteCourse: (courseId: string) => Promise<void>;

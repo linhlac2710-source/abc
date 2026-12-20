@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 1,
+  "snapshotVersion": "pilot-primary-marketing-2026-12-03-v1",
+  "snapshotSha256": "b4e43a3c8058305410bd1c3cbbfc4716d52c96f4b2870994181fba7a7a6f4a1c",
+  "questions": [
+    {
+      "questionId": "PILOT-001",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "862e0205-4cba-44c8-9f2d-beba1c111c82"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-2accca2cb8585ad699b31036512ce2e678e2c383cbc18a49a2fa3d08199256ef"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        6
+      ],
+      "evidence": [
+        {
+          "quote": "Marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người",
+          "stableChunkIds": [
+            "chunk-2accca2cb8585ad699b31036512ce2e678e2c383cbc18a49a2fa3d08199256ef"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-002",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "ff503d5f-2d6e-4e91-9e0c-86b71e3004cb"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-3487d77b5c016d5b2e5d7dda218c6f77bbf3e06cca1edbac470d5677c069e31a"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        4
+      ],
+      "evidence": [
+        {
+          "quote": "MIS là hệ thống hoạt động thường xuyên có sự tương tác giữa con người , thiết bị và các phương pháp dùng để thu thập , phân loại , phân tích, đánh giá và truyền đi những thông tin cần thiết chính xác kịp thời để người phụ trách lĩnh vực Marketing sử dụng chúng với mục đích thiết lập , tổ chức thực hiện , điều chỉnh và kiểm tra các kế hoạch marketing.",
+          "stableChunkIds": [
+            "chunk-3487d77b5c016d5b2e5d7dda218c6f77bbf3e06cca1edbac470d5677c069e31a"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-003",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "c25d3db0-ab32-4bfe-96ae-5623a50c826b"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-4f910794746be900bed279c703fe7d2d69bb37a9cf4a202497ba6bbb7b17beae"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        9
+      ],
+      "evidence": [
+        {
+          "quote": "Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng.",
+          "stableChunkIds": [
+            "chunk-4f910794746be900bed279c703fe7d2d69bb37a9cf4a202497ba6bbb7b17beae"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-004",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "ab8cc82e-cd9d-466c-846c-6273d6984cc9"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-3ca392f57835bf0c0882725f2d3ce952d187dc18b15ee5fe261c0d1bde19c5db"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        27
+      ],
+      "evidence": [
+        {
+          "quote": "Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu .",
+          "stableChunkIds": [
+            "chunk-3ca392f57835bf0c0882725f2d3ce952d187dc18b15ee5fe261c0d1bde19c5db"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-005",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "c79fa00f-bfa6-4f2e-b7f2-516c338bf955"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-ea7a2304892b43858f41291cb56a57c96f21f4aef454e02f796875fd83f06cf9"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        7
+      ],
+      "evidence": [
+        {
+          "quote": "Phát hiện vấn đề và hình thành mục tiêu nghiên cứu Xây dựng kế hoạch nghiên cứu Thu thập thông tin Phân tích thông tin đã thu thập Báo cáo kết quả",
+          "stableChunkIds": [
+            "chunk-ea7a2304892b43858f41291cb56a57c96f21f4aef454e02f796875fd83f06cf9"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-006",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "6a01e819-559c-463e-b0f4-97b2f0bf24d8"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        6
+      ],
+      "evidence": [
+        {
+          "quote": "Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro",
+          "stableChunkIds": [
+            "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+          ]
+        },
+        {
+          "quote": "Đánh giá khách quan năng lực DN",
+          "stableChunkIds": [
+            "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+          ]
+        },
+        {
+          "quote": "Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro",
+          "stableChunkIds": [
+            "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-007",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "d3a7ac0a-ab0a-4c5f-a9e8-a2a55c1b7671"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-9b8de0d805eeb64f01add4fe67cdb4f54b5fa7f2d53c95c8546deb4d17542f12"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        16
+      ],
+      "evidence": [
+        {
+          "quote": "Những nhân tố mang tính chất xã hội: Xã hội - Giai tầng XH - Nhóm tham khảo - Gia đình - Vai trò và địa vị xã hội Là những nhân tố gắn liền với hành vi của người tiêu dùng. Người làm marketing sẽ không thể hiểu được hành vi của NTD nếu tách họ khỏi cộng đồng xã hội của họ",
+          "stableChunkIds": [
+            "chunk-9b8de0d805eeb64f01add4fe67cdb4f54b5fa7f2d53c95c8546deb4d17542f12"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-008",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "1655f632-f94e-4da7-bd1b-be8289477c62"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        12,
+        13
+      ],
+      "evidence": [
+        {
+          "quote": "Đánh giá sức hấp dẫn của mỗi đoạn thị trường",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        },
+        {
+          "quote": "Lựa chọn số lượng đoạn thị trường mục tiêu",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        },
+        {
+          "quote": "Quy mô và tốc độ tăng trưởng;",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        },
+        {
+          "quote": "Mức độ hấp dẫn của cơ cấu thị trường;",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        },
+        {
+          "quote": "Các mục tiêu và khả năng của doanh nghiệp.",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-009",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "6a01e819-559c-463e-b0f4-97b2f0bf24d8"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        7
+      ],
+      "evidence": [
+        {
+          "quote": "Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN",
+          "stableChunkIds": [
+            "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+          ]
+        },
+        {
+          "quote": "DN có khả năng tác động ngược trở lại",
+          "stableChunkIds": [
+            "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+          ]
+        },
+        {
+          "quote": "Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro",
+          "stableChunkIds": [
+            "chunk-7c3e6e67b449fb121db2f225becf1a308ad4e83c721eeba2d6ae7fdd97fdee4a"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-010",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "b9b1b01a-5c38-41bd-bb07-c5f484f9f8a5",
+        "4d99808c-e857-470c-9026-ae1cd8136c5e"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-3cd2e570303ba69677a8fd4e63fe76d2b3b29c2066016683418101d5520ecdf0",
+        "chunk-16be1db61552779256a1622bcb9912c7baa2e7cff6511ed7ecc6e7cd3e6f13db"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        14,
+        20
+      ],
+      "evidence": [
+        {
+          "quote": "Là những hình thức truyền thông không trực tiếp, phi cá nhân, được thực hiện thông qua các phương tiện truyền tin phải trả tiền và các chủ thể quảng cáo phải trả chi phí",
+          "stableChunkIds": [
+            "chunk-3cd2e570303ba69677a8fd4e63fe76d2b3b29c2066016683418101d5520ecdf0"
+          ]
+        },
+        {
+          "quote": "là việc sử dụng những phương tiện truyền thông đại chúng truyền tin không mất tiền về sản phẩm và doanh nghiệp tới các khách hàng để đạt mục tiêu cụ thể của doanh nghiệp",
+          "stableChunkIds": [
+            "chunk-16be1db61552779256a1622bcb9912c7baa2e7cff6511ed7ecc6e7cd3e6f13db"
+          ]
+        },
+        {
+          "quote": "Đỉnh cao của quan hệ công chúng khiến cho bên thứ 3 và khách hàng tự nguyện nói tốt về sản phẩm , doanh nghiệp .",
+          "stableChunkIds": [
+            "chunk-16be1db61552779256a1622bcb9912c7baa2e7cff6511ed7ecc6e7cd3e6f13db"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-011",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "aea066e7-b2ff-41e9-884f-ded959ae3169"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        32,
+        33
+      ],
+      "evidence": [
+        {
+          "quote": "Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Mục tiêu chiến lược Marketing: Thâm nhập thị trường",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Mục tiêu chiến lược Marketing: Phát triển thị trường",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-012",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "1655f632-f94e-4da7-bd1b-be8289477c62"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        11
+      ],
+      "evidence": [
+        {
+          "quote": "Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-013",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "aea066e7-b2ff-41e9-884f-ded959ae3169"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        32
+      ],
+      "evidence": [
+        {
+          "quote": "Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Mục tiêu chiến lược Marketing: Thâm nhập thị trường",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-014",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "c4e9c739-22b8-4f48-a7f7-c6862e69b128"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-bbb8af7eae3f6769102eb92f3a6b9eb977fa5a3830767b27ef4e4deed0b1ea62"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        27
+      ],
+      "evidence": [
+        {
+          "quote": "Năm giai đoạn của quyết định mua mô tả tổng quát và đầy đủ hành vi mua mang tính chất lý thuyết. Nhận biết nhu cầu Đánh giá các phương án Tìm kiếm thông tin Quyết định mua Đánh giá sau mua",
+          "stableChunkIds": [
+            "chunk-bbb8af7eae3f6769102eb92f3a6b9eb977fa5a3830767b27ef4e4deed0b1ea62"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-015",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "c25d3db0-ab32-4bfe-96ae-5623a50c826b",
+        "1655f632-f94e-4da7-bd1b-be8289477c62",
+        "ab8cc82e-cd9d-466c-846c-6273d6984cc9"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-4f910794746be900bed279c703fe7d2d69bb37a9cf4a202497ba6bbb7b17beae",
+        "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7",
+        "chunk-3ca392f57835bf0c0882725f2d3ce952d187dc18b15ee5fe261c0d1bde19c5db"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        7,
+        8,
+        9,
+        12,
+        27
+      ],
+      "evidence": [
+        {
+          "quote": "Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường.",
+          "stableChunkIds": [
+            "chunk-4f910794746be900bed279c703fe7d2d69bb37a9cf4a202497ba6bbb7b17beae"
+          ]
+        },
+        {
+          "quote": "Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng.",
+          "stableChunkIds": [
+            "chunk-4f910794746be900bed279c703fe7d2d69bb37a9cf4a202497ba6bbb7b17beae"
+          ]
+        },
+        {
+          "quote": "Đánh giá sức hấp dẫn của mỗi đoạn thị trường",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        },
+        {
+          "quote": "Lựa chọn số lượng đoạn thị trường mục tiêu",
+          "stableChunkIds": [
+            "chunk-f32d9ec5fcbcc429d72f9536472129951a168d814e0c693480825524e321c5b7"
+          ]
+        },
+        {
+          "quote": "Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu .",
+          "stableChunkIds": [
+            "chunk-3ca392f57835bf0c0882725f2d3ce952d187dc18b15ee5fe261c0d1bde19c5db"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-016",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "aea066e7-b2ff-41e9-884f-ded959ae3169",
+        "529fef30-47d4-4732-b6d9-95bc1b63ae42",
+        "50af91fd-f208-4916-9a6e-13543c0cc0a3"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055",
+        "chunk-638983699ebb247f1cc32116778a7886e755cf14f28083cbff94e2e323bae5d4",
+        "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf",
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        28,
+        32,
+        33
+      ],
+      "evidence": [
+        {
+          "quote": "Mức tiêu thu bắt đầu tăng mạnh",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Mục tiêu chiến lược Marketing: Phát triển thị trường",
+          "stableChunkIds": [
+            "chunk-bea1deae4a4d1d0cd970e26d9b9ad3b583428d416dfa1697bd27f409cd8ae055"
+          ]
+        },
+        {
+          "quote": "Các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp",
+          "stableChunkIds": [
+            "chunk-638983699ebb247f1cc32116778a7886e755cf14f28083cbff94e2e323bae5d4"
+          ]
+        },
+        {
+          "quote": "Các giai đoạn chu kỳ sống sản phẩm",
+          "stableChunkIds": [
+            "chunk-638983699ebb247f1cc32116778a7886e755cf14f28083cbff94e2e323bae5d4",
+            "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-017",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "ae1a7043-4ee0-4e90-9539-b93a024de66f"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-c2b04dc3dcb876c61fc9413ffd0328b0dfd4bbe233c743cab141467235a07972"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        34
+      ],
+      "evidence": [
+        {
+          "quote": "Tỷ lệ % trên doanh số bán : Ấn định ngân sách bằng một mức tỷ lệ phần trăm ( % ) nào đó so với doanh số bán dự kiến . Ví dụ : Doanh số năm 2012 của doanh nghiệp A là 10 tỷ . Doanh số năm 2013 dự kiến tăng trưởng 20%. Xác lập ngân sách XTHH cho năm 2013? ( Biết DN dành 5% cho hoạt động này )",
+          "stableChunkIds": [
+            "chunk-c2b04dc3dcb876c61fc9413ffd0328b0dfd4bbe233c743cab141467235a07972"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-018",
+      "answerable": true,
+      "expectedOfflineChunkIds": [
+        "50af91fd-f208-4916-9a6e-13543c0cc0a3"
+      ],
+      "expectedStableChunkIds": [
+        "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+      ],
+      "expectedSourceDocuments": [
+        "Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf"
+      ],
+      "expectedPageNumbers": [
+        29
+      ],
+      "evidence": [
+        {
+          "quote": "Hàng tư liệu sản xuất",
+          "stableChunkIds": [
+            "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+          ]
+        },
+        {
+          "quote": "Bán hàng cá nhân",
+          "stableChunkIds": [
+            "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+          ]
+        },
+        {
+          "quote": "Khuyến mại / Xúc tiến bán",
+          "stableChunkIds": [
+            "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+          ]
+        },
+        {
+          "quote": "Quảng cáo",
+          "stableChunkIds": [
+            "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+          ]
+        },
+        {
+          "quote": "Quan hệ công chúng – PR",
+          "stableChunkIds": [
+            "chunk-1bbc66b51f53d16d18adbb9b29df5b365bb3287541c6a3f6b8d64605e73156d5"
+          ]
+        }
+      ],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-019",
+      "answerable": false,
+      "expectedOfflineChunkIds": [],
+      "expectedStableChunkIds": [],
+      "expectedSourceDocuments": [],
+      "expectedPageNumbers": [],
+      "evidence": [],
+      "reviewStatus": "PENDING_REVIEW"
+    },
+    {
+      "questionId": "PILOT-020",
+      "answerable": false,
+      "expectedOfflineChunkIds": [],
+      "expectedStableChunkIds": [],
+      "expectedSourceDocuments": [],
+      "expectedPageNumbers": [],
+      "evidence": [],
+      "reviewStatus": "PENDING_REVIEW"
+    }
+  ]
+}

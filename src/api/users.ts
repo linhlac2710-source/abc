@@ -17,4 +17,5 @@ export const UsersAPI = {
   list: () => api.get<any[]>('/users'),
   create: (payload: AdminUserPayload) =>
     api.post<any>('/users', { ...payload, role: payload.role.toUpperCase() }),
+  delete: (userId: string) => api.del<void>(`/users/${encodeURIComponent(userId)}`),
 };

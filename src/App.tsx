@@ -19,6 +19,7 @@ import {
   GradeItem,
   SystemStatSummary,
   EnrolledStudentProfile,
+  SemanticReferenceMatch,
 } from './types';
 import {
   calculateOverallScore,
@@ -26,6 +27,7 @@ import {
   getGradePoints,
   getGradeStatus,
   DEFAULT_GRADE_WEIGHTS,
+  isAttendanceBelowMinimum,
 } from './utils/gradeCalculations';
 import { Header } from './components/layout/Header';
 import { Sidebar } from './components/layout/Sidebar';
@@ -424,15 +426,19 @@ export default function App() {
             studentEmail: '',
             submittedAt: s.submitted_at || '',
             fileName: s.content || '',
+            pdfAvailable: Boolean(s.pdf_available),
             status: s.status === 'GRADED' ? 'graded' : s.status === 'LATE' ? 'late' : s.status === 'MISSING' ? 'missing' : 'submitted',
             score: s.score ?? undefined,
+            feedback: s.feedback || '',
             maxScore: Number(a.max_score || 10),
+            answers: s.answers || [],
           })) as AssignmentSubmission[];
           const submittedCount = normalizedSubmissions.filter((s) => s.status !== 'missing').length;
           const pendingCount = normalizedSubmissions.filter((s) => s.status === 'submitted' || s.status === 'late').length;
           all.push({
               id: String(a.id || a.assignment_id),
               courseId: String(classIdNum),
+              lessonId: a.lesson_id === undefined || a.lesson_id === null ? undefined : String(a.lesson_id),
               courseCode: a.class_code || c.code || c.class_code || '',
               courseTitle: a.class_name || c.title || c.class_name || '',
               title: a.title || a.name || '',
@@ -443,7 +449,9 @@ export default function App() {
               status: (a.status || 'pending') as Assignment['status'],
               totalSubmissions: Number(a.total_submissions ?? a.totalSubmissions ?? submittedCount),
               pendingGradingCount: Number(a.pending_count ?? a.pendingGradingCount ?? pendingCount),
+              assignmentPdfAvailable: Boolean(a.assignment_pdf_available ?? a.assignmentPdfAvailable),
               submissions: normalizedSubmissions,
+              ai_quiz: a.ai_quiz,
             });
         }
       }
@@ -487,6 +495,7 @@ export default function App() {
           return {
             id: String(item.id),
             courseId: String(classId),
+            lessonId: item.lesson_id === undefined || item.lesson_id === null ? undefined : String(item.lesson_id),
             courseCode: classInfo?.code || classInfo?.class_code || '',
             courseTitle: classInfo?.title || classInfo?.class_name || '',
             title: item.title || '',
@@ -502,10 +511,14 @@ export default function App() {
             submittedAt: submission?.submitted_at || '',
             totalSubmissions: submission ? 1 : 0,
             pendingGradingCount: 0,
+            assignmentPdfAvailable: Boolean(item.assignment_pdf_available ?? item.assignmentPdf_available),
+            ai_quiz: item.ai_quiz,
             submissions: submission ? [{
               id: String(submission.id), assignmentId: String(item.id), studentId: String(submission.student_id),
               studentName: submission.student_name || '', studentEmail: '', submittedAt: submission.submitted_at || '',
               fileName: submission.content || '', status: status === 'graded' ? 'graded' : status === 'late' ? 'late' : 'submitted',
+              pdfAvailable: Boolean(submission.pdf_file_id),
+              answers: submission.answers || [],
               score: submission.score ?? undefined, maxScore: Number(item.max_score || 10),
             }] : [],
           } as Assignment;
@@ -596,9 +609,6 @@ export default function App() {
           const totalSes = recordedSessions.length;
           const liveAttRate = totalSes > 0 ? Number((((pres + lt) / totalSes) * 100).toFixed(1)) : 100;
           const liveAbsCount = totalSes > 0 ? Math.max(0, totalSes - pres - lt) : 0;
-          const liveAbsRate = totalSes > 0 ? Number(((liveAbsCount / totalSes) * 100).toFixed(1)) : 0;
-          const liveExceeded = totalSes > 0 && (liveAbsCount / totalSes) > 0.2;
-
           const courseAtt = attendanceData.find(
             (a) =>
               String(a.courseCode).toLowerCase() === String(course?.code || course?.class_code).toLowerCase() ||
@@ -614,7 +624,7 @@ export default function App() {
             : courseAtt && courseAtt.totalSessions > 0
             ? Number((((courseAtt.attendedSessions + courseAtt.lateSessions) / courseAtt.totalSessions) * 100).toFixed(1))
             : 90;
-          const isExceeded = effectiveTotal > 0 && effectiveAbsent / effectiveTotal > 0.2;
+          const isExceeded = isAttendanceBelowMinimum(effectivePresent + effectiveLate, effectiveTotal);
 
           const liveAttendanceStats = totalSes > 0 ? {
             total: effectiveTotal,
@@ -640,11 +650,11 @@ export default function App() {
           };
 
           const rawOverall = Number(result?.aggregate_score ?? 0);
-          const overallScore = rawOverall;
+          const overallScore = attendanceStats.attendanceExceeded ? 0 : rawOverall;
           const letter = getLetterGrade(overallScore);
           const gradePoints = getGradePoints(letter);
           const status = attendanceStats.attendanceExceeded
-            ? { status: 'warning' as const, label: 'Vắng quá 20%' }
+            ? { status: 'warning' as const, label: 'Tỷ lệ tham gia dưới 80%: điểm tổng kết 0/10 (F)' }
             : getGradeStatus(overallScore, overallScore > 0);
 
           const components: GradeItem['components'] = Array.isArray(result?.grades)
@@ -721,7 +731,7 @@ export default function App() {
     }
   };
 
-  const handleLecturerCreateAssignment = async (newAsg: Omit<Assignment, 'id'>): Promise<void> => {
+  const handleLecturerCreateAssignment = async (newAsg: Omit<Assignment, 'id'>): Promise<string> => {
     setAssignmentsError(null);
     try {
       const classId = Number(newAsg.courseId);
@@ -732,12 +742,14 @@ export default function App() {
         deadline: newAsg.dueDate.replace(' ', 'T'),
         max_score: newAsg.maxScore,
         weight: newAsg.weightPercent,
+        lesson_id: newAsg.lessonId === undefined ? undefined : Number(newAsg.lessonId),
       });
       setAssignments((previous) => [
         ...previous,
         { ...newAsg, id: String(created.id), status: 'pending', submissions: [] },
       ]);
       await refreshAssignments();
+      return String(created.id);
     } catch (err: any) {
       setAssignmentsError(err?.message || String(err));
       throw err;
@@ -753,6 +765,7 @@ export default function App() {
         description: assignment.description,
         deadline: assignment.dueDate.replace(' ', 'T'),
         weight: assignment.weightPercent,
+        lesson_id: assignment.lessonId === undefined ? undefined : Number(assignment.lessonId),
       });
       await refreshAssignments();
     } catch (err: any) {
@@ -879,33 +892,34 @@ export default function App() {
   };
 
   const gradeClassId = () => activeGradeClassId || Number(courses[0]?.id);
-  const handleCreateGrade = async (payload: { student_id: number; component: string; score: number; weight: number }) => {
-    try { await GradesAPI.create(gradeClassId(), payload); await refreshGrades(); }
+  const handleCreateGrade = async (
+    payload: { student_id: number; component: string; score: number; weight: number },
+    requestedClassId?: number,
+  ) => {
+    const classId = requestedClassId || gradeClassId();
+    try { await GradesAPI.create(classId, payload); await refreshGrades(classId); }
     catch (err) { setGradesError(err instanceof Error ? err.message : String(err)); throw err; }
   };
-  const handleSaveGrades = async (studentId: number, items: Array<{ component: string; score: number; weight: number }>) => {
-    const classId = gradeClassId();
+  const handleSaveGrades = async (
+    studentId: number,
+    items: Array<{ component: string; score: number; weight: number }>,
+    requestedClassId?: number,
+  ) => {
+    const classId = requestedClassId || gradeClassId();
     if (!Number.isFinite(classId) || classId <= 0) {
       throw new Error('Không xác định được lớp cần lưu điểm.');
     }
     try {
-      const existing = gradeRecords.filter((grade) => grade.student_id === studentId);
+      const currentClassGrades = await GradesAPI.listForClass(classId);
+      const existing = currentClassGrades.filter(
+        (grade) => grade.class_id === classId && grade.student_id === studentId
+      );
       const legacyAttendance = existing.filter((grade) => grade.component.trim().toLowerCase() === 'attendance');
       for (const grade of legacyAttendance) {
         await GradesAPI.delete(grade.id);
       }
       for (const item of items) {
-        const normalizedComponent = item.component.trim().toLowerCase();
-        const current = existing.find(
-          (grade) =>
-            grade.component.trim().toLowerCase() === normalizedComponent &&
-            !legacyAttendance.some((legacy) => legacy.id === grade.id)
-        );
-        if (current) {
-          await GradesAPI.update(current.id, { score: item.score, weight: item.weight });
-        } else {
-          await GradesAPI.create(classId, { student_id: studentId, ...item });
-        }
+        await GradesAPI.create(classId, { student_id: studentId, ...item });
       }
       await refreshGrades(classId);
     } catch (err) {
@@ -913,12 +927,16 @@ export default function App() {
       throw err;
     }
   };
-  const handleUpdateGrade = async (gradeId: number, payload: { score?: number; weight?: number }) => {
-    try { await GradesAPI.update(gradeId, payload); await refreshGrades(); }
+  const handleUpdateGrade = async (
+    gradeId: number,
+    payload: { score?: number; weight?: number },
+    requestedClassId?: number,
+  ) => {
+    try { await GradesAPI.update(gradeId, payload); await refreshGrades(requestedClassId); }
     catch (err) { setGradesError(err instanceof Error ? err.message : String(err)); throw err; }
   };
-  const handleDeleteGrade = async (gradeId: number) => {
-    try { await GradesAPI.delete(gradeId); await refreshGrades(); }
+  const handleDeleteGrade = async (gradeId: number, requestedClassId?: number) => {
+    try { await GradesAPI.delete(gradeId); await refreshGrades(requestedClassId); }
     catch (err) { setGradesError(err instanceof Error ? err.message : String(err)); throw err; }
   };
 
@@ -977,9 +995,22 @@ export default function App() {
 
   const refreshStudentCourses = async () => {
     try {
-      const classes = await ClassesAPI.list();
+      const [classes, myEnrollments] = await Promise.all([
+        ClassesAPI.list(),
+        EnrollmentsAPI.my(),
+      ]);
+      const enrolledClassIds = new Set(
+        (myEnrollments || [])
+          .filter((enrollment: any) => getApprovedEnrollmentIds([enrollment]).length > 0)
+          .map((enrollment: any) =>
+            String(enrollment.class_id ?? enrollment.classId ?? enrollment.class?.id ?? '').trim()
+          )
+          .filter(Boolean)
+      );
       const activeClasses = (classes || []).filter(
-        (item: any) => String(item.status || '').toLowerCase() === 'active'
+        (item: any) =>
+          String(item.status || '').toLowerCase() === 'active' &&
+          enrolledClassIds.has(String(item.id))
       );
 
       const mappedClasses = await Promise.all(
@@ -1181,13 +1212,36 @@ export default function App() {
   // Student Submit Assignment
   const handleStudentSubmitAssignment = (
     assignmentId: string,
-    fileName: string,
+    selectedFile: File | string,
     notes?: string
   ) => {
     // Call backend submission endpoint and refresh my submission
     return (async () => {
       try {
-        await AssignmentsAPI.submit(Number(assignmentId), { content: fileName });
+        const fileName = typeof selectedFile === 'string' ? selectedFile : selectedFile.name;
+        if (typeof selectedFile === 'string' && selectedFile.startsWith('__AI_QUIZ__')) {
+          let answers: { question_id: string; answer: string | number }[] = [];
+          try {
+            answers = JSON.parse(selectedFile.slice('__AI_QUIZ__'.length));
+          } catch {
+            answers = [];
+          }
+          await AssignmentsAPI.submit(Number(assignmentId), {
+            content: 'AI quiz submission',
+            answers,
+          });
+          await refreshStudentAssignments();
+          return true;
+        }
+        const isPdf = typeof selectedFile !== 'string' && fileName.toLowerCase().endsWith('.pdf');
+        if (isPdf) {
+          await AssignmentsAPI.submitPdf(Number(assignmentId), selectedFile);
+        } else {
+          await AssignmentsAPI.submit(Number(assignmentId), { content: fileName });
+        }
+        const fileSize = typeof selectedFile === 'string'
+          ? ''
+          : `${(selectedFile.size / (1024 * 1024)).toFixed(1)} MB`;
         // After successful submission, attempt to fetch my submission to update UI
         const mySub = await AssignmentsAPI.mySubmission(Number(assignmentId));
 
@@ -1207,7 +1261,8 @@ export default function App() {
               avatarUrl: `https://ui-avatars.com/api/?name=${encodeURIComponent((mySub as any).student_name || 'You')}&background=6366f1&color=fff`,
               submittedAt: String((mySub as any).submitted_at),
               fileName: (mySub as any).content || fileName,
-              fileSize: '',
+              fileSize,
+              pdfAvailable: Boolean((mySub as any).pdf_file_id),
               notes: notes || '',
               status: String((mySub as any).status) as any,
               maxScore: a.maxScore,
@@ -1252,25 +1307,42 @@ export default function App() {
   // Lecturer Update Attendance
   const handleLecturerUpdateAttendance = async (
     studentId: string,
-    newStatus: AttendanceStatus
+    newStatus: AttendanceStatus,
+    courseId?: string,
+    sessionId?: string,
   ) => {
     setRoster((prev) =>
       prev.map((s) =>
-        s.id === studentId || s.studentId === studentId ? { ...s, lastAttendanceStatus: newStatus } : s
+        (s.id === studentId || s.studentId === studentId) &&
+          (!courseId || String(s.courseId) === String(courseId))
+          ? { ...s, lastAttendanceStatus: newStatus }
+          : s
       )
     );
-    const activeSession = attendanceSessions.find((s) => s.status === 'active') || attendanceSessions[0];
+    const scopedSessions = attendanceSessions.filter((session) =>
+      !courseId || String(session.courseId) === String(courseId)
+    );
+    const activeSession = (sessionId
+      ? scopedSessions.find((session) => String(session.id) === String(sessionId))
+      : undefined) || scopedSessions.find((s) => s.status === 'active') || scopedSessions[0];
     if (activeSession) {
       await handleLecturerUpdateAttendanceRecord(activeSession.id, studentId, newStatus);
     }
   };
 
   // Lecturer Mark All Present
-  const handleLecturerMarkAllPresent = async () => {
+  const handleLecturerMarkAllPresent = async (courseId?: string, sessionId?: string) => {
     setRoster((prev) =>
-      prev.map((s) => ({ ...s, lastAttendanceStatus: 'present' }))
+      prev.map((s) => !courseId || String(s.courseId) === String(courseId)
+        ? { ...s, lastAttendanceStatus: 'present' }
+        : s)
     );
-    const activeSession = attendanceSessions.find((s) => s.status === 'active') || attendanceSessions[0];
+    const scopedSessions = attendanceSessions.filter((session) =>
+      !courseId || String(session.courseId) === String(courseId)
+    );
+    const activeSession = (sessionId
+      ? scopedSessions.find((session) => String(session.id) === String(sessionId))
+      : undefined) || scopedSessions.find((s) => s.status === 'active') || scopedSessions[0];
     if (activeSession) {
       const nowTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
       setAttendanceSessions((prev) =>
@@ -1887,6 +1959,65 @@ export default function App() {
     );
   };
 
+  const handleUploadAnswerKey = async (assignmentId: string, file: File) => {
+    if (!file.name.toLowerCase().endsWith('.pdf')) {
+      throw new Error('Đáp án chuẩn phải là tệp PDF.');
+    }
+    await AssignmentsAPI.uploadAnswerKey(Number(assignmentId), file);
+  };
+
+  const handleGetAnswerKeyPdf = async (assignmentId: string) =>
+    AssignmentsAPI.answerKeyPdf(Number(assignmentId));
+
+  const handleUploadAssignmentPdf = async (assignmentId: string, file: File) => {
+    if (!file.name.toLowerCase().endsWith('.pdf')) {
+      throw new Error('Đề bài phải là tệp PDF.');
+    }
+    await AssignmentsAPI.uploadAssignmentPdf(Number(assignmentId), file);
+    await refreshAssignments();
+  };
+
+  const handleGetAssignmentPdf = async (assignmentId: string) =>
+    AssignmentsAPI.assignmentPdf(Number(assignmentId));
+
+  const handleGetAIAnalysis = async (submissionId: string) =>
+    AssignmentsAPI.aiAnalysis(Number(submissionId));
+
+  const handleAnalyzeSubmission = async (submissionId: string, force: boolean) =>
+    AssignmentsAPI.analyzeSubmission(Number(submissionId), force);
+
+  const handleSearchSemanticReference = (
+    assignmentId: string,
+    source: 'answer' | 'submission',
+    submissionId: string,
+    excerpt: string,
+    page: number | null,
+    ocrPages?: { page: number; text: string }[],
+  ): Promise<SemanticReferenceMatch | null> =>
+    AssignmentsAPI.searchSemanticReference(Number(assignmentId), {
+      source,
+      submissionId: source === 'submission' ? Number(submissionId) : undefined,
+      excerpt,
+      page,
+      ocrPages,
+    });
+
+  const handleApproveAIAnalysis = async (
+    assignmentId: string,
+    analysisId: string,
+    score: number,
+    feedback: string
+  ) => {
+    const assignment = assignments.find((item) => item.id === assignmentId);
+    if (!assignment) throw new Error('Không tìm thấy bài tập cần duyệt.');
+    await AssignmentsAPI.approveAIAnalysis(analysisId, score, feedback);
+    await refreshAssignments();
+    await refreshGrades(Number(assignment.courseId));
+  };
+
+  const handleGetSubmissionPdf = async (submissionId: string) =>
+    AssignmentsAPI.submissionPdf(Number(submissionId));
+
   // Sync lecturer-side schedules from backend when lecturer role active
   useEffect(() => {
     if (currentRole !== 'lecturer') return;
@@ -2080,10 +2211,11 @@ export default function App() {
   }, [currentRole]);
 
   // Lecturer Update Score
-  const handleLecturerUpdateScore = (studentId: string, newScore: number) => {
+  const handleLecturerUpdateScore = (studentId: string, newScore: number, requestedClassId?: number) => {
     setRoster((prev) =>
       prev.map((s) => {
-        if (s.id === studentId) {
+        if (s.id === studentId &&
+          (!requestedClassId || String(s.courseId) === String(requestedClassId))) {
           const letter = getLetterGrade(newScore);
           const risk = newScore < 70 ? 'high' : newScore < 80 ? 'moderate' : 'low';
           return {
@@ -2097,7 +2229,8 @@ export default function App() {
       })
     );
 
-    const activeCourseCode = courses.find((course) => Number(course.id) === activeGradeClassId)?.code || courses.find((course) => Number(course.id) === activeGradeClassId)?.class_code;
+    const selectedGradeClassId = requestedClassId || activeGradeClassId;
+    const activeCourseCode = courses.find((course) => Number(course.id) === selectedGradeClassId)?.code || courses.find((course) => Number(course.id) === selectedGradeClassId)?.class_code;
     if (!activeCourseCode) return;
 
     setGrades((prev) =>
@@ -2142,14 +2275,15 @@ export default function App() {
           { attendance: att, assignment: asg, quiz: qz, midterm: mid, finalExam: fin },
           enforcedWeights
         );
-        const letter = getLetterGrade(calc.overallScore);
+        const overallScore = g.attendanceStats?.attendanceExceeded ? 0 : calc.overallScore;
+        const letter = getLetterGrade(overallScore);
         const points = getGradePoints(letter);
-        const status = getGradeStatus(calc.overallScore, fin !== null);
+        const status = getGradeStatus(overallScore, fin !== null);
 
         return {
           ...g,
           weights: enforcedWeights,
-          currentPercentage: calc.overallScore,
+          currentPercentage: overallScore,
           letterGrade: letter,
           gradePoints: points,
           gradeStatus: status.status,
@@ -2171,14 +2305,20 @@ export default function App() {
           { attendance: att, assignment: asg, quiz: qz, midterm: mid, finalExam: fin },
           enforcedWeights
         );
-        const letter = getLetterGrade(calc.overallScore);
-        const risk = calc.overallScore < 70 ? 'high' : calc.overallScore < 80 ? 'moderate' : 'low';
-        const status = getGradeStatus(calc.overallScore, fin !== null);
+        const hasAttendanceSessions = attendanceSessions.some(
+          (session) => String(session.courseId) === String(stu.courseId)
+        );
+        const attendanceFailed = hasAttendanceSessions &&
+          isAttendanceBelowMinimum(Number(stu.attendanceRate ?? 0), 100);
+        const overallScore = attendanceFailed ? 0 : calc.overallScore;
+        const letter = getLetterGrade(overallScore);
+        const risk = overallScore < 70 ? 'high' : overallScore < 80 ? 'moderate' : 'low';
+        const status = getGradeStatus(overallScore, fin !== null);
 
         return {
           ...stu,
-          currentGradePercent: calc.overallScore,
-          overallScore: calc.overallScore,
+          currentGradePercent: overallScore,
+          overallScore,
           letterGrade: letter,
           riskStatus: risk,
           gradeStatus: status.status,
@@ -2198,9 +2338,11 @@ export default function App() {
       midtermScore: number;
       finalScore: number | null;
     },
-    feedback?: string
+    feedback?: string,
+    requestedClassId?: number,
   ) => {
-    const activeCourse = courses.find((course) => Number(course.id) === activeGradeClassId) || courses[0];
+    const selectedGradeClassId = requestedClassId || activeGradeClassId;
+    const activeCourse = courses.find((course) => Number(course.id) === selectedGradeClassId) || courses[0];
     const activeCode = activeCourse?.code || activeCourse?.class_code || '';
     const activeWeights = { ...(courseWeights[activeCode] || DEFAULT_GRADE_WEIGHTS), attendance: 0 };
     const calc = calculateOverallScore(
@@ -2214,19 +2356,30 @@ export default function App() {
       activeWeights
     );
 
-    const letter = getLetterGrade(calc.overallScore);
+    const targetStudent = roster.find((student) =>
+      (student.id === studentId || student.studentId === studentId) &&
+      (!selectedGradeClassId || String(student.courseId) === String(selectedGradeClassId))
+    );
+    const hasAttendanceSessions = targetStudent && attendanceSessions.some(
+      (session) => String(session.courseId) === String(targetStudent.courseId)
+    );
+    const attendanceFailed = Boolean(hasAttendanceSessions && targetStudent &&
+      isAttendanceBelowMinimum(Number(targetStudent.attendanceRate ?? 0), 100));
+    const overallScore = attendanceFailed ? 0 : calc.overallScore;
+    const letter = getLetterGrade(overallScore);
     const points = getGradePoints(letter);
-    const status = getGradeStatus(calc.overallScore, scores.finalScore !== null);
-    const risk = calc.overallScore < 70 ? 'high' : calc.overallScore < 80 ? 'moderate' : 'low';
+    const status = getGradeStatus(overallScore, scores.finalScore !== null);
+    const risk = overallScore < 70 ? 'high' : overallScore < 80 ? 'moderate' : 'low';
 
     setRoster((prev) =>
       prev.map((s) => {
-        if (s.id === studentId || s.studentId === studentId) {
+        if ((s.id === studentId || s.studentId === studentId) &&
+          (!selectedGradeClassId || String(s.courseId) === String(selectedGradeClassId))) {
           return {
             ...s,
             ...scores,
-            currentGradePercent: calc.overallScore,
-            overallScore: calc.overallScore,
+            currentGradePercent: overallScore,
+            overallScore,
             letterGrade: letter,
             riskStatus: risk,
             gradeStatus: status.status,
@@ -2247,8 +2400,8 @@ export default function App() {
       prev.map((g) => {
         const courseMatch =
           g.courseCode === activeCode ||
-          String(g.id) === String(activeGradeClassId) ||
-          String((g as any).courseId) === String(activeGradeClassId);
+          String(g.id) === String(selectedGradeClassId) ||
+          String((g as any).courseId) === String(selectedGradeClassId);
 
         if (!courseMatch) return g;
 
@@ -2287,6 +2440,10 @@ export default function App() {
           },
         ];
 
+        const finalOverall = g.attendanceStats?.attendanceExceeded ? 0 : overallScore;
+        const finalLetter = getLetterGrade(finalOverall);
+        const finalStatus = getGradeStatus(finalOverall, scores.finalScore !== null);
+
         return {
           ...g,
           weights: activeWeights,
@@ -2295,11 +2452,11 @@ export default function App() {
           quizScore: scores.quizScore,
           midtermScore: scores.midtermScore,
           finalScore: scores.finalScore,
-          currentPercentage: calc.overallScore,
-          letterGrade: letter,
-          gradePoints: points,
-          gradeStatus: status.status,
-          gradeStatusLabel: status.label,
+          currentPercentage: finalOverall,
+          letterGrade: finalLetter,
+          gradePoints: getGradePoints(finalLetter),
+          gradeStatus: finalStatus.status,
+          gradeStatusLabel: finalStatus.label,
           components: Array.isArray(g.components) && g.components.length ? nextComponents : g.components,
           feedback: feedback || g.feedback,
         };
@@ -2379,7 +2536,8 @@ export default function App() {
   };
 
   // Admin Delete User
-  const handleAdminDeleteUser = (userId: string) => {
+  const handleAdminDeleteUser = async (userId: string) => {
+    await UsersAPI.delete(userId);
     setUsers((prev) => prev.filter((u) => u.id !== userId));
   };
 
@@ -2587,78 +2745,6 @@ export default function App() {
       }));
     }
     setStats((prev) => ({ ...prev, totalCourses: Math.max(0, prev.totalCourses - 1) }));
-  };
-
-  // Student Request Join Class
-  const handleStudentRequestJoinClass = async (courseId: string) => {
-    const studentCode = currentUser?.student_id || currentUser?.studentId || '';
-    const studentName = currentUser?.full_name || currentUser?.name || '';
-    const studentEmail = currentUser?.email || '';
-    const studentMajor = currentUser?.major || '';
-    const studentCohort = currentUser?.class_name || '';
-
-    const targetCourse = courses.find((course) => String(course.id) === String(courseId));
-    const existingReq = targetCourse?.joinRequests?.find(
-      (r) => r.studentId === studentCode && r.status === 'pending'
-    );
-    if (existingReq) return;
-
-    try {
-      const enrollment = await ClassesAPI.join({ class_code: (targetCourse?.class_code || targetCourse?.code || '').toString() });
-      const classEnrollments = await ClassesAPI.getEnrollments(Number(courseId));
-      const approvedIds = getApprovedEnrollmentIds(classEnrollments);
-
-      setCourses((prev) =>
-        prev.map((course) => {
-          if (String(course.id) !== String(courseId)) return course;
-          return normalizeEnrollmentCount({
-            ...course,
-            enrolledStudentIds: approvedIds,
-            enrolledCount: approvedIds.length,
-            joinRequests: [
-              ...(course.joinRequests || []),
-              {
-                id: `req_${Date.now()}`,
-                studentId: studentCode,
-                studentName,
-                studentEmail,
-                major: studentMajor,
-                className: studentCohort,
-                requestedAt: 'Just now',
-                status: 'pending',
-              } as ClassJoinRequest,
-            ],
-            _enrollment: enrollment,
-          } as Course);
-        })
-      );
-
-      setNotifications((prev) => [
-        {
-          id: `notif_${Date.now()}`,
-          title: 'Class Join Request Sent',
-          message: `Your enrollment request has been submitted for faculty review.`,
-          timestamp: 'Just now',
-          type: 'academic',
-          unread: true,
-          roleTarget: 'student',
-        },
-        ...prev,
-      ]);
-    } catch (err: any) {
-      setNotifications((prev) => [
-        {
-          id: `notif_${Date.now()}`,
-          title: 'Enrollment update failed',
-          message: err?.message || String(err),
-          timestamp: 'Just now',
-          type: 'system',
-          unread: true,
-          roleTarget: 'student',
-        },
-        ...prev,
-      ]);
-    }
   };
 
   // Student Unenroll Class
@@ -2894,7 +2980,7 @@ export default function App() {
               learningPaths={learningPaths}
               currentUser={currentUser}
               onSubmitAssignment={handleStudentSubmitAssignment}
-              onRequestJoinClass={handleStudentRequestJoinClass}
+              onGetAssignmentPdf={handleGetAssignmentPdf}
               onUnenrollClass={handleStudentUnenrollClass}
               onRefreshCourses={refreshStudentCourses}
               onRefreshSchedule={refreshSchedules}
@@ -2921,9 +3007,20 @@ export default function App() {
               onUpdateAttendance={handleLecturerUpdateAttendance}
               onMarkAllPresent={handleLecturerMarkAllPresent}
               onCreateAssignment={handleLecturerCreateAssignment}
+              onRefreshAssignments={refreshAssignments}
               onGradeSubmission={handleLecturerGradeSubmission}
+              onUploadAnswerKey={handleUploadAnswerKey}
+              onGetAnswerKeyPdf={handleGetAnswerKeyPdf}
+              onUploadAssignmentPdf={handleUploadAssignmentPdf}
+              onGetAssignmentPdf={handleGetAssignmentPdf}
+              onGetAIAnalysis={handleGetAIAnalysis}
+              onAnalyzeSubmission={handleAnalyzeSubmission}
+              onApproveAIAnalysis={handleApproveAIAnalysis}
+              onGetSubmissionPdf={handleGetSubmissionPdf}
+              onSearchSemanticReference={handleSearchSemanticReference}
               onUpdateScore={handleLecturerUpdateScore}
               weights={courseWeights[courses[0]?.code || courses[0]?.class_code || ''] || DEFAULT_GRADE_WEIGHTS}
+              weightsByCourse={courseWeights}
               onUpdateWeights={handleUpdateCourseWeights}
               onUpdateStudentScores={handleLecturerUpdateStudentScores}
               gradeRecords={gradeRecords}
@@ -2936,6 +3033,7 @@ export default function App() {
               onSaveGrades={handleSaveGrades}
               onUpdateGrade={handleUpdateGrade}
               onDeleteGrade={handleDeleteGrade}
+              onRefreshGrades={refreshGrades}
               onUpdateSchedule={setSchedule}
               onCreateSchedule={handleLecturerCreateSchedule}
               onUpdateScheduleItem={handleLecturerUpdateSchedule}

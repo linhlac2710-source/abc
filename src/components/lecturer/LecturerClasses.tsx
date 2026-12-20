@@ -22,6 +22,7 @@ import { Course, UserProfile, ClassJoinRequest, EnrolledStudentProfile } from '.
 import { Badge } from '../common/Badge';
 import { Modal } from '../common/Modal';
 import { ClassAssignmentRequest } from '../../api/notifications';
+import { filterCoursesAssignedToLecturer } from '../../utils/lecturerCourses';
 
 interface LecturerClassesProps {
   courses: Course[];
@@ -95,19 +96,10 @@ export const LecturerClasses: React.FC<LecturerClassesProps> = ({
   const [formData, setFormData] = useState<ClassFormData>(initialFormState);
   const [formErrors, setFormErrors] = useState<Record<string, string>>({});
 
-  // Filter courses taught by this lecturer or accessible to faculty
-  // If currentUser is lecturer, show their courses or allow viewing all faculty courses
-  const facultyCourses = courses.filter((c) => {
-    const isAssigned =
-      (currentUser && (c.lecturerId === currentUser.id || c.lecturer === currentUser.full_name || c.lecturerName === currentUser.full_name)) ||
-      c.lecturer.includes('Vance') ||
-      c.lecturerName.includes('Vance') ||
-      courses.length <= 4;
-    return isAssigned;
-  });
+  const facultyCourses = filterCoursesAssignedToLecturer(courses, currentUser);
 
   // Unique subjects for filtering
-  const subjects = Array.from(new Set(courses.map((c) => c.subject || c.department))).filter(Boolean);
+  const subjects = Array.from(new Set(facultyCourses.map((c) => c.subject || c.department))).filter(Boolean);
 
   const displayedCourses = facultyCourses.filter((course) => {
     const code = course.class_code || course.code;

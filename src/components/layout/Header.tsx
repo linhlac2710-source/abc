@@ -79,9 +79,6 @@ export const Header: React.FC<HeaderProps> = ({
                   <span className="font-bold text-slate-900 tracking-tight text-base sm:text-lg">
                     Smart Classroom
                   </span>
-                  <span className="hidden sm:inline-block px-2 py-0.5 text-[10px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 rounded-full">
-                    Campus v2.4
-                  </span>
                 </div>
                 <p className="text-[11px] text-slate-500 hidden sm:block">
                   National University Institute of Technology
@@ -138,7 +135,7 @@ export const Header: React.FC<HeaderProps> = ({
                       <div className="flex items-center gap-2">
                         <span className="font-semibold text-slate-900 text-sm">Thông báo</span>
                         <Badge variant="blue" size="sm">
-                          {unreadCount} má»›i
+                          {unreadCount} mới
                         </Badge>
                       </div>
                       <span className="text-[11px] text-slate-600 font-medium">Cảnh báo thông minh</span>
@@ -200,9 +197,9 @@ export const Header: React.FC<HeaderProps> = ({
                 alt={currentUser.name}
                 className="w-9 h-9 rounded-full object-cover border-2 border-indigo-100"
               />
-              <div className="hidden md:block text-left">
+              <div className="hidden md:block text-left min-w-0 max-w-[180px]">
                 <div className="flex items-center gap-1.5">
-                  <span className="text-xs font-bold text-slate-900 leading-tight">
+                  <span className="text-xs font-bold text-slate-900 leading-tight truncate">
                     {currentUser.name}
                   </span>
                   <span className="text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-600">

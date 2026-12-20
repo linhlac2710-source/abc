@@ -52,6 +52,77 @@ export interface EnrolledStudentProfile {
   role: 'student';
 }
 
+export interface Lesson {
+  id: number;
+  class_id: number;
+  title: string;
+  description: string;
+  content: string;
+  sort_order: number;
+  status: 'draft' | 'published';
+  created_at: string;
+  updated_at: string;
+  document_count?: number;
+  assignment_count?: number;
+}
+
+export interface LessonDocument {
+  id: number;
+  lesson_id: number;
+  class_id: number;
+  subject_id: string;
+  file_name: string;
+  mime_type: string;
+  file_type: 'pdf' | 'docx' | 'pptx';
+  file_size: number;
+  status: 'pending' | 'processing' | 'ready' | 'failed';
+  uploaded_by: number;
+  created_at: string;
+  updated_at: string;
+  error?: string;
+  chunk_count?: number;
+  embedding_status?: 'pending' | 'ready' | 'failed' | 'not_required';
+  embedding_error?: string;
+  advanced_chunk_count?: number;
+  advanced_indexed_vector_count?: number;
+  advanced_embedding_status?: 'pending' | 'ready' | 'failed' | 'not_required';
+  advanced_embedding_error?: string;
+}
+
+export interface RagSource {
+  documentId: number;
+  documentName: string;
+  sourceIndex?: number;
+  lessonId: number;
+  lessonTitle: string;
+  chunkIndex: number;
+  text: string;
+  similarity: number;
+  pageNumbers?: number[];
+}
+
+export interface AIChatMessage {
+  id: string;
+  role: 'user' | 'assistant';
+  content: string;
+  created_at: string;
+  sources?: RagSource[];
+  verificationStatus?: 'PENDING_HUMAN_REVIEW' | 'REJECTED' | 'NOT_APPLICABLE';
+}
+
+export interface AIConversation {
+  id: string;
+  user_id: number;
+  scope_type: 'lesson' | 'subject';
+  lesson_id?: number;
+  class_id: number;
+  subject_id: string;
+  title: string;
+  created_at: string;
+  updated_at: string;
+  messages: AIChatMessage[];
+}
+
 export interface Course {
   id: string;
   // User specified class fields:
@@ -141,11 +212,70 @@ export interface AssignmentSubmission {
   feedback?: string;
   gradedAt?: string;
   gradedBy?: string;
+  pdfAvailable?: boolean;
+  answers?: { question_id: string; answer: string | number }[];
+}
+
+export interface AIQuestionAnalysis {
+  question_id: string;
+  recognized_work: string;
+  reference_criteria: string;
+  correct_parts: string[];
+  incorrect_parts: string[];
+  missing_parts: string[];
+  step_errors: string[];
+  evidence: { page: number | null; location: string; excerpt: string }[];
+  rubric_items: {
+    criterion: string;
+    rubric_excerpt: string;
+    answer_key_page?: number | null;
+    max_score: number | null;
+    awarded_score: number | null;
+    partial_credit_allowed: boolean;
+    partial_credit_rule: string;
+  }[];
+  suggested_score: number | null;
+  max_score: number | null;
+  score_reason: string;
+  draft_feedback: string;
+  confidence: 'high' | 'medium' | 'low';
+  warnings: string[];
+}
+
+export interface AIGradingResult {
+  rubric_clear: boolean;
+  suggested_total_score: number | null;
+  max_score: number;
+  questions: AIQuestionAnalysis[];
+  warnings: string[];
+  needs_review: boolean;
+}
+
+export interface AIAnalysisRecord {
+  id: string;
+  assignment_id: number;
+  submission_id: number;
+  status: 'pending' | 'processing' | 'completed' | 'failed' | 'needs_review' | 'approved';
+  result?: AIGradingResult;
+  error?: string;
+  created_at: string;
+  updated_at: string;
+  approved_at?: string;
+  official_score?: number;
+  official_feedback?: string;
+  history?: AIAnalysisRecord[];
+}
+
+export interface SemanticReferenceMatch {
+  page: number;
+  text: string;
+  similarity: number;
 }
 
 export interface Assignment {
   id: string;
   courseId: string;
+  lessonId?: string;
   courseCode: string;
   courseTitle: string;
   title: string;
@@ -161,7 +291,46 @@ export interface Assignment {
   submissionNotes?: string;
   totalSubmissions?: number;
   pendingGradingCount?: number;
+  assignmentPdfAvailable?: boolean;
   submissions?: AssignmentSubmission[];
+  ai_quiz?: {
+    draft_id: string;
+    questions: AIQuizQuestion[];
+  };
+}
+
+export interface AIQuizQuestion {
+  id: string;
+  type: 'multiple_choice' | 'essay';
+  prompt: string;
+  difficulty: 'easy' | 'medium' | 'hard';
+  points: number;
+  options?: string[];
+  correct_option?: number;
+  explanation?: string;
+  reference_answer?: string;
+  key_points?: string[];
+  grading_guidance?: string;
+  sources?: {
+    document_id: number;
+    document_name: string;
+    chunk_ids: string[];
+    lesson_id: number;
+  }[];
+}
+
+export interface AIQuizDraft {
+  id: string;
+  lesson_id: number;
+  class_id: number;
+  status: 'draft';
+  title: string;
+  description: string;
+  difficulty: 'easy' | 'medium' | 'hard' | 'mixed';
+  question_type: 'multiple_choice' | 'essay' | 'mixed';
+  questions: AIQuizQuestion[];
+  created_at: string;
+  updated_at: string;
 }
 
 export interface GradeWeightConfig {

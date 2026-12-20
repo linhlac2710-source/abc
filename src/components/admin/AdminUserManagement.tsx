@@ -34,7 +34,7 @@ interface AdminUserManagementProps {
   onAddUser: (newUser: UserProfile, learningPathCsv?: string) => void | Promise<void>;
   onUploadStudentCurriculum: (studentId: string, csv: string) => Promise<void>;
   onUpdateUser?: (updatedUser: UserProfile) => void;
-  onDeleteUser?: (userId: string) => void;
+  onDeleteUser?: (userId: string) => void | Promise<void>;
   onToggleUserStatus: (userId: string) => void;
 }
 
@@ -57,6 +57,7 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
   const [showViewModal, setShowViewModal] = useState(false);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [selectedUser, setSelectedUser] = useState<UserProfile | null>(null);
+  const [isDeletingUser, setIsDeletingUser] = useState(false);
 
   // Form State for Add User
   const [addRole, setAddRole] = useState<Role>('student');
@@ -286,13 +287,22 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
   };
 
   // Confirm Delete
-  const handleConfirmDelete = () => {
+  const handleConfirmDelete = async () => {
     if (!selectedUser) return;
-    if (onDeleteUser) {
-      onDeleteUser(selectedUser.id);
+    if (!onDeleteUser) {
+      window.alert('Deleting users is currently unavailable.');
+      return;
     }
-    setShowDeleteModal(false);
-    setSelectedUser(null);
+    setIsDeletingUser(true);
+    try {
+      await onDeleteUser(selectedUser.id);
+      setShowDeleteModal(false);
+      setSelectedUser(null);
+    } catch (error) {
+      window.alert(error instanceof Error ? error.message : 'Unable to delete this user.');
+    } finally {
+      setIsDeletingUser(false);
+    }
   };
 
   // Export CSV Handler
@@ -339,13 +349,6 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
       {/* Page Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2 mb-1">
-            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
-              Campus Directory & IAM
-            </span>
-            <span className="text-xs text-slate-400">•</span>
-            <span className="text-xs text-slate-500 font-medium">Quản lý người dùng RBAC</span>
-          </div>
           <h2 className="text-2xl font-black text-slate-900 tracking-tight">
             User Management Directory
           </h2>
@@ -1590,7 +1593,7 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
               <div>
                 <p className="font-bold text-rose-900">Irreversible Action</p>
                 <p className="text-rose-700 mt-1 leading-relaxed">
-                  You are about to remove <strong>{selectedUser.full_name || selectedUser.name}</strong> ({selectedUser.email}). Their course enrollments, grade records, and smart classroom badges will be unlinked.
+                  You are about to remove <strong>{selectedUser.full_name || selectedUser.name}</strong> ({selectedUser.email}). Their account access will be revoked; existing course and grade records will be retained for academic history.
                 </p>
               </div>
             </div>
@@ -1598,21 +1601,23 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
             <div className="flex justify-end gap-2 pt-2 border-t border-slate-100">
               <button
                 type="button"
+                disabled={isDeletingUser}
                 onClick={() => {
                   setShowDeleteModal(false);
                   setSelectedUser(null);
                 }}
-                className="px-4 py-2 font-semibold text-slate-600 hover:bg-slate-100 rounded-xl"
+                className="px-4 py-2 font-semibold text-slate-600 hover:bg-slate-100 rounded-xl disabled:opacity-50"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 id="btn-confirm-delete-user"
+                disabled={isDeletingUser}
                 onClick={handleConfirmDelete}
-                className="px-4 py-2 font-bold text-white bg-rose-600 hover:bg-rose-700 rounded-xl shadow-xs"
+                className="px-4 py-2 font-bold text-white bg-rose-600 hover:bg-rose-700 rounded-xl shadow-xs disabled:opacity-50"
               >
-                Delete Account
+                {isDeletingUser ? 'Deleting...' : 'Delete Account'}
               </button>
             </div>
           </div>

@@ -1,0 +1,789 @@
+{
+  "status": "NOT_RUN",
+  "plannedRuns": [
+    {
+      "questionId": "PILOT-001",
+      "repeatIndex": 1,
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "83956b40-7a95-4792-a6f9-cef628555651"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 2\nCHƯƠNG 1: TỔNG QUAN VỀ MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường\n\nPage 3\n3 Nội dung chính chương 1 Khái niệm marketing 1 Vai trò của marketing 2 Các quan điểm quản trị marketing 3\n\nPage 4\n4 Điều 1: Khách hàng luôn luôn đúng Điều 2: Nếu khách hàng sai hãy xem lại điều 1\n\nPage 5\n1. Tổng quan về marketing 5 a, Sự ra đời và phát triển của marketing  Marketing gắn liền với trao đổi hàng hoá  Cạnh tranh (bán, mua) càng gay gắt thì marketing càng hoàn thiện và phát triển  Khoa học marketing hình thành vào đầu thế kỷ XX  Ứng dụng marketing  Marketing kinh doanh: sản phẩm và dịch vụ  Marketing phi kinh doanh: chính phủ và tổ chức phi chính phủ, từ thiện  Marketing công nghệ số: Internet Marketing, Mobile Marketing\n\nPage 6\n1. Tổng quan về marketing 6 b, Khái niệm marketing Theo nghĩa rộng: Marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người\n\nPage 7\n1. Tổng quan về marketing 7 b, Khái niệm marketing (với chủ thể là người bán) “Marketing là quá trình làm việc với thị trường để thực hiện các cuộc trao đổi nhằm thỏa mãn những nhu cầu và mong muốn của con người”.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-001",
+      "repeatIndex": 2,
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "83956b40-7a95-4792-a6f9-cef628555651"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 2\nCHƯƠNG 1: TỔNG QUAN VỀ MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường\n\nPage 3\n3 Nội dung chính chương 1 Khái niệm marketing 1 Vai trò của marketing 2 Các quan điểm quản trị marketing 3\n\nPage 4\n4 Điều 1: Khách hàng luôn luôn đúng Điều 2: Nếu khách hàng sai hãy xem lại điều 1\n\nPage 5\n1. Tổng quan về marketing 5 a, Sự ra đời và phát triển của marketing  Marketing gắn liền với trao đổi hàng hoá  Cạnh tranh (bán, mua) càng gay gắt thì marketing càng hoàn thiện và phát triển  Khoa học marketing hình thành vào đầu thế kỷ XX  Ứng dụng marketing  Marketing kinh doanh: sản phẩm và dịch vụ  Marketing phi kinh doanh: chính phủ và tổ chức phi chính phủ, từ thiện  Marketing công nghệ số: Internet Marketing, Mobile Marketing\n\nPage 6\n1. Tổng quan về marketing 6 b, Khái niệm marketing Theo nghĩa rộng: Marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người\n\nPage 7\n1. Tổng quan về marketing 7 b, Khái niệm marketing (với chủ thể là người bán) “Marketing là quá trình làm việc với thị trường để thực hiện các cuộc trao đổi nhằm thỏa mãn những nhu cầu và mong muốn của con người”.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-001",
+      "repeatIndex": 3,
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "83956b40-7a95-4792-a6f9-cef628555651"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 1 Tổng quan về Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 2\nCHƯƠNG 1: TỔNG QUAN VỀ MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường\n\nPage 3\n3 Nội dung chính chương 1 Khái niệm marketing 1 Vai trò của marketing 2 Các quan điểm quản trị marketing 3\n\nPage 4\n4 Điều 1: Khách hàng luôn luôn đúng Điều 2: Nếu khách hàng sai hãy xem lại điều 1\n\nPage 5\n1. Tổng quan về marketing 5 a, Sự ra đời và phát triển của marketing  Marketing gắn liền với trao đổi hàng hoá  Cạnh tranh (bán, mua) càng gay gắt thì marketing càng hoàn thiện và phát triển  Khoa học marketing hình thành vào đầu thế kỷ XX  Ứng dụng marketing  Marketing kinh doanh: sản phẩm và dịch vụ  Marketing phi kinh doanh: chính phủ và tổ chức phi chính phủ, từ thiện  Marketing công nghệ số: Internet Marketing, Mobile Marketing\n\nPage 6\n1. Tổng quan về marketing 6 b, Khái niệm marketing Theo nghĩa rộng: Marketing là các hoạt động được thiết kế để tạo ra và thúc đẩy bất kỳ sự trao đổi nào nhằm thỏa mãn những nhu cầu và mong muốn của con người\n\nPage 7\n1. Tổng quan về marketing 7 b, Khái niệm marketing (với chủ thể là người bán) “Marketing là quá trình làm việc với thị trường để thực hiện các cuộc trao đổi nhằm thỏa mãn những nhu cầu và mong muốn của con người”.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatIndex": 1,
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "b3652218-28ad-4df9-8b95-b7d89585a3ca"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 1\nCHƯƠNG 2: HỆ THỐNG THÔNG TIN VÀ NGHIÊN CỨU MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường 1 4/9/2020\n\nPage 2\n2 Nội dung chính chương 2 Hệ thống thông tin marketing 1 Nghiên cứu marketing 1 2 4/9/2020\n\nPage 3\n1. HỆ THỐNG THÔNG TIN MARKETING 3 1.1. Tại sao phải hình thành hệ thống thông tin Marketing? Marketing địa phương Marketing toàn quốc Không đủ mua Đòi hỏi mua Cạnh tranh giá cả Cạnh tranh phi giá cả Những thông tin này bao gồm cả thông tin lịch sử , hiện tại , tương lai; thông tin bên trong và bên ngoài. 4/9/2020 Doanh nghiệp hiểu được : • khách hàng • các đối thủ cạnh tranh • tác động của môi trường đến DN • những điểm mạnh , điểm yếu của DN\n\nPage 4\n1. HỆ THỐNG THÔNG TIN MARKETING 4 1.2. Khái niệm MIS và Các bộ phận cấu thành MIS MIS là hệ thống hoạt động thường xuyên có sự tương tác giữa con người , thiết bị và các phương pháp dùng để thu thập , phân loại , phân tích, đánh giá và truyền đi những thông tin cần thiết chính xác kịp thời để người phụ trách lĩnh vực Marketing sử dụng chúng với mục đích thiết lập , tổ chức thực hiện , điều chỉnh và kiểm tra các kế hoạch marketing. * Khái niệm MIS (Marketing information system): 4/9/2020",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatIndex": 2,
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "b3652218-28ad-4df9-8b95-b7d89585a3ca"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 1\nCHƯƠNG 2: HỆ THỐNG THÔNG TIN VÀ NGHIÊN CỨU MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường 1 4/9/2020\n\nPage 2\n2 Nội dung chính chương 2 Hệ thống thông tin marketing 1 Nghiên cứu marketing 1 2 4/9/2020\n\nPage 3\n1. HỆ THỐNG THÔNG TIN MARKETING 3 1.1. Tại sao phải hình thành hệ thống thông tin Marketing? Marketing địa phương Marketing toàn quốc Không đủ mua Đòi hỏi mua Cạnh tranh giá cả Cạnh tranh phi giá cả Những thông tin này bao gồm cả thông tin lịch sử , hiện tại , tương lai; thông tin bên trong và bên ngoài. 4/9/2020 Doanh nghiệp hiểu được : • khách hàng • các đối thủ cạnh tranh • tác động của môi trường đến DN • những điểm mạnh , điểm yếu của DN\n\nPage 4\n1. HỆ THỐNG THÔNG TIN MARKETING 4 1.2. Khái niệm MIS và Các bộ phận cấu thành MIS MIS là hệ thống hoạt động thường xuyên có sự tương tác giữa con người , thiết bị và các phương pháp dùng để thu thập , phân loại , phân tích, đánh giá và truyền đi những thông tin cần thiết chính xác kịp thời để người phụ trách lĩnh vực Marketing sử dụng chúng với mục đích thiết lập , tổ chức thực hiện , điều chỉnh và kiểm tra các kế hoạch marketing. * Khái niệm MIS (Marketing information system): 4/9/2020",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatIndex": 3,
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "b3652218-28ad-4df9-8b95-b7d89585a3ca"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 1\nCHƯƠNG 2: HỆ THỐNG THÔNG TIN VÀ NGHIÊN CỨU MARKETING Marketing - Chìa khoá thành công trong kinh tế thị trường 1 4/9/2020\n\nPage 2\n2 Nội dung chính chương 2 Hệ thống thông tin marketing 1 Nghiên cứu marketing 1 2 4/9/2020\n\nPage 3\n1. HỆ THỐNG THÔNG TIN MARKETING 3 1.1. Tại sao phải hình thành hệ thống thông tin Marketing? Marketing địa phương Marketing toàn quốc Không đủ mua Đòi hỏi mua Cạnh tranh giá cả Cạnh tranh phi giá cả Những thông tin này bao gồm cả thông tin lịch sử , hiện tại , tương lai; thông tin bên trong và bên ngoài. 4/9/2020 Doanh nghiệp hiểu được : • khách hàng • các đối thủ cạnh tranh • tác động của môi trường đến DN • những điểm mạnh , điểm yếu của DN\n\nPage 4\n1. HỆ THỐNG THÔNG TIN MARKETING 4 1.2. Khái niệm MIS và Các bộ phận cấu thành MIS MIS là hệ thống hoạt động thường xuyên có sự tương tác giữa con người , thiết bị và các phương pháp dùng để thu thập , phân loại , phân tích, đánh giá và truyền đi những thông tin cần thiết chính xác kịp thời để người phụ trách lĩnh vực Marketing sử dụng chúng với mục đích thiết lập , tổ chức thực hiện , điều chỉnh và kiểm tra các kế hoạch marketing. * Khái niệm MIS (Marketing information system): 4/9/2020",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatIndex": 1,
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 7\n7 • Chiến lược marketing mục tiêu -Tập trung vào những khách hàng ưa thích giá trị mà DN có khả năng cung ứng tốt nhất - Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 8\n8 • Tiến trình thực hiện marketing mục tiêu Phân đoạn thị trường (Segmentation) •Xác định căn cứ phân đoạn và tiến hành phân đoạn thị trường. •Xác định đặc điểm của các đoạn thị trường. Lựa chọn TTMT (Targeting) •Đánh giá mức độ hấp dẫn từng đoạn thị trường. •Chọn số lượng thị trường mục tiêu. Định vị thị trường (Marketing Positioning) • Xác định vị thế DN trên từng đoạn thị trường mục tiêu. • Xây dựng chiến lược Marketing Mix cho thị trường mục tiêu. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 9\n Khái niệm  Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng. PHÂN ĐOẠN THỊ TRƯỜNG 2  Lợi ích: - DN có thể hiểu thấu đáo thị trường hơn - Xây dựng các chương trình marketing hiệu quả. - Mức độ thỏa mãn khách hàng tăng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatIndex": 2,
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 7\n7 • Chiến lược marketing mục tiêu -Tập trung vào những khách hàng ưa thích giá trị mà DN có khả năng cung ứng tốt nhất - Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 8\n8 • Tiến trình thực hiện marketing mục tiêu Phân đoạn thị trường (Segmentation) •Xác định căn cứ phân đoạn và tiến hành phân đoạn thị trường. •Xác định đặc điểm của các đoạn thị trường. Lựa chọn TTMT (Targeting) •Đánh giá mức độ hấp dẫn từng đoạn thị trường. •Chọn số lượng thị trường mục tiêu. Định vị thị trường (Marketing Positioning) • Xác định vị thế DN trên từng đoạn thị trường mục tiêu. • Xây dựng chiến lược Marketing Mix cho thị trường mục tiêu. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 9\n Khái niệm  Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng. PHÂN ĐOẠN THỊ TRƯỜNG 2  Lợi ích: - DN có thể hiểu thấu đáo thị trường hơn - Xây dựng các chương trình marketing hiệu quả. - Mức độ thỏa mãn khách hàng tăng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatIndex": 3,
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 7\n7 • Chiến lược marketing mục tiêu -Tập trung vào những khách hàng ưa thích giá trị mà DN có khả năng cung ứng tốt nhất - Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 8\n8 • Tiến trình thực hiện marketing mục tiêu Phân đoạn thị trường (Segmentation) •Xác định căn cứ phân đoạn và tiến hành phân đoạn thị trường. •Xác định đặc điểm của các đoạn thị trường. Lựa chọn TTMT (Targeting) •Đánh giá mức độ hấp dẫn từng đoạn thị trường. •Chọn số lượng thị trường mục tiêu. Định vị thị trường (Marketing Positioning) • Xác định vị thế DN trên từng đoạn thị trường mục tiêu. • Xây dựng chiến lược Marketing Mix cho thị trường mục tiêu. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 9\n Khái niệm  Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng. PHÂN ĐOẠN THỊ TRƯỜNG 2  Lợi ích: - DN có thể hiểu thấu đáo thị trường hơn - Xây dựng các chương trình marketing hiệu quả. - Mức độ thỏa mãn khách hàng tăng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatIndex": 1,
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 26\n Ba chiến lược xâm nhập thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Marketing tập trung  Nỗ lực marketing tập trung cho một đoạn thị trường mục tiêu  Dễ tạo vị thế vững chắc trên thị trường mục tiêu.  Rủi ro khi quy mô của phân đoạn thị trường giảm sút lớn và xuất hiện đtct mạnh  Phù hợp DN vừa và nhỏ Hệ thống Mar-Mix Thị trường tổng thể\n\nPage 27\n Khái niệm:  Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu . ĐỊNH VỊ THỊ TRƯỜNG 4\n\nPage 28\n Lý do phải định vị thị trường:  Nhận thức khách hàng không phải là vô hạn ĐỊNH VỊ THỊ TRƯỜNG 4  Định vị là công cụ cạnh tranh hữu hiệu  Do dung lượng lớn của các thông điệp truyền thông\n\nPage 29\n Các hoạt động trọng tâm của chiến lược định vị thị trường:  Tạo ra một hình ảnh cụ thể cho sản phẩm, nhãn hiệu trong tâm trí của khách hàng mục tiêu. ĐỊNH VỊ THỊ TRƯỜNG 4  Lựa chọn vị thế của SP của DN trên TT mục tiêu  Tạo sự khác biệt cho SP, nhãn hiệu.  Lựa chọn và khuếch trương những điểm khác biệt có ý nghĩa",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatIndex": 2,
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 26\n Ba chiến lược xâm nhập thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Marketing tập trung  Nỗ lực marketing tập trung cho một đoạn thị trường mục tiêu  Dễ tạo vị thế vững chắc trên thị trường mục tiêu.  Rủi ro khi quy mô của phân đoạn thị trường giảm sút lớn và xuất hiện đtct mạnh  Phù hợp DN vừa và nhỏ Hệ thống Mar-Mix Thị trường tổng thể\n\nPage 27\n Khái niệm:  Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu . ĐỊNH VỊ THỊ TRƯỜNG 4\n\nPage 28\n Lý do phải định vị thị trường:  Nhận thức khách hàng không phải là vô hạn ĐỊNH VỊ THỊ TRƯỜNG 4  Định vị là công cụ cạnh tranh hữu hiệu  Do dung lượng lớn của các thông điệp truyền thông\n\nPage 29\n Các hoạt động trọng tâm của chiến lược định vị thị trường:  Tạo ra một hình ảnh cụ thể cho sản phẩm, nhãn hiệu trong tâm trí của khách hàng mục tiêu. ĐỊNH VỊ THỊ TRƯỜNG 4  Lựa chọn vị thế của SP của DN trên TT mục tiêu  Tạo sự khác biệt cho SP, nhãn hiệu.  Lựa chọn và khuếch trương những điểm khác biệt có ý nghĩa",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatIndex": 3,
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 26\n Ba chiến lược xâm nhập thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Marketing tập trung  Nỗ lực marketing tập trung cho một đoạn thị trường mục tiêu  Dễ tạo vị thế vững chắc trên thị trường mục tiêu.  Rủi ro khi quy mô của phân đoạn thị trường giảm sút lớn và xuất hiện đtct mạnh  Phù hợp DN vừa và nhỏ Hệ thống Mar-Mix Thị trường tổng thể\n\nPage 27\n Khái niệm:  Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu . ĐỊNH VỊ THỊ TRƯỜNG 4\n\nPage 28\n Lý do phải định vị thị trường:  Nhận thức khách hàng không phải là vô hạn ĐỊNH VỊ THỊ TRƯỜNG 4  Định vị là công cụ cạnh tranh hữu hiệu  Do dung lượng lớn của các thông điệp truyền thông\n\nPage 29\n Các hoạt động trọng tâm của chiến lược định vị thị trường:  Tạo ra một hình ảnh cụ thể cho sản phẩm, nhãn hiệu trong tâm trí của khách hàng mục tiêu. ĐỊNH VỊ THỊ TRƯỜNG 4  Lựa chọn vị thế của SP của DN trên TT mục tiêu  Tạo sự khác biệt cho SP, nhãn hiệu.  Lựa chọn và khuếch trương những điểm khác biệt có ý nghĩa",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatIndex": 1,
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "db0d7ad8-c2e1-4002-89af-0bc746b78462"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n1. HỆ THỐNG THÔNG TIN MARKETING 5 * Các bộ phận cấu thành MIS Thông tin Marketing Môi trường Marketing - Các thông tin về thị trường (khách hàng mục tiêu) - Các nhà cung cấp - Các đối thủ cạnh tranh - Công chúng - Thông tin nội bộ - Các nhân tố vĩ mô của môi trường Những người quản trị Marketing - Phân tích - Lập kế hoạch - Thực hiện - Kiểm tra quá trình thực hiện Hệ thống thông tin Hệ thống báo cáo nội bộ Hệ thống nghiên cứu Marketing Hệ thống thu thập thông tin Marketing Thường xuyên bên ngoài Hệ thống phân tích thông tin Marketing Những quyết định và sự giao tiếp Marketing Thông tin Marketing 4/9/2020 1.2. Khái niệm MIS và Các bộ phận cấu thành MIS\n\nPage 6\n2. NGHIÊN CỨU MARKETING 2.1. Khái niệm : Nghiên cứu marketing là việc xác định một cách có hệ thống những thông tin cần thiết về hoàn cảnh Marketing đứng trước công ty; là thu thập , phân tích và báo cáo kết quả về các thông tin đó . 4/9/2020 6\n\nPage 7\n2. NGHIÊN CỨU MARKETING 2. 2 . Qúa trình nghiên cứu marketing: Phát hiện vấn đề và hình thành mục tiêu nghiên cứu Xây dựng kế hoạch nghiên cứu Thu thập thông tin Phân tích thông tin đã thu thập Báo cáo kết quả 4/9/2020 7",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatIndex": 2,
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "db0d7ad8-c2e1-4002-89af-0bc746b78462"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n1. HỆ THỐNG THÔNG TIN MARKETING 5 * Các bộ phận cấu thành MIS Thông tin Marketing Môi trường Marketing - Các thông tin về thị trường (khách hàng mục tiêu) - Các nhà cung cấp - Các đối thủ cạnh tranh - Công chúng - Thông tin nội bộ - Các nhân tố vĩ mô của môi trường Những người quản trị Marketing - Phân tích - Lập kế hoạch - Thực hiện - Kiểm tra quá trình thực hiện Hệ thống thông tin Hệ thống báo cáo nội bộ Hệ thống nghiên cứu Marketing Hệ thống thu thập thông tin Marketing Thường xuyên bên ngoài Hệ thống phân tích thông tin Marketing Những quyết định và sự giao tiếp Marketing Thông tin Marketing 4/9/2020 1.2. Khái niệm MIS và Các bộ phận cấu thành MIS\n\nPage 6\n2. NGHIÊN CỨU MARKETING 2.1. Khái niệm : Nghiên cứu marketing là việc xác định một cách có hệ thống những thông tin cần thiết về hoàn cảnh Marketing đứng trước công ty; là thu thập , phân tích và báo cáo kết quả về các thông tin đó . 4/9/2020 6\n\nPage 7\n2. NGHIÊN CỨU MARKETING 2. 2 . Qúa trình nghiên cứu marketing: Phát hiện vấn đề và hình thành mục tiêu nghiên cứu Xây dựng kế hoạch nghiên cứu Thu thập thông tin Phân tích thông tin đã thu thập Báo cáo kết quả 4/9/2020 7",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatIndex": 3,
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "db0d7ad8-c2e1-4002-89af-0bc746b78462"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 2 Hệ thống thông tin và nghiên cứu Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n1. HỆ THỐNG THÔNG TIN MARKETING 5 * Các bộ phận cấu thành MIS Thông tin Marketing Môi trường Marketing - Các thông tin về thị trường (khách hàng mục tiêu) - Các nhà cung cấp - Các đối thủ cạnh tranh - Công chúng - Thông tin nội bộ - Các nhân tố vĩ mô của môi trường Những người quản trị Marketing - Phân tích - Lập kế hoạch - Thực hiện - Kiểm tra quá trình thực hiện Hệ thống thông tin Hệ thống báo cáo nội bộ Hệ thống nghiên cứu Marketing Hệ thống thu thập thông tin Marketing Thường xuyên bên ngoài Hệ thống phân tích thông tin Marketing Những quyết định và sự giao tiếp Marketing Thông tin Marketing 4/9/2020 1.2. Khái niệm MIS và Các bộ phận cấu thành MIS\n\nPage 6\n2. NGHIÊN CỨU MARKETING 2.1. Khái niệm : Nghiên cứu marketing là việc xác định một cách có hệ thống những thông tin cần thiết về hoàn cảnh Marketing đứng trước công ty; là thu thập , phân tích và báo cáo kết quả về các thông tin đó . 4/9/2020 6\n\nPage 7\n2. NGHIÊN CỨU MARKETING 2. 2 . Qúa trình nghiên cứu marketing: Phát hiện vấn đề và hình thành mục tiêu nghiên cứu Xây dựng kế hoạch nghiên cứu Thu thập thông tin Phân tích thông tin đã thu thập Báo cáo kết quả 4/9/2020 7",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatIndex": 1,
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n5 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.2. Khái niệm môi trường marketing  Thành phần thuộc môi trường marketing: các tác nhân bên trong DN (ngoài bộ phận marketing) và bên ngoài DN (môi trường vi mô, vĩ mô)  Đặc điểm các tác nhân : tác động tốt hoặc không tốt đến DN  Bản chất: là môi trường KD của DN\n\nPage 6\n6 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.3. Mục tiêu nghiên cứu môi trường marketing  Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro  Đánh giá khách quan năng lực DN  Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro\n\nPage 7\n7 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.4. Phân loại môi trường marketing Môi trường marketing vi mô Môi trường marketing vĩ mô Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN Gồm: - Các lực lượng bên trong DN - Các lực lượng bên ngoài DN - DN có khả năng tác động ngược trở lại - Mức độ tác động phụ thuộc vào quy mô, vị thế và năng lực cạnh tranh của DN - Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro Bao gồm các yếu tố, lực lượng mang tín",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatIndex": 2,
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n5 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.2. Khái niệm môi trường marketing  Thành phần thuộc môi trường marketing: các tác nhân bên trong DN (ngoài bộ phận marketing) và bên ngoài DN (môi trường vi mô, vĩ mô)  Đặc điểm các tác nhân : tác động tốt hoặc không tốt đến DN  Bản chất: là môi trường KD của DN\n\nPage 6\n6 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.3. Mục tiêu nghiên cứu môi trường marketing  Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro  Đánh giá khách quan năng lực DN  Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro\n\nPage 7\n7 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.4. Phân loại môi trường marketing Môi trường marketing vi mô Môi trường marketing vĩ mô Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN Gồm: - Các lực lượng bên trong DN - Các lực lượng bên ngoài DN - DN có khả năng tác động ngược trở lại - Mức độ tác động phụ thuộc vào quy mô, vị thế và năng lực cạnh tranh của DN - Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro Bao gồm các yếu tố, lực lượng mang tín",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatIndex": 3,
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n5 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.2. Khái niệm môi trường marketing  Thành phần thuộc môi trường marketing: các tác nhân bên trong DN (ngoài bộ phận marketing) và bên ngoài DN (môi trường vi mô, vĩ mô)  Đặc điểm các tác nhân : tác động tốt hoặc không tốt đến DN  Bản chất: là môi trường KD của DN\n\nPage 6\n6 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.3. Mục tiêu nghiên cứu môi trường marketing  Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro  Đánh giá khách quan năng lực DN  Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro\n\nPage 7\n7 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.4. Phân loại môi trường marketing Môi trường marketing vi mô Môi trường marketing vĩ mô Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN Gồm: - Các lực lượng bên trong DN - Các lực lượng bên ngoài DN - DN có khả năng tác động ngược trở lại - Mức độ tác động phụ thuộc vào quy mô, vị thế và năng lực cạnh tranh của DN - Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro Bao gồm các yếu tố, lực lượng mang tín",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatIndex": 1,
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "aa866e58-e48d-44c4-8000-a35e08cf2514"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf\nNội dung: Page 15\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 15  Là nội dung không thể thiếu trong việc xác định thị trường mục tiêu; xây dựng chiến lược định vị và marketing mix  Người làm marketing phải cố gắng học theo nền văn hóa của đối tác, của khách hàng mục tiêu khi kinh doanh ở những thị trường thuộc nền văn hóa khác  Cần cập nhập những biến đổi về văn hóa của thị trường mục tiêu Một số nguyên tắc chung khi nghiên cứu ảnh hưởng của văn hóa trong hoạt động marketing:\n\nPage 16\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 16  Những nhân tố mang tính chất xã hội: Xã hội - Giai tầng XH - Nhóm tham khảo - Gia đình - Vai trò và địa vị xã hội Là những nhân tố gắn liền với hành vi của người tiêu dùng. Người làm marketing sẽ không thể hiểu được hành vi của NTD nếu tách họ khỏi cộng đồng xã hội của họ",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatIndex": 2,
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "aa866e58-e48d-44c4-8000-a35e08cf2514"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf\nNội dung: Page 15\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 15  Là nội dung không thể thiếu trong việc xác định thị trường mục tiêu; xây dựng chiến lược định vị và marketing mix  Người làm marketing phải cố gắng học theo nền văn hóa của đối tác, của khách hàng mục tiêu khi kinh doanh ở những thị trường thuộc nền văn hóa khác  Cần cập nhập những biến đổi về văn hóa của thị trường mục tiêu Một số nguyên tắc chung khi nghiên cứu ảnh hưởng của văn hóa trong hoạt động marketing:\n\nPage 16\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 16  Những nhân tố mang tính chất xã hội: Xã hội - Giai tầng XH - Nhóm tham khảo - Gia đình - Vai trò và địa vị xã hội Là những nhân tố gắn liền với hành vi của người tiêu dùng. Người làm marketing sẽ không thể hiểu được hành vi của NTD nếu tách họ khỏi cộng đồng xã hội của họ",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatIndex": 3,
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "aa866e58-e48d-44c4-8000-a35e08cf2514"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf\nNội dung: Page 15\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 15  Là nội dung không thể thiếu trong việc xác định thị trường mục tiêu; xây dựng chiến lược định vị và marketing mix  Người làm marketing phải cố gắng học theo nền văn hóa của đối tác, của khách hàng mục tiêu khi kinh doanh ở những thị trường thuộc nền văn hóa khác  Cần cập nhập những biến đổi về văn hóa của thị trường mục tiêu Một số nguyên tắc chung khi nghiên cứu ảnh hưởng của văn hóa trong hoạt động marketing:\n\nPage 16\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 16  Những nhân tố mang tính chất xã hội: Xã hội - Giai tầng XH - Nhóm tham khảo - Gia đình - Vai trò và địa vị xã hội Là những nhân tố gắn liền với hành vi của người tiêu dùng. Người làm marketing sẽ không thể hiểu được hành vi của NTD nếu tách họ khỏi cộng đồng xã hội của họ",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatIndex": 1,
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatIndex": 2,
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatIndex": 3,
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatIndex": 1,
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n5 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.2. Khái niệm môi trường marketing  Thành phần thuộc môi trường marketing: các tác nhân bên trong DN (ngoài bộ phận marketing) và bên ngoài DN (môi trường vi mô, vĩ mô)  Đặc điểm các tác nhân : tác động tốt hoặc không tốt đến DN  Bản chất: là môi trường KD của DN\n\nPage 6\n6 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.3. Mục tiêu nghiên cứu môi trường marketing  Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro  Đánh giá khách quan năng lực DN  Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro\n\nPage 7\n7 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.4. Phân loại môi trường marketing Môi trường marketing vi mô Môi trường marketing vĩ mô Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN Gồm: - Các lực lượng bên trong DN - Các lực lượng bên ngoài DN - DN có khả năng tác động ngược trở lại - Mức độ tác động phụ thuộc vào quy mô, vị thế và năng lực cạnh tranh của DN - Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro Bao gồm các yếu tố, lực lượng mang tín",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatIndex": 2,
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n5 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.2. Khái niệm môi trường marketing  Thành phần thuộc môi trường marketing: các tác nhân bên trong DN (ngoài bộ phận marketing) và bên ngoài DN (môi trường vi mô, vĩ mô)  Đặc điểm các tác nhân : tác động tốt hoặc không tốt đến DN  Bản chất: là môi trường KD của DN\n\nPage 6\n6 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.3. Mục tiêu nghiên cứu môi trường marketing  Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro  Đánh giá khách quan năng lực DN  Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro\n\nPage 7\n7 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.4. Phân loại môi trường marketing Môi trường marketing vi mô Môi trường marketing vĩ mô Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN Gồm: - Các lực lượng bên trong DN - Các lực lượng bên ngoài DN - DN có khả năng tác động ngược trở lại - Mức độ tác động phụ thuộc vào quy mô, vị thế và năng lực cạnh tranh của DN - Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro Bao gồm các yếu tố, lực lượng mang tín",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatIndex": 3,
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "7b75fddc-f029-43dd-a8ed-116c5acff33f"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 3 Môi trường Marketing - Lê Thị Hải Hà.pdf\nNội dung: Page 5\n5 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.2. Khái niệm môi trường marketing  Thành phần thuộc môi trường marketing: các tác nhân bên trong DN (ngoài bộ phận marketing) và bên ngoài DN (môi trường vi mô, vĩ mô)  Đặc điểm các tác nhân : tác động tốt hoặc không tốt đến DN  Bản chất: là môi trường KD của DN\n\nPage 6\n6 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.3. Mục tiêu nghiên cứu môi trường marketing  Giúp các nhà quản trị dự báo chính xác cơ hội, rủi ro  Đánh giá khách quan năng lực DN  Đề xuất các giải pháp marketing có tính khả thi; tận dụng được những cơ hội và giảm thiểu rủi ro\n\nPage 7\n7 1. TỔNG QUAN VỀ MÔI TRƯỜNG MARKETING 1.4. Phân loại môi trường marketing Môi trường marketing vi mô Môi trường marketing vĩ mô Là những lực lượng, những yếu tố có quan hệ trực tiếp với từng DN và tác động đến khả năng phục vụ khách hàng của DN Gồm: - Các lực lượng bên trong DN - Các lực lượng bên ngoài DN - DN có khả năng tác động ngược trở lại - Mức độ tác động phụ thuộc vào quy mô, vị thế và năng lực cạnh tranh của DN - Phạm vi ảnh hưởng rộng - Không ngừng thay đổi - Một DN cá biệt khó có thể kiểm soát được - Là nguồn gốc của mọi cơ hội & rủi ro Bao gồm các yếu tố, lực lượng mang tín",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatIndex": 1,
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "5d87a558-aa4c-4511-8a30-5f21b67bc013",
+        "0eeecfc2-412e-47ee-97c9-15515a1cc8c2"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 14\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quảng cáo  Bản chất : Là những hình thức truyền thông không trực tiếp, phi cá nhân, được thực hiện thông qua các phương tiện truyền tin phải trả tiền và các chủ thể quảng cáo phải trả chi phí  Hình thức, Ví dụ:  Phát thanh, truyền hình, báo chí, quảng cáo ngoài trời…\n\nPage 15\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quảng cáo  Ưu điểm:  Có thể xúc tiến với nhiều khách hàng trong cùng một thời gian  Rất tốt trong việc tạo ra các hình ảnh về nhãn hiệu  Tính năng động và sự phong phú của phương tiện để lựa chọn cao  Nhược điểm:  Quảng cáo cho nhiều khách hàng không phải là khách hàng tiềm năng (lãng phí tiền)  Thời gian quảng cáo thường ngắn ngủi  Các khách hàng thường dễ dàng và nhanh chóng lãng quên quảng cáo\n\nPage 16\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Khuyến mại  Bản chất : là tất cả các biện pháp tác động tức thời ngắn hạn để khuyến khích việc dùng thử hoặc mua nhiều hơn sản phẩm nhờ cung cấp những lợi ích bổ sung cho khách hàng .  Hình thức :  Thi , trò chơi , xổ số  Phiếu thưởng  Phiếu mua hàng\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 19\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Khuyến mại  Ưu điểm:  Có thể dễ dàng kết hợp với các công cụ xúc tiến khuyếch trương khác  Có hiệu quả để thay đổi nhiều hành vi người tiêu dùng  Nhược điểm:  Chỉ có ảnh hưởng ngắn hạn  Các đối thủ cạnh tranh dễ dàng bắt chước  Có thể gây ảnh hưởng đến hình ảnh nhãn hiệu và lợi nhuận\n\nPage 20\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quan hệ công chúng  Bản chất : là việc sử dụng những phương tiện truyền thông đại chúng truyền tin không mất tiền về sản phẩm và doanh nghiệp tới các khách hàng để đạt mục tiêu cụ thể của doanh nghiệp .  Hình thức: Hoạt động tài trợ, từ thiện, vận động hành lang, tổ chức sự kiện…  Ví dụ:  Honda:…….?  Viettel:…….? Đỉnh cao của quan hệ công chúng khiến cho bên thứ 3 và khách hàng tự nguyện nói tốt về sản phẩm , doanh nghiệp . Trong khi đó , Quảng là tự nói tốt về chính mình .",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatIndex": 2,
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "5d87a558-aa4c-4511-8a30-5f21b67bc013",
+        "0eeecfc2-412e-47ee-97c9-15515a1cc8c2"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 14\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quảng cáo  Bản chất : Là những hình thức truyền thông không trực tiếp, phi cá nhân, được thực hiện thông qua các phương tiện truyền tin phải trả tiền và các chủ thể quảng cáo phải trả chi phí  Hình thức, Ví dụ:  Phát thanh, truyền hình, báo chí, quảng cáo ngoài trời…\n\nPage 15\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quảng cáo  Ưu điểm:  Có thể xúc tiến với nhiều khách hàng trong cùng một thời gian  Rất tốt trong việc tạo ra các hình ảnh về nhãn hiệu  Tính năng động và sự phong phú của phương tiện để lựa chọn cao  Nhược điểm:  Quảng cáo cho nhiều khách hàng không phải là khách hàng tiềm năng (lãng phí tiền)  Thời gian quảng cáo thường ngắn ngủi  Các khách hàng thường dễ dàng và nhanh chóng lãng quên quảng cáo\n\nPage 16\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Khuyến mại  Bản chất : là tất cả các biện pháp tác động tức thời ngắn hạn để khuyến khích việc dùng thử hoặc mua nhiều hơn sản phẩm nhờ cung cấp những lợi ích bổ sung cho khách hàng .  Hình thức :  Thi , trò chơi , xổ số  Phiếu thưởng  Phiếu mua hàng\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 19\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Khuyến mại  Ưu điểm:  Có thể dễ dàng kết hợp với các công cụ xúc tiến khuyếch trương khác  Có hiệu quả để thay đổi nhiều hành vi người tiêu dùng  Nhược điểm:  Chỉ có ảnh hưởng ngắn hạn  Các đối thủ cạnh tranh dễ dàng bắt chước  Có thể gây ảnh hưởng đến hình ảnh nhãn hiệu và lợi nhuận\n\nPage 20\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quan hệ công chúng  Bản chất : là việc sử dụng những phương tiện truyền thông đại chúng truyền tin không mất tiền về sản phẩm và doanh nghiệp tới các khách hàng để đạt mục tiêu cụ thể của doanh nghiệp .  Hình thức: Hoạt động tài trợ, từ thiện, vận động hành lang, tổ chức sự kiện…  Ví dụ:  Honda:…….?  Viettel:…….? Đỉnh cao của quan hệ công chúng khiến cho bên thứ 3 và khách hàng tự nguyện nói tốt về sản phẩm , doanh nghiệp . Trong khi đó , Quảng là tự nói tốt về chính mình .",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatIndex": 3,
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "5d87a558-aa4c-4511-8a30-5f21b67bc013",
+        "0eeecfc2-412e-47ee-97c9-15515a1cc8c2"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 14\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quảng cáo  Bản chất : Là những hình thức truyền thông không trực tiếp, phi cá nhân, được thực hiện thông qua các phương tiện truyền tin phải trả tiền và các chủ thể quảng cáo phải trả chi phí  Hình thức, Ví dụ:  Phát thanh, truyền hình, báo chí, quảng cáo ngoài trời…\n\nPage 15\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quảng cáo  Ưu điểm:  Có thể xúc tiến với nhiều khách hàng trong cùng một thời gian  Rất tốt trong việc tạo ra các hình ảnh về nhãn hiệu  Tính năng động và sự phong phú của phương tiện để lựa chọn cao  Nhược điểm:  Quảng cáo cho nhiều khách hàng không phải là khách hàng tiềm năng (lãng phí tiền)  Thời gian quảng cáo thường ngắn ngủi  Các khách hàng thường dễ dàng và nhanh chóng lãng quên quảng cáo\n\nPage 16\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Khuyến mại  Bản chất : là tất cả các biện pháp tác động tức thời ngắn hạn để khuyến khích việc dùng thử hoặc mua nhiều hơn sản phẩm nhờ cung cấp những lợi ích bổ sung cho khách hàng .  Hình thức :  Thi , trò chơi , xổ số  Phiếu thưởng  Phiếu mua hàng\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 19\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Khuyến mại  Ưu điểm:  Có thể dễ dàng kết hợp với các công cụ xúc tiến khuyếch trương khác  Có hiệu quả để thay đổi nhiều hành vi người tiêu dùng  Nhược điểm:  Chỉ có ảnh hưởng ngắn hạn  Các đối thủ cạnh tranh dễ dàng bắt chước  Có thể gây ảnh hưởng đến hình ảnh nhãn hiệu và lợi nhuận\n\nPage 20\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Quan hệ công chúng  Bản chất : là việc sử dụng những phương tiện truyền thông đại chúng truyền tin không mất tiền về sản phẩm và doanh nghiệp tới các khách hàng để đạt mục tiêu cụ thể của doanh nghiệp .  Hình thức: Hoạt động tài trợ, từ thiện, vận động hành lang, tổ chức sự kiện…  Ví dụ:  Honda:…….?  Viettel:…….? Đỉnh cao của quan hệ công chúng khiến cho bên thứ 3 và khách hàng tự nguyện nói tốt về sản phẩm , doanh nghiệp . Trong khi đó , Quảng là tự nói tốt về chính mình .",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatIndex": 1,
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatIndex": 2,
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatIndex": 3,
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatIndex": 1,
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatIndex": 2,
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatIndex": 3,
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "9dec711f-3390-4262-bebf-2d70324d6f3e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatIndex": 1,
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatIndex": 2,
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatIndex": 3,
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatIndex": 1,
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "b0d7301e-0497-4801-b82c-3e3c228722f4"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf\nNội dung: Page 25\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 25  Những nhân tố thuộc về tâm lý:  Niềm tin : là những nhận định chứa đựng những ý nghĩa cụ thể về sự vật hoặc hiện tượng mà mỗi con người có được.  Quan điểm : là tập hợp những đánh giá, cảm xúc và khuynh hướng hành vi có tính nhất quán về những già diễn ra trong cuộc sống của mỗi con người.  Sự hiểu biết : là trình độ của con người về cuộc sống\n\nPage 26\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.4. Quá trình thông qua quyết định mua của NTD 26 Tình huống: Bộ máy vi tính có giá hơn 10 triệu đồng - Trường hợp chưa mua: Bạn sẽ tiến hành mua qua những bước thế nào? - Trường hợp đã mua: Kể lại các bước đã mua hàng của bạn?\n\nPage 27\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.4. Quá trình thông qua quyết định mua của NTD 27 •Mua là 1 quá trình. •Trong mỗi bước, NTD phải có những quyết định cụ thể được xem như là những bậc thang của nhận thức •Năm giai đoạn của quyết định mua mô tả tổng quát và đầy đủ hành vi mua mang tính chất lý thuyết. Nhận biết nhu cầu Đánh giá các phương án Tìm kiếm thông tin Quyết định mua Đánh giá sau mua",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatIndex": 2,
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "b0d7301e-0497-4801-b82c-3e3c228722f4"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf\nNội dung: Page 25\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 25  Những nhân tố thuộc về tâm lý:  Niềm tin : là những nhận định chứa đựng những ý nghĩa cụ thể về sự vật hoặc hiện tượng mà mỗi con người có được.  Quan điểm : là tập hợp những đánh giá, cảm xúc và khuynh hướng hành vi có tính nhất quán về những già diễn ra trong cuộc sống của mỗi con người.  Sự hiểu biết : là trình độ của con người về cuộc sống\n\nPage 26\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.4. Quá trình thông qua quyết định mua của NTD 26 Tình huống: Bộ máy vi tính có giá hơn 10 triệu đồng - Trường hợp chưa mua: Bạn sẽ tiến hành mua qua những bước thế nào? - Trường hợp đã mua: Kể lại các bước đã mua hàng của bạn?\n\nPage 27\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.4. Quá trình thông qua quyết định mua của NTD 27 •Mua là 1 quá trình. •Trong mỗi bước, NTD phải có những quyết định cụ thể được xem như là những bậc thang của nhận thức •Năm giai đoạn của quyết định mua mô tả tổng quát và đầy đủ hành vi mua mang tính chất lý thuyết. Nhận biết nhu cầu Đánh giá các phương án Tìm kiếm thông tin Quyết định mua Đánh giá sau mua",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatIndex": 3,
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "b0d7301e-0497-4801-b82c-3e3c228722f4"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 4 Hành vi mua của khách hàng - Lê Thị Hải Hà.pdf\nNội dung: Page 25\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.3. Những nhân tố cơ bản ảnh hưởng đến hành vi mua của NTD 25  Những nhân tố thuộc về tâm lý:  Niềm tin : là những nhận định chứa đựng những ý nghĩa cụ thể về sự vật hoặc hiện tượng mà mỗi con người có được.  Quan điểm : là tập hợp những đánh giá, cảm xúc và khuynh hướng hành vi có tính nhất quán về những già diễn ra trong cuộc sống của mỗi con người.  Sự hiểu biết : là trình độ của con người về cuộc sống\n\nPage 26\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.4. Quá trình thông qua quyết định mua của NTD 26 Tình huống: Bộ máy vi tính có giá hơn 10 triệu đồng - Trường hợp chưa mua: Bạn sẽ tiến hành mua qua những bước thế nào? - Trường hợp đã mua: Kể lại các bước đã mua hàng của bạn?\n\nPage 27\n1. THỊ TRƯỜNG NGƯỜI TIÊU DÙNG VÀ HÀNH VI MUA CỦA NTD 1.4. Quá trình thông qua quyết định mua của NTD 27 •Mua là 1 quá trình. •Trong mỗi bước, NTD phải có những quyết định cụ thể được xem như là những bậc thang của nhận thức •Năm giai đoạn của quyết định mua mô tả tổng quát và đầy đủ hành vi mua mang tính chất lý thuyết. Nhận biết nhu cầu Đánh giá các phương án Tìm kiếm thông tin Quyết định mua Đánh giá sau mua",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatIndex": 1,
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790",
+        "9dec711f-3390-4262-bebf-2d70324d6f3e",
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 7\n7 • Chiến lược marketing mục tiêu -Tập trung vào những khách hàng ưa thích giá trị mà DN có khả năng cung ứng tốt nhất - Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 8\n8 • Tiến trình thực hiện marketing mục tiêu Phân đoạn thị trường (Segmentation) •Xác định căn cứ phân đoạn và tiến hành phân đoạn thị trường. •Xác định đặc điểm của các đoạn thị trường. Lựa chọn TTMT (Targeting) •Đánh giá mức độ hấp dẫn từng đoạn thị trường. •Chọn số lượng thị trường mục tiêu. Định vị thị trường (Marketing Positioning) • Xác định vị thế DN trên từng đoạn thị trường mục tiêu. • Xây dựng chiến lược Marketing Mix cho thị trường mục tiêu. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 9\n Khái niệm  Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng. PHÂN ĐOẠN THỊ TRƯỜNG 2  Lợi ích: - DN có thể hiểu thấu đáo thị trường hơn - Xây dựng các chương trình marketing hiệu quả. - Mức độ thỏa mãn khách hàng tăng\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 26\n Ba chiến lược xâm nhập thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Marketing tập trung  Nỗ lực marketing tập trung cho một đoạn thị trường mục tiêu  Dễ tạo vị thế vững chắc trên thị trường mục tiêu.  Rủi ro khi quy mô của phân đoạn thị trường giảm sút lớn và xuất hiện đtct mạnh  Phù hợp DN vừa và nhỏ Hệ thống Mar-Mix Thị trường tổng thể\n\nPage 27\n Khái niệm:  Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu . ĐỊNH VỊ THỊ TRƯỜNG 4\n\nPage 28\n Lý do phải định vị thị trường:  Nhận thức khách hàng không phải là vô hạn ĐỊNH VỊ THỊ TRƯỜNG 4  Định vị là công cụ cạnh tranh hữu hiệu  Do dung lượng lớn của các thông điệp truyền thông\n\nPage 29\n Các hoạt động trọng tâm của chiến lược định vị thị trường:  Tạo ra một hình ảnh cụ thể cho sản phẩm, nhãn hiệu trong tâm trí của khách hàng mục tiêu. ĐỊNH VỊ THỊ TRƯỜNG 4  Lựa chọn vị thế của SP của DN trên TT mục tiêu  Tạo sự khác biệt cho SP, nhãn hiệu.  Lựa chọn và khuếch trương những điểm khác biệt có ý nghĩa",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatIndex": 2,
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790",
+        "9dec711f-3390-4262-bebf-2d70324d6f3e",
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 7\n7 • Chiến lược marketing mục tiêu -Tập trung vào những khách hàng ưa thích giá trị mà DN có khả năng cung ứng tốt nhất - Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 8\n8 • Tiến trình thực hiện marketing mục tiêu Phân đoạn thị trường (Segmentation) •Xác định căn cứ phân đoạn và tiến hành phân đoạn thị trường. •Xác định đặc điểm của các đoạn thị trường. Lựa chọn TTMT (Targeting) •Đánh giá mức độ hấp dẫn từng đoạn thị trường. •Chọn số lượng thị trường mục tiêu. Định vị thị trường (Marketing Positioning) • Xác định vị thế DN trên từng đoạn thị trường mục tiêu. • Xây dựng chiến lược Marketing Mix cho thị trường mục tiêu. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 9\n Khái niệm  Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng. PHÂN ĐOẠN THỊ TRƯỜNG 2  Lợi ích: - DN có thể hiểu thấu đáo thị trường hơn - Xây dựng các chương trình marketing hiệu quả. - Mức độ thỏa mãn khách hàng tăng\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 26\n Ba chiến lược xâm nhập thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Marketing tập trung  Nỗ lực marketing tập trung cho một đoạn thị trường mục tiêu  Dễ tạo vị thế vững chắc trên thị trường mục tiêu.  Rủi ro khi quy mô của phân đoạn thị trường giảm sút lớn và xuất hiện đtct mạnh  Phù hợp DN vừa và nhỏ Hệ thống Mar-Mix Thị trường tổng thể\n\nPage 27\n Khái niệm:  Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu . ĐỊNH VỊ THỊ TRƯỜNG 4\n\nPage 28\n Lý do phải định vị thị trường:  Nhận thức khách hàng không phải là vô hạn ĐỊNH VỊ THỊ TRƯỜNG 4  Định vị là công cụ cạnh tranh hữu hiệu  Do dung lượng lớn của các thông điệp truyền thông\n\nPage 29\n Các hoạt động trọng tâm của chiến lược định vị thị trường:  Tạo ra một hình ảnh cụ thể cho sản phẩm, nhãn hiệu trong tâm trí của khách hàng mục tiêu. ĐỊNH VỊ THỊ TRƯỜNG 4  Lựa chọn vị thế của SP của DN trên TT mục tiêu  Tạo sự khác biệt cho SP, nhãn hiệu.  Lựa chọn và khuếch trương những điểm khác biệt có ý nghĩa",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatIndex": 3,
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "6fcf2412-2a1d-4e25-ab0f-cabf1c1d4790",
+        "9dec711f-3390-4262-bebf-2d70324d6f3e",
+        "2bf04dfa-9e51-4f7e-9157-e05528592b6d"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 7\n7 • Chiến lược marketing mục tiêu -Tập trung vào những khách hàng ưa thích giá trị mà DN có khả năng cung ứng tốt nhất - Phân đoạn thị trường → lựa chọn thị trường mục tiêu → định vị thị trường. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 8\n8 • Tiến trình thực hiện marketing mục tiêu Phân đoạn thị trường (Segmentation) •Xác định căn cứ phân đoạn và tiến hành phân đoạn thị trường. •Xác định đặc điểm của các đoạn thị trường. Lựa chọn TTMT (Targeting) •Đánh giá mức độ hấp dẫn từng đoạn thị trường. •Chọn số lượng thị trường mục tiêu. Định vị thị trường (Marketing Positioning) • Xác định vị thế DN trên từng đoạn thị trường mục tiêu. • Xây dựng chiến lược Marketing Mix cho thị trường mục tiêu. TỔNG QUAN 1  Thực chất của marketing mục tiêu\n\nPage 9\n Khái niệm  Là quá trình phân chia thị trường tổng thể thành các nhóm trên cơ sở những đặc điểm khác biệt về nhu cầu, ước muốn và các đặc tính hay hành vi khách hàng. PHÂN ĐOẠN THỊ TRƯỜNG 2  Lợi ích: - DN có thể hiểu thấu đáo thị trường hơn - Xây dựng các chương trình marketing hiệu quả. - Mức độ thỏa mãn khách hàng tăng\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 10\n Yêu cầu:  Đo lường được PHÂN ĐOẠN THỊ TRƯỜNG 2  Có quy mô đủ lớn  Có thể phân biệt được  Có tính khả thi\n\nPage 11\n Cơ sở phân đoạn thị trường:  Tiêu thức địa lý: vùng, địa dư, khí hậu... PHÂN ĐOẠN THỊ TRƯỜNG 2  Tiêu thức nhân khẩu học: Giới tính, tuổi tác, nghề nghiệp, thu nhập...  Tiêu thức tâm lý: Tầng lớp xã hội, lối sống, hành vi, nhân cách…  Tiêu thức hành vi: Lý do mua hàng, lợi ích tìm kiếm, sự trung thành, cường độ tiêu thụ...\n\nPage 12\n Khái niệm: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3  Thị trường mục tiêu là một hoặc vài đoạn thị trường được DN lựa chọn và tập trung mọi nỗ lực nhằm thỏa mãn nhu cầu – ước muốn của KH trên đoạn thị trường đó, có khả năng cạnh tranh và đạt được mục tiêu chiến lược của DN  Hai bước cơ bản: - Đánh giá sức hấp dẫn của mỗi đoạn thị trường - Lựa chọn số lượng đoạn thị trường mục tiêu https://youtu.be/ryMy77t9f1I\n\nPage 13\n Đánh giá sức hấp dẫn của mỗi đoạn thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Các tiêu chuẩn đánh giá:  Quy mô và tốc độ tăng trưởng;  Mức độ hấp dẫn của cơ cấu thị trường;  Các mục tiêu và khả năng của doanh nghiệp.\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 5 Lựa chọn thị trường mục tiêu & định vị thị trường - Lê Thị Hải Hà.pdf\nNội dung: Page 26\n Ba chiến lược xâm nhập thị trường: LỰA CHỌN THỊ TRƯỜNG MỤC TIÊU 3 • Marketing tập trung  Nỗ lực marketing tập trung cho một đoạn thị trường mục tiêu  Dễ tạo vị thế vững chắc trên thị trường mục tiêu.  Rủi ro khi quy mô của phân đoạn thị trường giảm sút lớn và xuất hiện đtct mạnh  Phù hợp DN vừa và nhỏ Hệ thống Mar-Mix Thị trường tổng thể\n\nPage 27\n Khái niệm:  Là thiết kế sản phẩm và hình ảnh của doanh nghiệp nhằm chiếm được một vị trí đặc biệt và có giá trị trong tâm trí khách hàng mục tiêu . ĐỊNH VỊ THỊ TRƯỜNG 4\n\nPage 28\n Lý do phải định vị thị trường:  Nhận thức khách hàng không phải là vô hạn ĐỊNH VỊ THỊ TRƯỜNG 4  Định vị là công cụ cạnh tranh hữu hiệu  Do dung lượng lớn của các thông điệp truyền thông\n\nPage 29\n Các hoạt động trọng tâm của chiến lược định vị thị trường:  Tạo ra một hình ảnh cụ thể cho sản phẩm, nhãn hiệu trong tâm trí của khách hàng mục tiêu. ĐỊNH VỊ THỊ TRƯỜNG 4  Lựa chọn vị thế của SP của DN trên TT mục tiêu  Tạo sự khác biệt cho SP, nhãn hiệu.  Lựa chọn và khuếch trương những điểm khác biệt có ý nghĩa",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatIndex": 1,
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708",
+        "01b87760-1a1a-4a82-86d1-165e9c2e9d89",
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 26\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Marketing trực tiếp  Ưu điểm :  Chọn lọc đối tượng cao cho phép nhắm vào các khách hàng đặc biệt.  Linh động trong truyền thông ít phụ thuộc vào các phương tiện.  Cá nhân hóa cuộc giao dịch, làm KH quan tâm.  Dễ định lượng và đánh giá hiệu quả  Nhược điểm :  Tính chính xác của cơ sở dữ liệu: danh sách khách hàng có thể thay đổi, không chính xác và điều đó làm tăng chi phí.  Thường bị phê phán là quấy nhiễu quyền tự do thư tín của khách hàng.  Thiếu sự hỗ trợ kỹ thuật, mỹ thuật so với quảng cáo, có thể ít tạo ấn tượng.\n\nPage 27\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách Quảng cáo Khuyến mại Quan hệ công chúng Bán hàng cá nhân Marketing trực tiếp Bản chất Ưu điểm : Nhược điểm : Bản chất, ưu, nhược điểm các nhóm công cụ xúc tiễn hỗn hợp (Làm bài tập ở nhà)\n\nPage 28\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp  Kiểu loại hàng hóa/thị trường  Chiến lược kéo hay đẩy  Các trạng thái sẵn sàng mua của KH  Các giai đoạn chu kỳ sống sản phẩm\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatIndex": 2,
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708",
+        "01b87760-1a1a-4a82-86d1-165e9c2e9d89",
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 26\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Marketing trực tiếp  Ưu điểm :  Chọn lọc đối tượng cao cho phép nhắm vào các khách hàng đặc biệt.  Linh động trong truyền thông ít phụ thuộc vào các phương tiện.  Cá nhân hóa cuộc giao dịch, làm KH quan tâm.  Dễ định lượng và đánh giá hiệu quả  Nhược điểm :  Tính chính xác của cơ sở dữ liệu: danh sách khách hàng có thể thay đổi, không chính xác và điều đó làm tăng chi phí.  Thường bị phê phán là quấy nhiễu quyền tự do thư tín của khách hàng.  Thiếu sự hỗ trợ kỹ thuật, mỹ thuật so với quảng cáo, có thể ít tạo ấn tượng.\n\nPage 27\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách Quảng cáo Khuyến mại Quan hệ công chúng Bán hàng cá nhân Marketing trực tiếp Bản chất Ưu điểm : Nhược điểm : Bản chất, ưu, nhược điểm các nhóm công cụ xúc tiễn hỗn hợp (Làm bài tập ở nhà)\n\nPage 28\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp  Kiểu loại hàng hóa/thị trường  Chiến lược kéo hay đẩy  Các trạng thái sẵn sàng mua của KH  Các giai đoạn chu kỳ sống sản phẩm\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatIndex": 3,
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "fc8f54ac-1152-4b3a-a073-846d783ab708",
+        "01b87760-1a1a-4a82-86d1-165e9c2e9d89",
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 6 Chính sách sản phẩm - Lê Thị Hải Hà.pdf\nNội dung: Page 32\n6.5. Chu kỳ sống SP 32 Giai đoạn giới thiệu  Đặc điểm: Mức tiêu thụ thấp và tăng chậm. DN thường bị lỗ hoặc có mức lãi thấp mặc dù giá bán có thể cao  Mục tiêu chiến lược Marketing: Thâm nhập thị trường  Giải pháp Marketing mix + P1: Hoàn thiện sản phẩm cơ bản chú ý tới bao gói và thương hiệu. + P2: Lựa chọn giá bán sản phẩm mới phù hợp với mục tiêu Marketing ( hớt phần ngon, hoặc xâm nhập) + P3 Phân phối chọn lọc, động viên khuyến khích các trung gian Marketing. + P4: Tăng cường quảng cáo để nhanh chóng gia tăng sự nhận biết của khách hàng và xúc tiến bán Lê Thị Hải Hà - QTKD\n\nPage 33\n6.5. Chu kỳ sống SP 33 Giai đoạn tăng trưởng  Đặc điểm: Mức tiêu thu bắt đầu tăng mạnh, trên thị trường xuất hiện nhiều đối thủ cạnh tranh mới, lợi nhuận tăng.  Mục tiêu chiến lược Marketing: Phát triển thị trường  Giải pháp Marketing Mix + P1: Phát triển sản phẩm bổ sung, cải tiến bao bì, mẫu mã, gia tăng uy tín thương hiệu. + P2: Giữ nguyên giá bán hoặc giảm chút ít để thu hút khách. + P3: Phát triển thêm kênh phân phối mới và áp dụng chiến lược phân phối ồ ạt P4: Giữ nguyên hoặc tăng chi phí kích thích tiêu thụ. Tiếp tục thông tin mạnh mẽ về hàng hoá cho công chúng. Thay đổi đôi ch\n\n[Nguồn 2]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 26\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP Marketing trực tiếp  Ưu điểm :  Chọn lọc đối tượng cao cho phép nhắm vào các khách hàng đặc biệt.  Linh động trong truyền thông ít phụ thuộc vào các phương tiện.  Cá nhân hóa cuộc giao dịch, làm KH quan tâm.  Dễ định lượng và đánh giá hiệu quả  Nhược điểm :  Tính chính xác của cơ sở dữ liệu: danh sách khách hàng có thể thay đổi, không chính xác và điều đó làm tăng chi phí.  Thường bị phê phán là quấy nhiễu quyền tự do thư tín của khách hàng.  Thiếu sự hỗ trợ kỹ thuật, mỹ thuật so với quảng cáo, có thể ít tạo ấn tượng.\n\nPage 27\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách Quảng cáo Khuyến mại Quan hệ công chúng Bán hàng cá nhân Marketing trực tiếp Bản chất Ưu điểm : Nhược điểm : Bản chất, ưu, nhược điểm các nhóm công cụ xúc tiễn hỗn hợp (Làm bài tập ở nhà)\n\nPage 28\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các yếu tố quyết định đến cấu trúc các dạng truyền thông hỗn hợp  Kiểu loại hàng hóa/thị trường  Chiến lược kéo hay đẩy  Các trạng thái sẵn sàng mua của KH  Các giai đoạn chu kỳ sống sản phẩm\n\n[Nguồn 3]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatIndex": 1,
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "124cb9cc-6c97-4703-921a-86765312909e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 34\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách :  Tỷ lệ % trên doanh số bán : Ấn định ngân sách bằng một mức tỷ lệ phần trăm ( % ) nào đó so với doanh số bán dự kiến . Ví dụ : Doanh số năm 2012 của doanh nghiệp A là 10 tỷ . Doanh số năm 2013 dự kiến tăng trưởng 20%. Xác lập ngân sách XTHH cho năm 2013? ( Biết DN dành 5% cho hoạt động này )\n\nPage 35\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Cân bằng cạnh tranh: Bằng với mức ngân sách của các đối thủ cạnh tranh trong khu vực thị trường và trong chu kỳ kinh doanh . Ví dụ : Nếu đối thủ cạnh tranh dành 5 tỷ cho hoạt động XTHH thì chúng ta sẽ dành bao nhiêu tiền cho hoạt động XTHH?\n\nPage 36\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách  Căn cứ mục tiêu và nhiệm vụ: Xác định trên cơ sở mục tiêu và nhiệm vụ của công việc xúc tiến hỗn hợp phải làm, sau đó xác định chi phí dành cho các hoạt động đó . - Mục tiêu 1 , Mục tiêu 2 … - Nhiệm vụ A, Nhiệm vụ B …",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatIndex": 2,
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "124cb9cc-6c97-4703-921a-86765312909e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 34\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách :  Tỷ lệ % trên doanh số bán : Ấn định ngân sách bằng một mức tỷ lệ phần trăm ( % ) nào đó so với doanh số bán dự kiến . Ví dụ : Doanh số năm 2012 của doanh nghiệp A là 10 tỷ . Doanh số năm 2013 dự kiến tăng trưởng 20%. Xác lập ngân sách XTHH cho năm 2013? ( Biết DN dành 5% cho hoạt động này )\n\nPage 35\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Cân bằng cạnh tranh: Bằng với mức ngân sách của các đối thủ cạnh tranh trong khu vực thị trường và trong chu kỳ kinh doanh . Ví dụ : Nếu đối thủ cạnh tranh dành 5 tỷ cho hoạt động XTHH thì chúng ta sẽ dành bao nhiêu tiền cho hoạt động XTHH?\n\nPage 36\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách  Căn cứ mục tiêu và nhiệm vụ: Xác định trên cơ sở mục tiêu và nhiệm vụ của công việc xúc tiến hỗn hợp phải làm, sau đó xác định chi phí dành cho các hoạt động đó . - Mục tiêu 1 , Mục tiêu 2 … - Nhiệm vụ A, Nhiệm vụ B …",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatIndex": 3,
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "124cb9cc-6c97-4703-921a-86765312909e"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 34\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách :  Tỷ lệ % trên doanh số bán : Ấn định ngân sách bằng một mức tỷ lệ phần trăm ( % ) nào đó so với doanh số bán dự kiến . Ví dụ : Doanh số năm 2012 của doanh nghiệp A là 10 tỷ . Doanh số năm 2013 dự kiến tăng trưởng 20%. Xác lập ngân sách XTHH cho năm 2013? ( Biết DN dành 5% cho hoạt động này )\n\nPage 35\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Cân bằng cạnh tranh: Bằng với mức ngân sách của các đối thủ cạnh tranh trong khu vực thị trường và trong chu kỳ kinh doanh . Ví dụ : Nếu đối thủ cạnh tranh dành 5 tỷ cho hoạt động XTHH thì chúng ta sẽ dành bao nhiêu tiền cho hoạt động XTHH?\n\nPage 36\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách  Căn cứ mục tiêu và nhiệm vụ: Xác định trên cơ sở mục tiêu và nhiệm vụ của công việc xúc tiến hỗn hợp phải làm, sau đó xác định chi phí dành cho các hoạt động đó . - Mục tiêu 1 , Mục tiêu 2 … - Nhiệm vụ A, Nhiệm vụ B …",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatIndex": 1,
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatIndex": 2,
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatIndex": 3,
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [
+        "88132c11-f530-4c66-8960-532ee4f6adbc"
+      ],
+      "context": "[Nguồn 1]\nTài liệu: Slide Nguyên lý Marketing - Chương 8 Chiến lược truyền thông hỗn hợp - Lê Thị Hải Hà.pdf\nNội dung: Page 29\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Kiểu loại hàng hóa/thị trường Hàng tiêu dùng Hàng tư liệu sản xuất  Quảng cáo  Khuyến mại / Xúc tiến bán  Bán hàng cá nhân  Quan hệ công chúng - PR  Bán hàng cá nhân  Khuyến mại / Xúc tiến bán  Quảng cáo  Quan hệ công chúng – PR\n\nPage 30\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Chiến lược đẩy/ chiến lược kéo P4\n\nPage 31\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các trạng thái sẵn sàng mua của KH Nhận biết Hiểu Thiện cảm Ưu chuộng Ý định mua Hành động mua\n\nPage 32\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Các giai đoạn chu kỳ sống sản phẩm\n\nPage 33\nCHƯƠNG 8 : CHIẾN LƯỢC TRUYỀN THÔNG HỖN HỢP 3 . Xác lập hỗn hợp xúc tiến và ngân sách  Xác lập ngân sách:  Tỷ lệ % trên doanh số bán  Cân bằng cạnh tranh  Căn cứ mục tiêu và nhiệm vụ  Phương pháp tùy khả năng",
+      "answer": null,
+      "answerable": true,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatIndex": 1,
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [],
+      "context": "",
+      "answer": null,
+      "answerable": false,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatIndex": 2,
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [],
+      "context": "",
+      "answer": null,
+      "answerable": false,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatIndex": 3,
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [],
+      "context": "",
+      "answer": null,
+      "answerable": false,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatIndex": 1,
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [],
+      "context": "",
+      "answer": null,
+      "answerable": false,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatIndex": 2,
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [],
+      "context": "",
+      "answer": null,
+      "answerable": false,
+      "conversationId": null
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatIndex": 3,
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "contextChunkIds": [],
+      "context": "",
+      "answer": null,
+      "answerable": false,
+      "conversationId": null
+    }
+  ],
+  "results": []
+}

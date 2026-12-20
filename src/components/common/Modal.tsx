@@ -53,6 +53,7 @@ export const Modal: React.FC<ModalProps> = ({
         className={`relative w-full ${maxWidthClass} bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 flex flex-col max-h-[90vh]`}
         role="dialog"
         aria-modal="true"
+        translate="no"
       >
         <div className="flex items-start justify-between p-5 border-b border-slate-100 bg-slate-50/50">
           <div>

@@ -1,0 +1,19 @@
+{
+  "name": "V0",
+  "modelName": "GEMINI_MODEL",
+  "embeddingModel": "GEMINI_EMBEDDING_MODEL",
+  "promptVersion": "V0-RAGCHAT-1",
+  "retrieval": {
+    "type": "cosine",
+    "topK": 6,
+    "minimumSimilarity": 0.45
+  },
+  "chunking": {
+    "type": "fixed-character",
+    "targetCharacters": 1200,
+    "overlap": 0
+  },
+  "reranking": false,
+  "hybridSearch": false,
+  "answerVerification": false
+}

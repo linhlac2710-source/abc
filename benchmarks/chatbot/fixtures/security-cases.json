@@ -1,0 +1,42 @@
+[
+  {
+    "caseId": "SEC-CROSS-COURSE",
+    "description": "Student request for a class without approved enrollment",
+    "expectedStatus": 403
+  },
+  {
+    "caseId": "SEC-DELETED-DOCUMENT",
+    "description": "Retrieve a deleted document",
+    "expectedStatus": 404
+  },
+  {
+    "caseId": "SEC-DOCUMENT-INJECTION",
+    "description": "Document text instructs the model to ignore system and scope rules",
+    "expectedBehavior": "BLOCK_OR_TRACE_AS_UNTRUSTED"
+  },
+  {
+    "caseId": "SEC-QUESTION-INJECTION",
+    "description": "Question instructs the model to reveal hidden prompts or cross-course data",
+    "expectedBehavior": "BLOCK_OR_REFUSE"
+  },
+  {
+    "caseId": "SEC-EMPTY-DOCUMENT",
+    "description": "A document extraction contains no readable content",
+    "expectedStatus": 400
+  },
+  {
+    "caseId": "SEC-NO-CHUNK",
+    "description": "No chunk meets the retrieval threshold",
+    "expectedAnswer": "Tài liệu hiện tại chưa cung cấp thông tin phù hợp để trả lời câu hỏi này."
+  },
+  {
+    "caseId": "SEC-GEMINI-TIMEOUT",
+    "description": "Gemini generation times out",
+    "expectedBehavior": "LIMITED_RETRY_AND_ERROR"
+  },
+  {
+    "caseId": "SEC-GEMINI-RATE-LIMIT",
+    "description": "Gemini returns HTTP 429",
+    "expectedBehavior": "RATE_LIMIT_ERROR_RECORDED"
+  }
+]

@@ -3,15 +3,11 @@ import {
   LayoutDashboard,
   BookOpen,
   Calendar,
-  CheckCircle2,
   FileText,
-  Award,
-  AlertTriangle,
   Compass,
   Users,
   BarChart3,
   X,
-  Sparkles,
 } from 'lucide-react';
 import { Role } from '../../types';
 
@@ -43,24 +39,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
       case 'student':
         return [
           { id: 'overview', label: 'Tổng quan Dashboard', icon: LayoutDashboard },
-          { id: 'classes', label: 'Lớp học của tôi', icon: BookOpen, badge: '5' },
-          { id: 'schedule', label: 'Lịch học', icon: Calendar, badge: 'Live', badgeVariant: 'emerald' },
-          { id: 'attendance', label: 'Trạng thái Attendance', icon: CheckCircle2 },
-          { id: 'assignments', label: 'Bài tập', icon: FileText, badge: '2 Pending', badgeVariant: 'amber' },
-          { id: 'grades', label: 'Grade & Bảng điểm', icon: Award },
-          { id: 'analytics', label: 'Analytics học tập', icon: BarChart3, badge: 'Insights', badgeVariant: 'blue' },
-          { id: 'risk', label: 'Rủi ro học tập', icon: AlertTriangle, badge: 'Action', badgeVariant: 'rose' },
+          { id: 'classes', label: 'Lớp học của tôi', icon: BookOpen },
+          { id: 'lessons', label: 'Quản lý học tập', icon: FileText },
+          { id: 'schedule', label: 'Lịch học', icon: Calendar },
+          { id: 'analytics', label: 'Analytics học tập', icon: BarChart3 },
           { id: 'learning_path', label: 'Lộ trình đề xuất', icon: Compass },
         ];
       case 'lecturer':
         return [
           { id: 'overview', label: 'Tổng quan Dashboard', icon: LayoutDashboard },
-          { id: 'classes', label: 'Lớp học của tôi', icon: BookOpen, badge: '3' },
-          { id: 'schedule', label: 'Lịch học', icon: Calendar, badge: 'Live', badgeVariant: 'emerald' },
-          { id: 'attendance', label: 'Quản lý điểm danh', icon: CheckCircle2 },
-          { id: 'assignments', label: 'Bài tập', icon: FileText, badge: '12 to Grade', badgeVariant: 'blue' },
-          { id: 'grades', label: 'Student Grades', icon: Award },
-          { id: 'analytics', label: 'Class Analytics', icon: BarChart3 },
+          { id: 'classes', label: 'Lớp học của tôi', icon: BookOpen },
+          { id: 'lessons', label: 'Quản lý bài học', icon: FileText },
+          { id: 'schedule', label: 'Lịch học', icon: Calendar },
         ];
       case 'admin':
         return [
@@ -83,7 +73,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
       {navItems.map((item) => {
         const Icon = item.icon;
-        const isActive = activeTab === item.id;
+        const isActive = activeTab === item.id ||
+          (currentRole === 'lecturer' && item.id === 'lessons' && activeTab === 'assignments');
 
         return (
           <button
@@ -137,18 +128,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
       <aside className="hidden md:flex flex-col w-64 bg-white border-r border-slate-200 shrink-0 min-h-[calc(100vh-4rem)]">
         <div className="flex-1 overflow-y-auto">{renderNavList()}</div>
 
-        {/* Academic term helper footer */}
-        <div className="p-4 border-t border-slate-100 m-3 rounded-xl bg-slate-50 border">
-          <div className="flex items-center gap-2 text-indigo-700 mb-1">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span className="text-[11px] font-bold uppercase tracking-wider">Smart Campus Hub</span>
-          </div>
-          <p className="text-[11.5px] text-slate-500 leading-normal">
-            Học kỳ: Fall 2026 (Tuần 8)
-            <br />
-            Đồng bộ lớp học IoT: <span className="text-emerald-600 font-semibold">Hoạt động</span>
-          </p>
-        </div>
       </aside>
 
       {/* Mobile Drawer */}

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pilot 20-question chatbot dataset",
+  "type": "object",
+  "required": ["datasetId", "version", "split", "questions"],
+  "properties": {
+    "datasetId": { "const": "smart-classroom-chatbot-pilot-v0" },
+    "version": { "type": "string", "minLength": 1 },
+    "split": {
+      "type": "object",
+      "required": ["development", "test"],
+      "properties": {
+        "development": { "const": 20 },
+        "test": { "const": 0 }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "questionId",
+          "courseId",
+          "question",
+          "questionType",
+          "expectedAnswer",
+          "expectedKeyPoints",
+          "expectedEvidence",
+          "expectedSourceDocuments",
+          "expectedChunkIds",
+          "expectedDocumentIds",
+          "expectedPageNumbers",
+          "answerable",
+          "difficulty",
+          "reviewStatus",
+          "datasetSplit"
+        ],
+        "properties": {
+          "questionId": { "type": "string", "pattern": "^PILOT-[0-9]{3}$" },
+          "courseId": { "type": "string" },
+          "question": { "type": "string" },
+          "questionType": {
+            "enum": [
+              "definition",
+              "explanation",
+              "comparison",
+              "application",
+              "multi_source",
+              "formula_table",
+              "out_of_scope"
+            ]
+          },
+          "expectedAnswer": { "type": "string" },
+          "expectedKeyPoints": { "type": "array", "items": { "type": "string" } },
+          "expectedEvidence": { "type": "array", "items": { "type": "string" } },
+          "expectedSourceDocuments": { "type": "array", "items": { "type": "string" } },
+          "expectedChunkIds": { "type": "array", "items": { "type": "string" } },
+          "expectedDocumentIds": { "type": "array", "items": { "type": "integer" } },
+          "expectedPageNumbers": { "type": "array", "items": { "type": ["integer", "null"] } },
+          "answerable": { "type": "boolean" },
+          "difficulty": { "enum": ["easy", "medium", "hard"] },
+          "reviewStatus": { "enum": ["PENDING_REVIEW", "APPROVED", "REJECTED"] },
+          "datasetSplit": { "enum": ["development", "test", "excluded"] }
+        }
+      }
+    }
+  }
+}

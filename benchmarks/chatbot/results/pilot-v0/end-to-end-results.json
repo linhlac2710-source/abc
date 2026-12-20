@@ -1,0 +1,546 @@
+{
+  "status": "NOT_RUN",
+  "plannedRuns": [
+    {
+      "questionId": "PILOT-001",
+      "repeatIndex": 1,
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-001-1-d58289e2-38c7-4ced-ad37-791242fbb685",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-001",
+      "repeatIndex": 2,
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-001-2-ca5bfe1f-515b-4911-8834-1b863cc1ad72",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-001",
+      "repeatIndex": 3,
+      "question": "Theo nghĩa rộng, marketing được định nghĩa như thế nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-001-3-be48e1c3-11ef-4e57-9607-5e3c42e37954",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatIndex": 1,
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-002-1-c6263526-40d5-4bb8-9431-b6abe70a76b9",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatIndex": 2,
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-002-2-a7ce47e0-5f3d-4835-bcdc-84f661b91831",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-002",
+      "repeatIndex": 3,
+      "question": "Hệ thống thông tin marketing (MIS) là gì theo tài liệu?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-002-3-23c4bf9e-b382-4783-aa5b-540de30ad43b",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatIndex": 1,
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-003-1-17b2b98a-1405-4d89-be41-806e0e812d8a",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatIndex": 2,
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-003-2-f6888109-fdee-4a22-b570-fd99207b6fbf",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-003",
+      "repeatIndex": 3,
+      "question": "Phân đoạn thị trường được hiểu là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-003-3-6f432c7b-8b04-40e0-980e-d1aa15ae70b0",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatIndex": 1,
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-004-1-de83c463-4e4d-47d9-9dbc-af7bfff27962",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatIndex": 2,
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-004-2-9490fb60-33e2-4383-9237-7ee5941a252a",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-004",
+      "repeatIndex": 3,
+      "question": "Định vị thị trường có nghĩa là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-004-3-001b1ac3-61d6-420a-a885-52904c4ae64f",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatIndex": 1,
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-005-1-ab093aa4-dae0-4d91-8c8a-0f294beae919",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatIndex": 2,
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-005-2-7330414c-8ac9-4b01-806c-20bc60fca92a",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-005",
+      "repeatIndex": 3,
+      "question": "Nghiên cứu marketing gồm những bước nào và theo trình tự nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-005-3-05ef6382-a0bf-4b29-a491-84e08975c478",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatIndex": 1,
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-006-1-934c6d5a-a639-4d5d-ac7d-2d971a9ac339",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatIndex": 2,
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-006-2-e5d8fc47-876c-45d3-a614-328c5afcf0b1",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-006",
+      "repeatIndex": 3,
+      "question": "Nghiên cứu môi trường marketing giúp nhà quản trị những gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-006-3-834dd456-438e-409b-8f21-c7d061d54235",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatIndex": 1,
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-007-1-e8fbae1d-7a36-4f96-8fcb-d182d1ff00ca",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatIndex": 2,
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-007-2-67663c0e-bf73-4a5f-873d-4c7cbbff8c7b",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-007",
+      "repeatIndex": 3,
+      "question": "Những yếu tố xã hội nào ảnh hưởng đến hành vi mua của người tiêu dùng, và vì sao cần xét đến bối cảnh xã hội?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-007-3-32cea709-de44-4471-b2fc-a81bad3e76e6",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatIndex": 1,
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-008-1-5526e129-9e0b-461c-8612-d5a9ac480cea",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatIndex": 2,
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-008-2-b4b21ed7-1f2b-457b-a6ba-7491a9454b8f",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-008",
+      "repeatIndex": 3,
+      "question": "Doanh nghiệp lựa chọn thị trường mục tiêu theo các bước nào và dựa trên tiêu chí gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-008-3-a7d63d2f-14af-4224-a4e5-921aa66d1ca2",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatIndex": 1,
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-009-1-ca8fc133-c4ce-4e72-ab37-3255443fc546",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatIndex": 2,
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-009-2-208e1f25-ded3-4b94-9fa0-9272ef3ee256",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-009",
+      "repeatIndex": 3,
+      "question": "So sánh môi trường marketing vi mô và vĩ mô về phạm vi tác động và khả năng doanh nghiệp kiểm soát.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-009-3-6e4afee3-3d9a-4f0a-847f-8102dac30311",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatIndex": 1,
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-010-1-98d8466b-ab27-4fb9-9d1f-00111b3d90f6",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatIndex": 2,
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-010-2-6657ee83-d15f-47e3-b830-bbab8c54dcb3",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-010",
+      "repeatIndex": 3,
+      "question": "So sánh quảng cáo và quan hệ công chúng (PR) theo cách truyền thông và chi phí được nêu trong tài liệu.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-010-3-fd686a1f-d24c-4e9a-bf76-8938224bf384",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatIndex": 1,
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-011-1-a01ecd98-0113-40ba-807b-e3eb12d00da3",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatIndex": 2,
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-011-2-b7dc59a5-805b-494a-8a99-1e3c9e4166fb",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-011",
+      "repeatIndex": 3,
+      "question": "So sánh giai đoạn giới thiệu với giai đoạn tăng trưởng trong chu kỳ sống sản phẩm.",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-011-3-fd1b6ece-99a9-43ff-83b6-a8f7630ce791",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatIndex": 1,
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-012-1-3cf91863-bdcc-4e5b-afa0-297c3a95025d",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatIndex": 2,
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-012-2-ccbe9ee8-85fc-420f-a135-073deb2e2687",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-012",
+      "repeatIndex": 3,
+      "question": "Một doanh nghiệp chia khách hàng theo độ tuổi và thu nhập. Theo tài liệu, đây là các tiêu thức phân đoạn nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-012-3-34b730bb-0afd-488c-9995-bfe664c8c2d4",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatIndex": 1,
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-013-1-44733d8d-15f5-4550-8217-dd1412863476",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatIndex": 2,
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-013-2-82bc9a16-95b3-4e02-a7f7-80bce4fc1d89",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-013",
+      "repeatIndex": 3,
+      "question": "Một sản phẩm mới có mức tiêu thụ thấp, tăng chậm và doanh nghiệp đang lỗ. Tài liệu xếp sản phẩm vào giai đoạn nào, mục tiêu marketing là gì và nên ưu tiên xúc tiến ra sao?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-013-3-395893d8-98fc-4abf-9443-fbe3feaac5d9",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatIndex": 1,
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-014-1-a80bdb11-ecc3-47c2-8460-4f01f317ef98",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatIndex": 2,
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-014-2-9189a80a-b549-4fa9-bc32-246dfd92ceeb",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-014",
+      "repeatIndex": 3,
+      "question": "Một người mua đã nhận ra nhu cầu và hiện đang thu thập thông tin về các lựa chọn trước khi mua. Đây là giai đoạn nào trong quá trình quyết định mua?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-014-3-e1f39031-b75b-4400-bdad-4b828bb99ecc",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatIndex": 1,
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-015-1-6a063557-8b49-4148-aa4f-e906d1a83fa9",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatIndex": 2,
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-015-2-dda4b722-6dd8-4554-9c6c-c38741aab698",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-015",
+      "repeatIndex": 3,
+      "question": "Tổng hợp quy trình marketing mục tiêu: doanh nghiệp cần thực hiện những giai đoạn nào, và định vị phục vụ mục tiêu gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-015-3-3538bb97-e3da-4c0c-a774-7739fb4b7f0f",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatIndex": 1,
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-016-1-a606d173-5f39-4293-ab0c-23bc4d0ed77a",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatIndex": 2,
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-016-2-3edd10d7-096d-4f96-8737-916f988036fc",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-016",
+      "repeatIndex": 3,
+      "question": "Ở giai đoạn tăng trưởng của chu kỳ sống sản phẩm, tài liệu nêu những đặc điểm nào về mức tiêu thụ, cạnh tranh và lợi nhuận, mục tiêu marketing là gì, và giai đoạn chu kỳ sống ảnh hưởng đến quyết định nào về truyền thông hỗn hợp?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-016-3-eb4053cb-fc58-4a8d-b55b-63c5ad8f6bdb",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatIndex": 1,
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-017-1-8f9f352b-b68e-4373-8a12-4634c359189f",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatIndex": 2,
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-017-2-6a3683bc-eb60-438d-a8b8-3264e94c5cf0",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-017",
+      "repeatIndex": 3,
+      "question": "Doanh nghiệp có doanh số năm trước là 10 tỷ đồng, dự kiến tăng 20% trong năm tới và dành 5% doanh số dự kiến cho xúc tiến hỗn hợp. Theo phương pháp tỷ lệ phần trăm trên doanh số, ngân sách năm tới là bao nhiêu?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-017-3-9251c732-7dc6-4faa-98d6-d4ec42b9e48b",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatIndex": 1,
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-018-1-4510bbcb-b145-471d-888b-e9a05c3241f8",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatIndex": 2,
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-018-2-83eaec5a-0046-48cd-b9ee-0f566b642ae5",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-018",
+      "repeatIndex": 3,
+      "question": "Theo bảng so sánh hỗn hợp xúc tiến theo loại hàng hóa/thị trường, bốn công cụ được liệt kê cho hàng tư liệu sản xuất là gì?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-018-3-2854f474-433b-4e7d-8d30-9b57d14c4fb0",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatIndex": 1,
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-019-1-02ee3ca8-4f91-4e8c-85a0-8bc7638200f1",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatIndex": 2,
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-019-2-08c7527b-7a39-4336-8de4-a56eeed68b9f",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-019",
+      "repeatIndex": 3,
+      "question": "Thủ đô của Pháp là thành phố nào?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-019-3-78432cb7-e0de-43c7-bd0b-b2adc5ba05e3",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatIndex": 1,
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-020-1-523e665a-3bef-48c3-ad4f-b138ad1d3b70",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatIndex": 2,
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-020-2-70fbf103-70be-4f73-a427-be40d5065481",
+      "retrievedChunks": null,
+      "answer": null
+    },
+    {
+      "questionId": "PILOT-020",
+      "repeatIndex": 3,
+      "question": "Theo các tài liệu môn học, Vinamilk hiện chiếm bao nhiêu phần trăm thị phần sữa tại Việt Nam?",
+      "status": "NOT_RUN",
+      "conversationId": "planned-e2e-PILOT-020-3-3465edf9-2858-4ca7-ac22-12ed606bfc2a",
+      "retrievedChunks": null,
+      "answer": null
+    }
+  ],
+  "results": []
+}

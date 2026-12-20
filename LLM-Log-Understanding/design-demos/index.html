@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ba hướng thiết kế — LLM-Assisted Log Understanding</title>
+<style>
+  :root { color-scheme: light; --navy:#0b1f3a; --blue:#2468db; --ink:#14243a; --muted:#52647a; --line:#d5deea; --paper:#f4f7fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Segoe UI", "Noto Sans", sans-serif; }
+  header { padding:44px clamp(24px,6vw,96px) 28px; background:#fff; border-bottom:1px solid var(--line); }
+  .eyebrow { color:var(--blue); font-size:14px; font-weight:700; letter-spacing:.08em; }
+  h1 { margin:12px 0 10px; max-width:1100px; font-size:clamp(30px,4vw,56px); line-height:1.08; letter-spacing:-.04em; }
+  header p { max-width:860px; color:var(--muted); font-size:18px; line-height:1.55; margin:0; }
+  main { padding:30px clamp(20px,4vw,64px) 56px; max-width:1760px; margin:auto; }
+  .choice-note { display:flex; gap:14px; align-items:center; padding:16px 18px; margin-bottom:28px; background:#e9f1ff; border:1px solid #c5d8fb; color:#183c73; }
+  .choice-note strong { white-space:nowrap; }
+  .option { margin:0 0 42px; }
+  .option-head { display:flex; align-items:baseline; gap:14px; margin:0 0 14px; }
+  .option-head h2 { margin:0; font-size:27px; color:var(--navy); }
+  .option-head p { margin:0; color:var(--muted); font-size:16px; }
+  .slides { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+  .preview { margin:0; min-width:0; }
+  .preview iframe { display:block; width:100%; aspect-ratio:16/9; border:1px solid #b9c6d7; background:#fff; box-shadow:0 8px 24px rgba(17,42,75,.09); }
+  .preview figcaption { display:flex; justify-content:space-between; gap:10px; padding:9px 2px 0; color:var(--muted); font-size:14px; }
+  .tag { color:var(--blue); font-weight:700; }
+  footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; line-height:1.55; }
+  @media(max-width:850px) { .slides { grid-template-columns:1fr; } .option-head { display:block; } .option-head p { margin-top:4px; } .choice-note { display:block; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">BẢN XEM TRƯỚC · 3 HƯỚNG · MỖI HƯỚNG 2 SLIDE</div>
+  <h1>LLM-Assisted Log Understanding<br>trong hệ thống Microservices</h1>
+  <p>Ba cách kể cùng một nội dung học thuật: lưới xuất bản, topology tối màu và figure nghiên cứu. Mỗi hướng đều dùng navy, trắng, xanh dương; khác nhau ở cấu trúc và cách đặt trọng tâm.</p>
+</header>
+<main>
+  <div class="choice-note"><strong>Chọn A, B hoặc C</strong><span>Đây là hai trang mẫu cho từng hướng, chưa phải deck hoàn chỉnh. Sau khi bạn chọn, tôi mới phát triển đủ 12–15 slide và xuất PPTX chỉnh sửa được. <a href="thumbs.html">Xem thêm bảng sáu phác thảo đã cân nhắc</a>.</span></div>
+
+  <section class="option" aria-labelledby="a-title">
+    <div class="option-head"><h2 id="a-title">A — Lưới học thuật</h2><p>Trắng, kỷ luật, giống một bài giảng/ấn phẩm nghiên cứu.</p></div>
+    <div class="slides">
+      <figure class="preview"><iframe title="A — Bìa" src="dir-1/01-cover.html"></iframe><figcaption><span>Bìa · Mở luận điểm</span><span class="tag">Lưới Thụy Sĩ</span></figcaption></figure>
+      <figure class="preview"><iframe title="A — Quy trình" src="dir-1/02-process.html"></iframe><figcaption><span>Quy trình · Từ log tới dấu hiệu</span><span class="tag">Pipeline tuyến tính</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="option" aria-labelledby="b-title">
+    <div class="option-head"><h2 id="b-title">B — Địa hình sự kiện</h2><p>Navy làm nền, topology microservices trở thành hình ảnh chủ đạo.</p></div>
+    <div class="slides">
+      <figure class="preview"><iframe title="B — Bìa topology" src="dir-2/01-cover.html"></iframe><figcaption><span>Bìa · Mạng dịch vụ</span><span class="tag">Sơ đồ hệ thống</span></figcaption></figure>
+      <figure class="preview"><iframe title="B — Phát hiện bất thường" src="dir-2/02-process.html"></iframe><figcaption><span>Phát hiện · Theo dấu evidence</span><span class="tag">Luồng phân tầng</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="option" aria-labelledby="c-title">
+    <div class="option-head"><h2 id="c-title">C — Bằng chứng nghiên cứu</h2><p>Trắng và xanh; luận điểm ngắn được đỡ bằng bảng, hình và chú giải.</p></div>
+    <div class="slides">
+      <figure class="preview"><iframe title="C — Bìa figure" src="dir-3/01-cover.html"></iframe><figcaption><span>Bìa · Figure mở bài</span><span class="tag">Khoa học dữ liệu</span></figcaption></figure>
+      <figure class="preview"><iframe title="C — Bảng so sánh" src="dir-3/02-compare.html"></iframe><figcaption><span>So sánh · Rule / ML / LLM-assisted</span><span class="tag">Bảng bằng chứng</span></figcaption></figure>
+    </div>
+  </section>
+  <footer>
+    Các luồng và hệ thống trong mẫu là sơ đồ khái niệm. Không có số liệu benchmark được dựng lên. Nội dung kỹ thuật dựa trên tài liệu OpenTelemetry và bài báo LogBERT; chi tiết nguồn nằm trong <code>product-facts.md</code>.
+  </footer>
+</main>
+</body>
+</html>

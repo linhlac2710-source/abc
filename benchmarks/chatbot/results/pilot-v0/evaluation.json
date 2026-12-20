@@ -1,0 +1,228 @@
+{
+  "status": "NOT_RUN",
+  "judge": "NONE; no LLM-as-a-Judge",
+  "reviewStatus": "PENDING_HUMAN_REVIEW",
+  "plannedResults": [
+    {
+      "questionId": "PILOT-001",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-002",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-003",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-004",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-005",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-006",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-007",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-008",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-009",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-010",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-011",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-012",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-013",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-014",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-015",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-016",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-017",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-018",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-019",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "questionId": "PILOT-020",
+      "answerCorrectness": null,
+      "keyPointCoverage": null,
+      "faithfulness": null,
+      "unsupportedClaimRate": null,
+      "hallucinationRate": null,
+      "citationAccuracy": null,
+      "abstentionAccuracy": null,
+      "evaluatorStatus": "PENDING_HUMAN_REVIEW"
+    }
+  ],
+  "results": []
+}

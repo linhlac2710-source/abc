@@ -1,0 +1,216 @@
+{
+  "capturedAt": "2026-11-05T10:48:32.744Z",
+  "stateUpdatedAt": "2026-11-05T10:36:31.199Z",
+  "classCode": "DEMO-82DC6C",
+  "assignmentId": 5,
+  "assignmentTitle": "ALG-01 - Phương trình và hàm số",
+  "source": "Latest saved AI analyses for assignment 5 in class DEMO-82DC6C, captured read-only from PostgreSQL; scores are compared against the deterministic instructor-rubric simulation.",
+  "totalSubmissions": 50,
+  "totalAnalysisAttempts": 60,
+  "latestAnalysisStatusCounts": {
+    "completed": 16,
+    "needs_review": 5,
+    "failed": 5,
+    "not_run": 24
+  },
+  "latestResultsWithoutNumericScores": 2,
+  "scoreAudit": {
+    "scoredResults": 19,
+    "mismatches": 0
+  },
+  "unscoredResults": [
+    {
+      "studentCode": "D82DC6C043",
+      "submissionId": 96,
+      "status": "needs_review",
+      "rubricClear": true,
+      "questionScores": [null, null, null],
+      "warnings": [
+        "Điểm tổng không khớp tổng điểm từng câu; đã ẩn các điểm AI để giảng viên tự đánh giá."
+      ]
+    },
+    {
+      "studentCode": "D82DC6C041",
+      "submissionId": 94,
+      "status": "needs_review",
+      "rubricClear": false,
+      "questionScores": [null, null, null],
+      "warnings": [
+        "Điểm tổng không khớp tổng điểm từng câu/tiêu chí đáp án; đã ẩn điểm AI."
+      ]
+    }
+  ],
+  "scoredResults": [
+    {
+      "studentCode": "D82DC6C001",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 54,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C002",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 55,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C003",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 56,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C004",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 57,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C005",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 58,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C006",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 59,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C007",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 60,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C008",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 61,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C009",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 62,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C010",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 63,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C011",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 64,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C012",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 65,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C013",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 66,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C014",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 67,
+      "status": "completed",
+      "totalScore": 10,
+      "questionScores": [3, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C018",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 71,
+      "status": "needs_review",
+      "totalScore": 8,
+      "questionScores": [1, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C020",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 73,
+      "status": "needs_review",
+      "totalScore": 8,
+      "questionScores": [1, 4, 3]
+    },
+    {
+      "studentCode": "D82DC6C033",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 86,
+      "status": "completed",
+      "totalScore": 9,
+      "questionScores": [3, 4, 2]
+    },
+    {
+      "studentCode": "D82DC6C044",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 97,
+      "status": "needs_review",
+      "totalScore": 6,
+      "questionScores": [3, 0, 3]
+    },
+    {
+      "studentCode": "D82DC6C050",
+      "classCode": "DEMO-82DC6C",
+      "assignmentId": 5,
+      "submissionId": 103,
+      "status": "completed",
+      "totalScore": 0,
+      "questionScores": [0, 0, 0]
+    }
+  ]
+}

@@ -19,14 +19,17 @@ import { ClassesAPI } from '../../api/classes';
 
 interface Props {
   riskFactors: LearningRiskFactor[];
-  courses?: Course[];
+  initialClassId?: number;
 }
 
-export const StudentRisk: React.FC<Props> = ({ riskFactors, courses = [] }) => {
+export const StudentRisk: React.FC<Props> = ({
+  riskFactors,
+  initialClassId,
+}) => {
   const [selectedRisk, setSelectedRisk] = useState<LearningRiskFactor | null>(null);
   const [bookingSuccess, setBookingSuccess] = useState(false);
   const [selectedSlot, setSelectedSlot] = useState('Wednesday 14:00 - 14:30');
-  const [selectedClassId, setSelectedClassId] = useState<number | null>(null);
+  const [selectedClassId, setSelectedClassId] = useState<number | null>(initialClassId ?? null);
   const [enrolledCourses, setEnrolledCourses] = useState<Course[]>([]);
   const [enrollLoading, setEnrollLoading] = useState<boolean>(false);
   const [enrollError, setEnrollError] = useState<string | null>(null);
@@ -136,7 +139,9 @@ export const StudentRisk: React.FC<Props> = ({ riskFactors, courses = [] }) => {
         if (!mounted) return;
         const filtered = (classDetails.filter(Boolean) as Course[]);
         setEnrolledCourses(filtered);
-        if (filtered.length > 0) setSelectedClassId(Number(filtered[0].id));
+        const preferredCourse = filtered.find((course) => String(course.id) === String(initialClassId));
+        if (preferredCourse) setSelectedClassId(Number(preferredCourse.id));
+        else if (filtered.length > 0 && !initialClassId) setSelectedClassId(Number(filtered[0].id));
       } catch (err: any) {
         setEnrollError(err?.message || String(err) || 'Failed to load enrollments');
       } finally {
@@ -144,7 +149,7 @@ export const StudentRisk: React.FC<Props> = ({ riskFactors, courses = [] }) => {
       }
     })();
     return () => { mounted = false; };
-  }, []);
+  }, [initialClassId]);
 
   useEffect(() => {
     if (!selectedClassId) return;
@@ -196,31 +201,15 @@ export const StudentRisk: React.FC<Props> = ({ riskFactors, courses = [] }) => {
 
       <h3 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Kết quả đánh giá</h3>
 
-      <div className="mb-4">
-        <label className="text-xs font-semibold text-slate-600">Chọn lớp</label>
-        {enrollLoading ? (
-          <div className="mt-2 p-2 text-xs text-slate-500">Loading enrolled classes...</div>
-        ) : enrollError ? (
-          <div className="mt-2 p-2 text-xs text-rose-600">{enrollError}</div>
-        ) : enrolledCourses.length === 0 ? (
-          <div className="mt-2 p-3 text-xs text-slate-600 bg-yellow-50 border rounded">You are not enrolled in any classes. Risk analysis requires an approved class enrollment.</div>
-        ) : (
-          <select
-            value={selectedClassId ?? ''}
-            onChange={(e) => setSelectedClassId(Number(e.target.value) || null)}
-            className="mt-2 w-full p-2 border border-slate-300 rounded-xl text-sm bg-white text-slate-700 shadow-xs focus:outline-none focus:ring-2 focus:ring-indigo-200"
-          >
-            <option value="">-- Chọn lớp --</option>
-            {enrolledCourses.map((c) => (
-              <option key={c.id} value={c.id}>{c.class_code || c.class_name || c.title}</option>
-            ))}
-          </select>
-        )}
-
-        <div className="mt-3 text-xs text-slate-500">
-          Hệ thống xếp mức rủi ro theo điểm tổng hợp: Thấp (&lt;30%), Trung bình (30–59%), Cao (từ 60%). Tỷ trọng là chuyên cần 35%, tỷ lệ nộp bài 35% và điểm học phần 30%; chỉ số chưa có dữ liệu sẽ không bị tính là 0. Kết quả chỉ mang tính tham khảo, không thay thế đánh giá của giảng viên.
+      {enrollLoading ? (
+        <div className="p-2 text-xs text-slate-500">Loading enrolled classes...</div>
+      ) : enrollError ? (
+        <div role="alert" className="p-2 text-xs text-rose-600">{enrollError}</div>
+      ) : enrolledCourses.length === 0 ? (
+        <div className="rounded border bg-yellow-50 p-3 text-xs text-slate-600">
+          You are not enrolled in any classes. Risk analysis requires an approved class enrollment.
         </div>
-      </div>
+      ) : null}
 
       {loading ? (
         <div className="p-4 text-slate-500">Loading risk analysis...</div>

@@ -34,7 +34,6 @@ import ClassSchedulesForClass from './ClassSchedulesForClass';
 interface StudentClassesProps {
   courses: Course[];
   currentUser?: UserProfile | null;
-  onRequestJoinClass?: (courseId: string) => void;
   onUnenrollClass?: (courseId: string) => Promise<void> | void;
   onRefreshCourses?: () => Promise<void>;
   onRefreshSchedule?: () => Promise<void>;
@@ -43,7 +42,6 @@ interface StudentClassesProps {
 export const StudentClasses: React.FC<StudentClassesProps> = ({
   courses,
   currentUser,
-  onRequestJoinClass,
   onUnenrollClass,
   onRefreshCourses,
   onRefreshSchedule,
@@ -52,6 +50,7 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [enrolledCourses, setEnrolledCourses] = useState<Course[]>([]);
+  const [catalogCourses, setCatalogCourses] = useState<Course[]>([]);
   const [enrollments, setEnrollments] = useState<any[]>([]);
   // Navigation tabs: 'joined' (View joined classes), 'explore' (Search for a class), 'requests' (My join requests)
   const [activeTab, setActiveTab] = useState<'joined' | 'explore' | 'requests'>('joined');
@@ -121,13 +120,13 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
   const joinedClasses = enrolledCourses.length ? enrolledCourses : courses.filter((c) => isStudentEnrolled(c));
 
   // Explore classes exclude courses already joined by this student.
-  const exploreClasses = courses.filter((course) => {
+  const exploreClasses = catalogCourses.filter((course) => {
     const classStatus = String(course.classStatus || '').toLowerCase();
     return (!classStatus || classStatus === 'active') && !isStudentEnrolled(course);
   });
 
   // Requests made by student
-  const studentRequests = courses.flatMap((course) => {
+  const studentRequests = catalogCourses.flatMap((course) => {
     const userReqs = course.joinRequests?.filter(
       (r) => r.studentId === currentStudentCode || r.studentId === currentStudentId
     ) || [];
@@ -139,7 +138,7 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
 
   // Unique subjects for filter
   const subjects = Array.from(
-    new Set(courses.map((c) => c.subject || c.department))
+    new Set(catalogCourses.map((c) => c.subject || c.department))
   ).filter(Boolean);
 
   // Handle Class Code Look-up
@@ -169,6 +168,38 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
     });
   };
 
+  const loadCatalog = async () => {
+    try {
+      const classes = await ClassesAPI.list();
+      setCatalogCourses((classes || []).map((item: any) => ({
+        id: String(item.id),
+        class_code: item.class_code || '',
+        class_name: item.name || item.class_name || '',
+        subject: item.subject || item.department || '',
+        lecturer: item.lecturer_name || item.lecturer || '',
+        room: item.room || '',
+        capacity: Number(item.capacity || 0),
+        schedule: item.schedule || '',
+        code: item.class_code || '',
+        title: item.name || item.class_name || '',
+        department: item.department || '',
+        credits: Number(item.credits || 0),
+        lecturerName: item.lecturer_name || item.lecturer || '',
+        lecturerId: String(item.lecturer_id || ''),
+        enrolledCount: Number(item.approved_enrollment_count ?? item.enrolled_count ?? 0),
+        progressPercent: 0,
+        semester: item.semester || '',
+        bannerColor: 'bg-indigo-600',
+        description: item.description || '',
+        classStatus: String(item.status || 'active').toLowerCase() as Course['classStatus'],
+        enrolledStudentIds: [],
+        joinRequests: [],
+      } as Course)));
+    } catch (loadError) {
+      setError(loadError instanceof Error ? loadError.message : String(loadError));
+    }
+  };
+
   // Fetch enrollments and class details from backend
   const loadEnrollments = async () => {
     setLoading(true);
@@ -184,7 +215,8 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
           const classId = enr.class_id ?? enr.classId ?? enr.class?.id ?? enr.class_id;
           if (classId) {
             try {
-              const knownCourse = courses.find((course) => String(course.id) === String(classId));
+              const knownCourse = catalogCourses.find((course) => String(course.id) === String(classId))
+                || courses.find((course) => String(course.id) === String(classId));
               const [detail, classSchedules] = await Promise.all([
                 ClassesAPI.detail(classId),
                 SchedulesAPI.getClassSchedules(Number(classId)).catch(() => []),
@@ -246,7 +278,8 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
   };
 
   React.useEffect(() => {
-    // Load initial enrollments on mount
+    // Load the catalog and this student's enrollments on mount.
+    void loadCatalog();
     loadEnrollments();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -254,7 +287,7 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
   React.useEffect(() => {
     if (!onRefreshCourses) return;
     const syncCatalog = () => {
-      void Promise.all([onRefreshCourses(), onRefreshSchedule?.(), loadEnrollments()]);
+      void Promise.all([loadCatalog(), onRefreshCourses(), onRefreshSchedule?.(), loadEnrollments()]);
     };
     window.addEventListener('focus', syncCatalog);
     const intervalId = window.setInterval(syncCatalog, 5000);
@@ -300,9 +333,6 @@ export const StudentClasses: React.FC<StudentClassesProps> = ({
             message: `You joined ${course.class_code || course.code} successfully.`,
           });
         }
-
-        // Fire optional callback
-        if (onRequestJoinClass) onRequestJoinClass(course.id);
 
         // Refresh data so catalog capacity and class-level counts stay synchronized with backend state.
         await loadEnrollments();

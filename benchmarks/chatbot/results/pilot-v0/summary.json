@@ -1,0 +1,20 @@
+{
+  "status": "DRY_RUN_READY_BLOCKED_BUDGET_APPROVAL",
+  "providerCallsExecuted": 0,
+  "providerCallsPlanned": {
+    "embedding": 100,
+    "generation": 140,
+    "total": 240,
+    "documentEmbedding": 0
+  },
+  "evaluationRunsPlanned": 160,
+  "measuredMetrics": null,
+  "qualityConclusion": "NOT_EVALUATED",
+  "pilotReadiness": "BLOCKED",
+  "blockers": [
+    "Pilot provider-call budget has not been approved.",
+    "Current provider quota has not been checked; no live quota values are assumed.",
+    "A full Pilot live executor with 240-call hard cap is not implemented; no provider call is possible from this dry-run.",
+    "Smoke answer semantics remain PENDING_HUMAN_REVIEW."
+  ]
+}

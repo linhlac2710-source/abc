@@ -6,8 +6,6 @@ import {
   PlayCircle,
 } from 'lucide-react';
 import { RecommendedLearningItem, StudentLearningPathResponse, LearningRecommendationItemSimple, Course } from '../../types';
-import { EnrollmentsAPI } from '../../api/enrollments';
-import { ClassesAPI } from '../../api/classes';
 import { Badge } from '../common/Badge';
 import { Modal } from '../common/Modal';
 import { AnalyticsAPI } from '../../api/analytics';
@@ -23,102 +21,37 @@ interface StudentLearningPathProps {
 
 export const StudentLearningPath: React.FC<StudentLearningPathProps & { courses?: Course[] }> = ({ learningPaths, courses = [] }) => {
   const [activeModule, setActiveModule] = useState<LearningRecommendationItemSimple | null>(null);
-  const [selectedClassId, setSelectedClassId] = useState<number | null>(null);
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
   const [pathData, setPathData] = useState<StudentLearningPathResponse | null>(null);
-  const [enrolledCourses, setEnrolledCourses] = useState<Course[]>([]);
-  const [enrollmentsLoaded, setEnrollmentsLoaded] = useState(false);
-  const [enrollError, setEnrollError] = useState<string | null>(null);
   const [savingRecommendationId, setSavingRecommendationId] = useState<number | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
 
   useEffect(() => {
-    // load enrolled classes once
-    let mounted = true;
-    (async () => {
-      setEnrollError(null);
-      try {
-        const myEnrolls = await EnrollmentsAPI.my();
-        const approvedEnrollments = (myEnrolls || []).filter(
-          (enrollment: any) => String(enrollment.status || '').toLowerCase() === 'approved'
-        );
-        const classDetails = await Promise.all(
-          approvedEnrollments.map(async (enr: any) => {
-            const classId = enr.class_id ?? enr.classId ?? (enr.class && enr.class.id) ?? null;
-            if (!classId) return null;
-            try {
-              const detail = await ClassesAPI.detail(classId);
-              return { ...(detail as Course), _enrollment: enr } as Course;
-            } catch {
-              return ({ id: classId, class_code: enr.class_code || enr.code || String(classId), class_name: enr.class_name || enr.title || 'Class', title: enr.title || enr.class_name || 'Class' } as unknown) as Course;
-            }
-          })
-        );
-        if (!mounted) return;
-        const filtered = (classDetails.filter(Boolean) as Course[]);
-        setEnrolledCourses(filtered);
-        if (filtered.length > 0) setSelectedClassId(Number(filtered[0].id));
-      } catch (err: any) {
-        setEnrollError(err?.message || String(err) || 'Failed to load enrollments');
-      } finally {
-        if (mounted) {
-          setEnrollmentsLoaded(true);
-        }
-      }
-    })();
-    return () => { mounted = false; };
-  }, []);
-
-  useEffect(() => {
-    if (!enrollmentsLoaded || enrolledCourses.length > 0) return;
     let mounted = true;
     (async () => {
       setLoading(true);
       setError(null);
-      setPathData(null);
       try {
         const res = await AnalyticsAPI.myLearningPath();
-        if (mounted) setPathData(res as StudentLearningPathResponse);
+        if (mounted) setPathData(res);
       } catch (err: any) {
-        setError(err?.message || String(err));
+        if (mounted) setError(err?.message || String(err));
       } finally {
         if (mounted) setLoading(false);
       }
     })();
-    return () => { mounted = false; };
-  }, [enrollmentsLoaded, enrolledCourses.length]);
-
-  useEffect(() => {
-    if (!selectedClassId) return;
-    // ensure selectedClassId is one of enrolled courses
-    if (!enrolledCourses.some((c) => String(c.id) === String(selectedClassId))) return;
-    let mounted = true;
-    (async () => {
-      setLoading(true);
-      setError(null);
-      setPathData(null);
-      try {
-        const res = await AnalyticsAPI.myLearningPath(Number(selectedClassId));
-        if (!mounted) return;
-        setPathData(res as StudentLearningPathResponse);
-      } catch (err: any) {
-        if (err && err.status === 403) setError('Access denied to learning path for this class.');
-        else if (err && err.status === 404) setError('No learning path found for this class.');
-        else setError(err?.message || String(err));
-      } finally {
-        if (mounted) setLoading(false);
-      }
-    })();
-    return () => { mounted = false; };
-  }, [selectedClassId, enrolledCourses]);
+    return () => {
+      mounted = false;
+    };
+  }, []);
 
   const updateRecommendation = async (
     recommendation: LearningRecommendationItemSimple,
     status: 'IN_PROGRESS' | 'COMPLETED'
   ) => {
-    const classId = pathData?.class_id ?? selectedClassId;
-    if (classId === null || classId === undefined || recommendation.id === null || recommendation.id === undefined) return;
+    const classId = pathData?.class_id;
+    if (classId === undefined || recommendation.id === null || recommendation.id === undefined) return;
     setSavingRecommendationId(recommendation.id);
     setActionError(null);
     try {
@@ -151,7 +84,7 @@ export const StudentLearningPath: React.FC<StudentLearningPathProps & { courses?
             <h2 className="text-xl font-bold text-slate-900 tracking-tight">Lộ trình học tập đề xuất thích ứng</h2>
           </div>
           <p className="text-xs text-slate-500 mt-1">
-            Chỉ đề xuất môn học trong lộ trình admin gán; môn liên quan có điểm cao hơn được xếp trước, sau đó xét mức ưu tiên theo điểm trung bình và điều kiện tiên quyết.
+            Chỉ đề xuất môn học trong lộ trình admin gán; môn liên quan có điểm cao hơn được xếp trước, nếu bằng điểm thì xếp theo mã môn tăng dần.
           </p>
         </div>
       </div>
@@ -162,8 +95,6 @@ export const StudentLearningPath: React.FC<StudentLearningPathProps & { courses?
           <div className="col-span-1 md:col-span-2 p-4 text-slate-500">Đang tải đề xuất lộ trình học...</div>
         ) : error ? (
           <div className="col-span-1 md:col-span-2 p-4 text-rose-600">{error}</div>
-        ) : enrollError ? (
-          <div className="col-span-1 md:col-span-2 p-4 text-rose-600">{enrollError}</div>
         ) : !pathData || pathData.recommendations.length === 0 ? (
           <div className="col-span-1 md:col-span-2 rounded-xl border border-dashed border-slate-300 bg-white p-6 text-center text-sm text-slate-600">
             Chưa có môn học phù hợp để đề xuất. Lộ trình admin gán cần có môn liên quan và thỏa mãn điều kiện tiên quyết.

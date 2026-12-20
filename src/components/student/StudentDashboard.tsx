@@ -32,9 +32,15 @@ import { StudentAssignments } from './StudentAssignments';
 import { StudentGrades } from './StudentGrades';
 import { StudentQuizzes } from './StudentQuizzes';
 import { StudentRisk } from './StudentRisk';
-import { getGradePoints, getLetterGrade, normalizeGradeScore } from '../../utils/gradeCalculations';
+import {
+  getGradePoints,
+  getLetterGrade,
+  isAttendanceBelowMinimum,
+  normalizeGradeScore,
+} from '../../utils/gradeCalculations';
 import { StudentLearningPath } from './StudentLearningPath';
 import { StudentAnalytics } from './StudentAnalytics';
+import { StudentLessons } from './StudentLessons';
 import {
   calculateAssignmentProgress,
   calculateStudentGradeSummary,
@@ -61,8 +67,12 @@ interface StudentDashboardProps {
   learningPaths: RecommendedLearningItem[];
   currentUser?: UserProfile | null;
   onCheckIn?: (scheduleId: string, code: string) => boolean | Promise<boolean>;
-  onSubmitAssignment: (assignmentId: string, fileName: string) => void;
-  onRequestJoinClass?: (courseId: string) => void;
+  onSubmitAssignment: (
+    assignmentId: string,
+    file: File | string,
+    notes?: string
+  ) => void | Promise<boolean | void>;
+  onGetAssignmentPdf?: (assignmentId: string) => Promise<Blob>;
   onUnenrollClass?: (courseId: string) => Promise<void> | void;
   onRefreshCourses?: () => Promise<void>;
   onRefreshSchedule?: () => Promise<void>;
@@ -85,7 +95,7 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
   currentUser,
   onCheckIn,
   onSubmitAssignment,
-  onRequestJoinClass,
+  onGetAssignmentPdf,
   onUnenrollClass,
   onRefreshCourses,
   onRefreshSchedule,
@@ -186,8 +196,8 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
         absent,
         attendanceRate,
         absenceRate: Math.round((absent / total) * 100),
-        attendanceExceeded: absent / total > 0.2,
-        attendanceScore: absent / total > 0.2 ? 0 : attendanceRate,
+        attendanceExceeded: isAttendanceBelowMinimum(present + late, total),
+        attendanceScore: isAttendanceBelowMinimum(present + late, total) ? 0 : attendanceRate,
       };
     } else if (hasRecordedSessions) {
       stats = undefined;
@@ -206,7 +216,10 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
         };
       }
 
-      const attendanceExceeded = item.totalSessions > 0 && item.absentSessions / item.totalSessions > 0.2;
+      const attendanceExceeded = isAttendanceBelowMinimum(
+        item.attendedSessions + item.lateSessions,
+        item.totalSessions
+      );
       return {
         ...item,
         percentage: item.totalSessions > 0
@@ -225,8 +238,8 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
       percentage: stats.total > 0
         ? Number((((stats.present + stats.late) / stats.total) * 100).toFixed(1))
         : 0,
-      attendanceExceeded: stats.total > 0 && stats.absent / stats.total > 0.2,
-      status: stats.total > 0 && stats.absent / stats.total > 0.2 ? 'warning' as const : 'good' as const,
+      attendanceExceeded: isAttendanceBelowMinimum(stats.present + stats.late, stats.total),
+      status: isAttendanceBelowMinimum(stats.present + stats.late, stats.total) ? 'warning' as const : 'good' as const,
     };
   });
 
@@ -236,10 +249,26 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
       <StudentClasses
         courses={courses}
         currentUser={currentUser}
-        onRequestJoinClass={onRequestJoinClass}
         onUnenrollClass={onUnenrollClass}
         onRefreshCourses={onRefreshCourses}
         onRefreshSchedule={onRefreshSchedule}
+      />
+    );
+  }
+  if (activeTab === 'lessons') {
+    return (
+      <StudentLessons
+        courses={courses}
+        assignments={assignments}
+        attendanceData={gradeSyncedAttendanceData}
+        attendanceSessions={attendanceSessions}
+        grades={grades}
+        riskFactors={riskFactors}
+        currentUser={currentUser}
+        onSubmitAssignment={onSubmitAssignment}
+        onGetAssignmentPdf={onGetAssignmentPdf}
+        onCheckInAttendanceSession={onCheckInAttendanceSession}
+        onRefreshGrades={onRefreshGrades || onRefreshCourses}
       />
     );
   }
@@ -262,7 +291,15 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({
       />
     );
   }
-  if (activeTab === 'assignments') return <StudentAssignments assignments={assignments} onSubmitAssignment={onSubmitAssignment} />;
+  if (activeTab === 'assignments') {
+    return (
+      <StudentAssignments
+        assignments={assignments}
+        onSubmitAssignment={onSubmitAssignment}
+        onGetAssignmentPdf={onGetAssignmentPdf}
+      />
+    );
+  }
   if (activeTab === 'grades') {
     return (
       <StudentGrades
